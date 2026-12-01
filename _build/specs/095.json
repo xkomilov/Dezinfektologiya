@@ -1,0 +1,109 @@
+{
+  "number": 95,
+  "title": "95. Xlor o'z ichiga olgan dorilarning mikroblarga qarshi faolligini oshirish usullari qanday.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Xlor saqlovchi vositalar, ya'ni natriy va kalsiy gipoxloritlar, xlorli ohak, xloraminlar hamda xlorli izosiyanurat kislotalar tuzlari amaliyotda eng ko'p qo'llanadigan dezinfeksiyalovchi moddalar hisoblanadi. Ularning mikroblarga qarshi faolligi bir qator omillarga bog'liq bo'lib, bu omillarni boshqarish dezinfeksiya natijasini kafolatlashning asosiy yo'lidir, shu sababli ularni aniq bilish zarur [1, 3, 4].",
+        "Ushbu mavzuda xlorning ta'sir mexanizmi, faol xlor miqdori va konsentratsiyani tanlash, dastlabki tozalash, pH va harorat ta'siri, eritmani tayyorlash va saqlash qoidalari, xloraminlarni faollashtirish, izosiyanuratlardan foydalanish, chidamli qo'zg'atuvchilar uchun rejimlar hamda samaradorlikni nazorat qilish ketma-ket ko'rib chiqiladi. Milliy tadbirlar xalqaro ma'lumotlar bilan to'ldiriladi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Xlorning ta'sir mexanizmi",
+      "content": [
+        "Xlorning mikroblarni yo'qotish xususiyati asosan dissotsiatsiyalanmagan gipoxlorit kislotaga, ya'ni HOCl ga bog'liq. U sulfgidril fermentlar va aminokislotalarni oksidlaydi, hujayra ichki tarkibining yo'qolishiga, oziq moddalarning so'rilishi va oqsil sintezining pasayishiga, energiya hosil bo'lishining buzilishiga hamda DNK zanjirlarining uzilishiga olib keladi, natijada mikroorganizm hayot faoliyatini to'liq yo'qotadi va nobud bo'ladi [3].",
+        "Xlorning aniq ta'sir mexanizmi to'liq o'rganilmagan, ehtimol u bir nechta ta'sirning yig'indisidan iborat. Gipoxlorit ioni OCl- esa mikroblarga ancha kuchsiz ta'sir qiladi, shu sababli eritmada gipoxlorit kislota ulushini oshiruvchi sharoit yaratish vositaning faolligini oshirishning asosiy yo'llaridan biri hisoblanadi. Xlor suv qattiqligiga bog'liq emas, zaharli qoldiq qoldirmaydi va tez ta'sir qiladi [3]."
+      ]
+    },
+    {
+      "heading": "Faol xlor miqdori va konsentratsiyani tanlash",
+      "content": [
+        "Faol xlor miqdori qo'zg'atuvchi turiga qarab tanlanadi. Organik yuki bo'lmaganda 5 ppm dan kam xlor vegetativ bakteriyalarni soniyalarda, 25 ppm esa mikoplazmalarni yo'qotadi, sil mikobakteriyalari uchun 1000 ppm, 100 ppm esa sporalarning 99,9 foizidan ortig'ini 5 daqiqada zararsizlantiradi, zamburug'larni esa bir soatdan kamroq vaqtda yo'qotadi [3].",
+        "Milliy qoidalarda ham konsentratsiya infeksiyaga moslab oshiriladi: qorin tifi, paratif va dizenteriya o'choqlari uchun 0,5 foizli, poliomielit va enterovirus infeksiyalarida 2 foizli, sil va kuydirgida 3 foizli, zamburug' kasalliklarida 5 foizli natriy gipoxlorid eritmasi ishlatiladi. Shuningdek kalsiy gipoxlorid sarfi 600 dan 1000 g gacha o'zgaradi [1]."
+      ]
+    },
+    {
+      "heading": "Dastlabki tozalash va organik yuk",
+      "content": [
+        "Organik moddalar, ya'ni qon, balg'am, najas va zardob xlorning ta'sirini susaytiradi, chunki xlor ular bilan reaksiyaga kirishib sarflanadi va mikroorganizmga yetib bormaydi. Shu sababli joriy dezinfeksiyadan oldin barcha yuzalar tozalanadi, zich organik qatlamlar esa ishlovdan oldin mexanik usulda olib tashlanadi, chunki ular eritmaning kirishiga to'sqinlik qiladi [1, 4].",
+        "Past konsentratsiyada organik yuk ta'siri ayniqsa kuchli bo'ladi, shu sababli ifloslangan buyumlarni avval yuvib, so'ng dezinfeksiya qilish samaraliroq. Izosiyanurat tuzi 2500 ppm konsentratsiyada 20 foizgacha plazma mavjudligida ham bakteriyalarga ta'sir qiladi, gipoxlorit esa shu konsentratsiyada faqat 10 foizgacha plazmada faol bo'ladi, ya'ni izosiyanurat organik yukka chidamliroq [3, 4]."
+      ]
+    },
+    {
+      "heading": "pH ning ta'siri",
+      "content": [
+        "Eritma pH ortishi bilan xlorning dezinfeksiyalovchi kuchi pasayadi, chunki gipoxlorit kislota kuchsizroq gipoxlorit ioniga o'tadi. Natriy gipoxlorit eritmalari ishqoriy bo'lgani sababli ularda faol modda ulushi kamroq, shu bois pH ni oshiradigan ishqoriy moddalar bilan aralashtirish faollikni susaytiradi; shu sababli tayyor eritmaning pH i muhim ko'rsatkich sifatida e'tiborga olinadi [3, 4].",
+        "Xlorli izosiyanuratlar eritmalari kislotali bo'lib, ularda mikrobga kuchliroq ta'sir qiluvchi HOCl ulushi ko'proq bo'ladi. Bundan tashqari bunday birikmalarda faol xlorning faqat yarmi erkin holda bo'lib, qolgani bog'langan va erkin xlor sarflangach, muvozanatni tiklash uchun ajralib chiqadi, shu tufayli ta'sir uzoqroq saqlanadi va organik yuk ham biroz yaxshiroq ko'tariladi [3]."
+      ]
+    },
+    {
+      "heading": "Harorat va ta'sir vaqti",
+      "content": [
+        "Eritma harorati va ta'sir vaqti dezinfeksiya natijasini belgilaydi, har bir usul va vosita uchun aniq vaqt talab etiladi. Milliy qoidalarda ekspozitsiya vositaga qarab 15 daqiqadan 120 daqiqagacha: ajralmalarga quruq xlorli ohak 1 soatga, kalsiy gipoxlorid esa 2 soatga qo'yiladi, ya'ni vaqt ham konsentratsiya kabi faollikni belgilovchi omil hisoblanadi [1, 4].",
+        "O'lat o'chog'ida xonalar 3–5 foizli eritma bilan 1 m² ga 200 ml hisobida ishlanib, 1 soat saqlanadi va 4 soatdan keyin ikkilamchi ishlov beriladi. Eritma harorati ham vositaning barqarorligi va faolligiga ta'sir qilgani uchun u ish davomida hisobga olinadi va eritma isitish moslamalaridan uzoqda saqlanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Eritmani tayyorlash va saqlash",
+      "content": [
+        "Suyultirilgan gipoxlorit eritmalari tayyorlangan kuni ishlatiladi, har kuni yangi tayyorlanadi va yorug'lik o'tkazmaydigan idishda saqlanadi, chunki yorug'lik, issiqlik va og'ir metall ionlari xlorning parchalanishini tezlashtiradi. Ochiq idishda bug'lanish tufayli faol xlor miqdori keskin kamayadi, shu sababli idish qopqoq bilan yopiladi, ochiq idishda saqlash esa man etiladi [4].",
+        "Vositalar to'g'ridan-to'g'ri quyosh nurlaridan himoyalangan holda, shikastlanmagan va zich yopilgan idishda saqlanadi. Yaroqlilik muddati tugagan yoki rangi o'zgargan vositalar utilizatsiya qilinadi, chunki faolligi pasaygan preparat dezinfeksiyani ta'minlamaydi, shu sababli ishchi eritmaning faol xlor miqdori test tasmalari yordamida tekshirib turiladi va kerak bo'lsa yangisi tayyorlanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xloraminlarni faollashtirish",
+      "content": [
+        "Xloramin eritmalarini ammiak yoki ammoniy tuzlari bilan faollashtirish ularning ta'sir kuchini oshirishga imkon beradi. Faollashtirilgan xloramin eritmalari sil, dermatomikozlar, enterovirus infeksiyalari, gepatitlar va kuydirgida ishlatiladi, faollashtirilmagan eritmalar esa ichak va tomchi infeksiyalarida hamda gripp va O'RVIda qo'llanadi, ya'ni faollashtirish eritmaning ta'sir doirasini sil va spora hosil qiluvchi qo'zg'atuvchilargacha kengaytiradi [2].",
+        "Xloramin B ham faol xlor tutuvchi bakteritsid, virusotsid, fungitsid va sporotsid xususiyatli vositadir. U choyshab, idish, balg'am, tibbiy asboblar, xona, mebel, parvarish buyumlari va qo'l terisini zararsizlantirishda qo'llanadi, shu bois faollashtirish usuli rejimga moslab tanlanadi; kompozitsion yuvish-dezinfeksiyalash preparatlari tarkibida esa xlorli izosiyanurat kislota ham uchraydi [2]."
+      ]
+    },
+    {
+      "heading": "Xlorli izosiyanuratlardan foydalanish",
+      "content": [
+        "Natriy dixlorizosiyanurat tabletkalari barqaror bo'lib, ulardan tayyorlangan eritma o'xshash umumiy faol xlorli gipoxlorit eritmasiga nisbatan faolroq bo'lishi mumkin. Tabletkalar xlorni uzoqroq saqlaydi va uzoqroq bakteritsid ta'sir ko'rsatadi, shuning uchun ularning bakteritsid ta'siri uzoqroq davom etadi va tabletka shaklida saqlash hamda tashish ancha qulay bo'ladi [3, 4].",
+        "Trixlorizosiyanur kislota suvda yomon eriydi: 20 °C da 0,05 foiz, 50 °C da 0,5 foiz konsentratsiyali eritma hosil qiladi. Eritishni yaxshilash uchun iliq suv ishlatiladi va soda qo'shiladi, 50 °C da esa u sporotsid ta'sir ko'rsatadi, shu sababli eritmani tayyorlashda suv harorati hisobga olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Aralashtirish mumkin bo'lmagan moddalar",
+      "content": [
+        "Natriy yoki kalsiy gipoxlorit ammiak, kislota yoki kislotali tana suyuqliklari, masalan siydik bilan aralashtirilmaydi, chunki zaharli xlor gazi ajralib chiqadi. Bunday xavf ayniqsa yopiq xonalarda yuqori, shu bois gipoxlorit va tozalovchi kislotali vositalar bir vaqtda ishlatilmaydi, ishlovchi esa shaxsiy himoya vositalarini kiyishi shart [3, 4].",
+        "Gipoxloritni formaldegid bilan birga ishlatib bo'lmaydi, chunki bunda kanserogen bis(xlormetil) efir hosil bo'lishi mumkin; qaynoq suvni ortiqcha xlorlash ham zararli trigalometanlar hosil qiladi. Xlor kationli yuvish vositalari bilan mos kelmaydi, og'ir metallar bo'lsa barqarorligi pasayadi, shu sababli eritma tayyorlashda boshqa vositalar qo'shilmaydi va yuvish vositasi turining xlorli birikmaga mosligi tekshiriladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Chidamli qo'zg'atuvchilar uchun rejim",
+      "content": [
+        "Sporalar, mikobakteriyalar va zamburug'lar chidamliroq bo'lgani uchun ularda yuqori konsentratsiya va uzoqroq ekspozitsiya kerak. Kuydirgi o'chog'ida 5 foizli xlorli ohak eritmasi 30 daqiqa oraliq bilan ikki marta sepilib, 2 soat saqlanadi, zamburug' kasalliklarida lizol 5 foizli va kalsiy gipoxlorid 2,5 foizli eritmada 15–30 daqiqa saqlanadi [1].",
+        "Kuydirgida turar-joy yuzasiga ikkinchi ishlovda sarf 0,5 dan 2 l/m² gacha oshadi, sil va kuydirgida ichki kiyim uchun 4 o'rniga 5 l/kg, kuydirgi ajralmalari uchun esa 0,2 o'rniga 0,5 kg xlorli preparat sarflanadi. Xlorning 5000 ppm eritmasi C. difficile sporalarini 10 daqiqadan kamida yo'qotadi, shuning uchun sporalarda vaqt ham muhim [1, 3]."
+      ]
+    },
+    {
+      "heading": "Samaradorlikni nazorat qilish",
+      "content": [
+        "Faol xlor miqdori maxsus test tasmalari bilan tekshiriladi, shu tariqa eritma talab qilingan konsentratsiyada ekani isbotlanadi. Dezinfeksiya natijasi yuzalardan olingan surtmalar bilan baholanadi: ijobiy surtmalarda patogen bo'lmagan mikroflora 5 foizdan oshmasa va qoldiq vositaning ekspress testi manfiy bo'lsa, ish sifatli hisoblanadi, aks holda ish takrorlanadi [1, 4].",
+        "Qoniqarsiz natijada o'choqli dezinfeksiya qaytadan o'tkaziladi, eritma esa yangi tayyorlanib, konsentratsiya va ekspozitsiya qayta tekshiriladi. Profilaktik dezinfeksiyadan keyin surtmalarda E. coli tuman markazida 5 foizgacha va olis hududlarda 3 foizgacha aniqlansa, tadbir sifatli o'tkazilgan hisoblanadi; bunday nazorat vositaning haqiqiy faolligini va ishlov sifatini amalda tasdiqlaydi hamda konsentratsiya to'g'ri tanlanganini ko'rsatadi [1]."
+      ]
+    },
+    {
+      "heading": "Xavfsizlik va ruxsat etilgan miqdorlar",
+      "content": [
+        "Xlorli ishchi eritma uchun suv havzalaridagi ruxsat etilgan miqdor 0,2 mg/l, atmosfera havosida 0,6 mg/m³, ishchi zona havosida 5,2 mg/m³ bo'lib, gaz holidagi xlor uchun ishchi zonada 5,0 mg/m³. Kalsiy gipoxlorid uchun bu ko'rsatkichlar 0,24 mg/l, 0,1 mg/m³ va 6,0 mg/m³ ni tashkil etadi [1].",
+        "Vositalar III–IV xavf sinfiga kiruvchi bo'lishi, xodimlar himoya vositalaridan foydalanishi, dezinfeksiya yuqori konsentratsiyada ishlatilsa metall va mato shikastlanishi hisobga olinishi kerak. Gipoxlorit teri, ko'z va nafas yo'llariga ta'sir qiladi, shu sababli yaxshi shamollatiladigan xonada va shaxsiy himoya vositalarida ishlanadi, ishlov tugagach esa xona shamollatilib, yuzalar nam mato bilan artiladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Xlor saqlovchi vositalar faolligi pH ni past tutish, to'g'ri konsentratsiya tanlash, ifloslikni oldindan olib tashlash, yetarli ekspozitsiya berish, eritmani yangi tayyorlash va yorug'likdan saqlash hamda xloraminlarni faollashtirish yoki izosiyanuratlardan foydalanish orqali oshiriladi. Gipoxloritni ammiak, kislota va formaldegid bilan aralashtirish mumkin emas, nazorat esa test va surtma orqali amalga oshiriladi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "Pokrovskiy V.I. (tahr.). Rukovodstvo po epidemiologii infektsionnykh bolezney, 1-tom. Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+  ]
+}

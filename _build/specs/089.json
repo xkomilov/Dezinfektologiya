@@ -1,0 +1,103 @@
+{
+ "number": 89,
+ "title": "89. Dezinfeksiyaning eng to'g'ri ta'rifi qanday?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Dezinfeksiya atamasining to'g'ri ta'rifi uning maqsadini, ob'ektini va doirasini birgalikda aks ettirishi kerak. Amaldagi sanitariya normalarida u yuqumli kasalliklarning yuqish zanjirini uzish va kelib chiqishining oldini olish uchun tashqi muhit ob'ektlarida o'ta xavfli va yuqumli kasalliklar patogen mikroorganizmlarini yo'q qilishga qaratilgan chora-tadbirlar majmui sifatida belgilangan [1].",
+    "Ushbu mavzuda dezinfeksiyaning asosiy ta'rifi, uning tarkibiy qismlari va maqsadi, ob'ekti, dezinseksiya va deratizatsiyaga munosabati, turlari, sterilizatsiyadan farqi, darajalari, usullari, vositani tanlashga qo'yiladigan talablar hamda sifat mezonlari ketma-ket ko'rib chiqiladi. Shuningdek xalqaro tushunchalar bilan o'zaro mosligi yoritilib, ta'rifning amaliy qo'llanishi ko'rsatiladi [1, 2, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Asosiy ta'rif",
+   "content": [
+    "Dezinfeksiya, ya'ni zararsizlantirish tashqi muhit ob'ektlarida yuqumli kasalliklar qo'zg'atuvchilarini yo'q qilish orqali yuqish zanjirini uzadigan chora-tadbirlar majmuidir. Bu ta'rif ikki yo'nalishni qamrab oladi: qo'zg'atuvchini tashqi muhitdan yo'qotish va kasallikning kelib chiqishi hamda tarqalishining oldini olish, ya'ni profilaktika va o'choqdagi qarshi kurash, ya'ni tadbirlar maqsadi aniq belgilanadi [1].",
+    "Ilmiy yondashuvda dezinfeksiya yoki zararsizlantirish odam yashaydigan muhitda yuqumli kasallik qo'zg'atuvchilari, ya'ni bakteriya, virus, rikketsiya, toksin, eng sodda hayvonlar va zamburug'larni o'ldirish yoki muhitdan olib tashlash jarayoni sifatida ta'riflanadi. Bunday ta'rif mexanik, fizik va kimyoviy usullarning barchasini qamrab oladi, shu sababli u faqat zaharli vositalarga bog'liq emas [2]."
+   ]
+  },
+  {
+   "heading": "Ta'rifning asosiy elementlari",
+   "content": [
+    "To'g'ri ta'rif uchta elementdan iborat: maqsad, ob'ekt va ta'sir. Maqsad yuqish zanjirini uzish va kasallik paydo bo'lishining oldini olish, ob'ekt tashqi muhit, ya'ni buyumlar, yuzalar, ajralmalar, suv va havo, ta'sir esa patogen mikroorganizmlarni yo'q qilish yoki muhitdan chiqarishdir. Elementlardan birining tushib qolishi ta'rifni to'liq bo'lmaydigan qiladi [1, 2].",
+    "Dezinfeksiya faqat patogen va shartli patogen mikroorganizmlarni yo'q qilishni maqsad qiladi, shu bilan u sterilizatsiyadan farq qiladi, chunki sterilizatsiyada mikroorganizmlarning barcha turlari va sporalari yo'qotilishi kerak. Shuningdek dezinfeksiya usuli faqat kimyoviy ishlov bilan cheklanmaydi, balki yuvish, ventilyatsiya, qaynatish va boshqalarni ham o'z ichiga oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dezinseksiya va deratizatsiya",
+   "content": [
+    "Amaldagi sanitariya qoidalarida dezinseksiya hasharotlarni yo'q qilish va paydo bo'lishining oldini olishga qaratilgan, deratizatsiya esa o'ta xavfli va yuqumli kasalliklar tashuvchisi bo'lgan kemiruvchilarni kamaytirish yoki yo'q qilishga qaratilgan chora-tadbirlar majmui sifatida ta'riflanadi. Dezinfeksiya tadbirlari tarkibida profilaktik, joriy va o'choqli ishlar ham, dezinseksiya va deratizatsiya ham bor [1].",
+    "Ilmiy ta'rifda dezinfeksiya tushunchasi dezinfeksiyaning o'zi bilan birga dezinseksiya, ya'ni kanalar va hasharotlarni yo'qotish hamda deratizatsiya, ya'ni kemiruvchilarni qirishni o'z ichiga oladi. Dezinseksiya va deratizatsiyada vazifa barcha tashuvchilarni yo'qotish emas, epidemiologik ahamiyatga ega ob'ektlarda ularning sonini kamaytirishdir, ya'ni nazorat doimiy bo'ladi va bu ularning mohiyatini belgilaydi [2]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya turlari",
+   "content": [
+    "Epidemiologik ahamiyatiga ko'ra dezinfeksiya profilaktik va o'choqli turlarga bo'linadi, o'choqli dezinfeksiya esa joriy va yakuniy shakllarda amalga oshiriladi. Profilaktik dezinfeksiya epidemiya holatidan qat'i nazar doimiy ravishda yuqumli va parazitar kasalliklarning oldini olishda o'tkaziladigan chora-tadbirlar majmui hisoblanadi, shu bois bemor aniqlanishini kutmaydi, ya'ni ular vaqti va ob'ekti bilan ajraladi [1, 2].",
+    "Joriy dezinfeksiya epidemiologik ahamiyatga ega tashkilot va muassasalarda kasalliklar tarqalishini oldini olish uchun muntazam yoki doimiy olib boriladi. O'choqli, ya'ni yakuniy dezinfeksiya esa infeksiya manbai bartaraf etilgandan keyin, ya'ni bemor shifoxonaga joylashtirilgach, vafot etgach, ambulator davo tugagach yoki salbiy test olingach, patogenlarni to'liq yo'qotish uchun o'tkaziladi [1]."
+   ]
+  },
+  {
+   "heading": "Profilaktik dezinfeksiya",
+   "content": [
+    "Profilaktik dezinfeksiya infeksiya manbai hali aniqlanmaganda, uning mavjudligi taxmin qilinganda o'tkaziladi. Unga ichimlik suvini xlorlash, ozonlash, filtrlash va qaynatish, sut va sut mahsulotlarini pasterizatsiya qilish, xom iste'mol qilinadigan meva va sabzavotlarni yuvish kiradi. Dezinseksiya va deratizatsiya ham epidemiologik ko'rsatma bo'lmaganda shu turga kiritiladi [2, 3].",
+    "Amaldagi sanitariya normalariga muvofiq profilaktik dezinfeksiya jamoat binolari, joylashtirish vositalari, transport infratuzilmasi, chegara o'tkazish punktlari, qabristonlar va chiqindi bilan bog'liq ob'ektlarda o'tkaziladi, odatda oyda bir marta, epidemik mavsumda esa tez-tez. Xodimlar ishdan bir kun oldin ogohlantiriladi, ishlovdan keyin yuzalar nam mato bilan artiladi va xona shamollatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va sterilizatsiya farqi",
+   "content": [
+    "Sterilizatsiya jismoniy yoki kimyoviy jarayon yordamida bakterial endosporalar kabi eng chidamli shakllar bilan birga barcha mikrob hayotini yo'q qilishni anglatadi. Dezinfeksiya esa tashqi buyumlarda deyarli barcha ma'lum patogen mikroorganizmlarni yo'qotadigan, ammo barcha mikroorganizmlar shakllarini, masalan bakterial endosporalarni yo'q qilishi shart bo'lmagan kimyoviy jarayondir, bu farq ta'rif uchun muhim [4].",
+    "Shu sababli steril bo'lishi shart bo'lgan buyumlar, ya'ni to'qima yoki qon tomiriga kiradigan asboblar sterilizatsiya qilinadi, shilliq qavat bilan tegadigan buyumlar esa kamida yuqori darajali dezinfeksiya talab qiladi. Bu farq tamoyil jihatidan muhim, chunki ular ta'rif va rejimning noto'g'ri almashtirilishiga yo'l qo'ymaydi, shu bilan toifalar chegarasi aniq bo'ladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya darajalari",
+   "content": [
+    "Xalqaro yondashuvda dezinfeksiya uch darajaga bo'linadi: yuqori, oraliq va past. Yuqori darajali dezinfeksiya bakterial sporalarning yuqori miqdoridan tashqari barcha mikroorganizmlarni o'ldiradi, oraliq daraja mikobakteriyalar, ko'pchilik viruslar va bakteriyalarni, past daraja esa ayrim viruslar va bakteriyalarni yo'q qiladi, bunda daraja vositaning samaradorligini bildiradi va tanlovga ta'sir qiladi [4].",
+    "Yuqori darajali dezinfeksiya an'anaviy tarzda instrument ustidagi barcha mikroorganizmlarni, bakterial sporalarning kam miqdoridan tashqari, to'liq yo'qotish deb ta'riflanadi. Dezinfeksiyaning darajasi buyumning infeksiya xavfi toifasiga bog'liq: kritik bo'lmagan buyumlar uchun past darajali, yarimkritik buyumlar uchun kamida yuqori darajali dezinfeksiya talab qilinadi, ya'ni xavf darajasi tanlovni belgilaydi [5]."
+   ]
+  },
+  {
+   "heading": "Usullari",
+   "content": [
+    "Dezinfeksiya usullari mexanik, fizik va kimyoviy guruhlarga bo'linadi. Mexanik usullar qoqish, silkitish, supurish, changyutgich bilan tozalash, kir yuvish va xonalarni shamollatishdan iborat bo'lib, ular ob'ektlarda mikroorganizmlar sonini kamaytiradi. Masalan, changyutgich changi bilan birga mikroblarning 98 foizigacha yo'qotadi, shamollatish esa havodagi mikroblarni keskin kamaytiradi [2, 3].",
+    "Fizik usullar yondirish, qizdirish, pishirish, qaynatish, quruq issiq havo, quyosh nuri va radioaktiv nurlanishga asoslangan, kimyoviy usullar esa bakteritsid, sporotsid, virulitsid va fungitsid ta'sirli preparatlarni, masalan oksidlovchilar, galoid preparatlar, ammoniy birikmalari, spirtlar va aldegidlarni qo'llashga tayanadi, ular ko'pincha birgalikda qo'llanadi va bir-birini to'ldiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vositani tanlashga qo'yiladigan talablar",
+   "content": [
+    "Dezinfeksiya tadbirlarida vositalarning xavf sinfi hisobga olinishi hamda inson va atrof-muhitga zarar yetkazmaslik uchun III-IV xavf sinfiga kiruvchi vositalardan foydalanish lozim. Ta'lim tashkilotlarida faqat IV xavf sinfiga kiruvchi vositalar qo'llanadi, vositadan foydalanishda esa uni qo'llash bo'yicha ko'rsatmaga rioya qilish talab etiladi, bu inson va muhit xavfsizligini ta'minlaydi [1].",
+    "Samaradorlik vositaning konsentratsiyasi, ta'sir muddati, harorat, pH, organik va noorganik ifloslik, biologik pardalar hamda mikroorganizmlarning dastlabki soniga bog'liq. Shu sababli ta'rifda ko'rsatilgan maqsadga erishish uchun avval tozalash, keyin dezinfeksiya talab etiladi, bunda eng chidamli mikroorganizm ta'sir vaqtini belgilaydi, shuning uchun ta'rifdagi maqsad bilan natija tekshiriladi [5]."
+   ]
+  },
+  {
+   "heading": "Sifat mezonlari",
+   "content": [
+    "Profilaktik dezinfeksiya sifati surtmalar bilan tekshiriladi: tuman va shahar markazidan olingan surtmalarda E. coli bakteriyalari 5 foizgacha, olis va chekka hududlarda esa 3 foizgacha aniqlansa, tadbirlar sifatli o'tkazilgan hisoblanadi. Bu ta'rifning amaliy tomoni bo'lib, dezinfeksiya natijasini o'lchash imkonini beradi, shu bois natija doimo nazoratga olinadi [1].",
+    "O'choqli dezinfeksiya sifati musbat natijali surtmalarda patogen bo'lmagan mikroflora 5 foizdan oshmasligi, vosita qoldig'ining manfiy ekspress test bo'yicha 5 foizdan oshmasligi va qoniqarsiz tahlillar 5 foizdan oshmasligi bilan baholanadi. O'z vaqtida, ya'ni 24 soat ichida va kamida 95 foiz qamrov bilan o'tkazilishi ham shart [1]."
+   ]
+  },
+  {
+   "heading": "Ta'rifni to'g'ri qo'llash",
+   "content": [
+    "Ta'rif dezinfeksiyani faqat kimyoviy vositalar bilan ishlov berishga tenglashtirmasligi, uni faqat o'choq bilan cheklamasligi hamda sterilizatsiya bilan chalkashtirmasligi kerak. Tashqi muhit ob'ektlari, ya'ni yuza, buyum, ajralma, suv va havo, shuningdek yuqish zanjirining uzilishi uning mazmunini belgilaydi, ya'ni uchala elementni birga qamrab olishi shart [1, 2, 4].",
+    "Dezinfeksiyani tashkil etishda ta'rifdagi maqsadga mos tadbirlar tizimi tanlanadi: manba aniqlanmaganda profilaktik, bemor yonida joriy, manba bartaraf etilgandan keyin yakuniy dezinfeksiya. Har bir tur uchun vosita sarfi, muddati va sifat mezonlari alohida belgilangani sababli, tushunchani shu talablar bilan bog'lash zarur, ya'ni mazmunan bir-biriga bog'langan [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Dezinfeksiyaning eng to'g'ri ta'rifi uni tashqi muhit ob'ektlarida patogen mikroorganizmlarni yo'q qilish orqali yuqish zanjirini uzishga va kasallik kelib chiqishining oldini olishga qaratilgan chora-tadbirlar majmui sifatida belgilaydi. U profilaktik, joriy va o'choqli turlarni qamrab oladi, dezinseksiya va deratizatsiyani o'z ichiga oladi hamda sterilizatsiyadan farq qiladi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 1-tom. Umumiy epidemiologiya masalalari (Dezinfeksiya va sterilizatsiyaning zamonaviy muammolari). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340.",
+  "Mirtazaev O.M. Epidemiologiya (15-bob. Profilaktik va epidemiyaga qarshi chora-tadbirlar; 15.2. Dezinfeksiya, dezinseksiya, deratizatsiya). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "Centers for Disease Control and Prevention. Sterilization or disinfection of medical devices (Guidelines for Infection Control in Healthcare Personnel, 1998 dan ko'chirma; arxivlangan sahifa). Atlanta: CDC, 1998 (arxiv nusxasi 2013). https://web.archive.org/web/20130707084526/http:/www.cdc.gov/HAI/prevent/sd_medicalDevices.html",
+  "Centers for Disease Control and Prevention. A rational approach to disinfection and sterilization; Factors affecting the efficacy of disinfection and sterilization. In: Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008. Atlanta: CDC, 2024. https://tools.cdc.gov/api/v2/resources/media/315970/content.html; https://tools.cdc.gov/api/v2/resources/media/315963/content.html"
+ ]
+}

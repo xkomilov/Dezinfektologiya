@@ -1,0 +1,109 @@
+{
+  "number": 94,
+  "title": "94. Kimyoviy dezinfeksiyalash vositalari qanday talablarga javob berishi kerak?",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Kimyoviy dezinfeksiyalash vositalari yuqumli kasalliklar qo'zg'atuvchilarini tashqi muhitda yo'qotish uchun ishlatiladi va ularning samaradorligi hamda xavfsizligi bir vaqtda ta'minlanishi kerak. Vosita mikroblarga yetarli darajada ta'sir qilishi, odam, hayvon va atrof-muhitga zarar yetkazmasligi, saqlash va tashishda barqaror bo'lishi lozim, aks holda tadbir kutilgan natijani bermaydi [1, 2, 3].",
+        "Ushbu mavzuda vositalarning xavf sinfi, ro'yxatdan o'tganligi, ta'sir doirasi, zaharlilik va ruxsat etilgan miqdorlari, tashqi omillarga chidamliligi, materiallar bilan mosligi, deratizatsiya va dezinseksiya vositalariga qo'yiladigan qo'shimcha talablar hamda saqlash, tashish va ishlatish qoidalari ketma-ket ko'rib chiqiladi. Milliy talablar xalqaro tamoyillar bilan taqqoslanadi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Xavf sinfi bo'yicha talab",
+      "content": [
+        "Dezinfeksiya tadbirlarini, ya'ni dezinfeksiya, dezinseksiya va deratizatsiyani o'tkazishda vositalarning xavf sinfi hisobga olinadi. Inson va atrof-muhitga zarar yetkazmaslik uchun III–IV xavf sinfiga kiruvchi vositalardan foydalanish lozim, bu guruhga nisbatan kam zaharli mahsulotlar kiradi va ular xodimlar hamda aholi uchun ham xavfsizroq hisoblanadi, ayniqsa yopiq va havosi cheklangan xonalarda [1].",
+        "Ta'lim tashkilotlarida talab qat'iyroq: u yerda faqat IV xavf sinfiga kiruvchi dezinfeksiya vositalaridan foydalaniladi. Dezinfeksiya vositalaridan foydalanishda ularni qo'llash bo'yicha ko'rsatmaga albatta rioya qilinadi, vositani o'zboshimchalik bilan boshqa konsentratsiyada ishlatish mumkin emas; eritma tayyorlashda ishlab chiqaruvchining sarf miqdori, ta'sir vaqti va xavfsizlik shartlari saqlanadi va xodimlarni ham himoya qiladi [1]."
+      ]
+    },
+    {
+      "heading": "Ro'yxatdan o'tganlik va sertifikat",
+      "content": [
+        "Davolash-profilaktika muassasalarida ishlatiladigan har bir dezinfeksiya vositasi O'zbekiston Respublikasi hududida ro'yxatdan o'tgan, muvofiqlik sertifikatiga va qo'llash ko'rsatmasiga ega bo'lishi kerak. Ehtiyoj ham aynan shunday ro'yxatdan o'tgan har bir vosita uchun alohida hisoblanadi va hisob-kitobga muassasa infeksion nazorat komissiyasi tomonidan tasdiqlangan hajm kiritiladi, bunda ishlov usuli, ya'ni artish yoki botirish ham hisobga olinadi [2].",
+        "Endoskoplar va boshqa murakkab buyumlarni qayta ishlashda ham faqat O'zbekistonda ishlatishga ruxsat etilgan yuvish va dezinfeksiyalash vositalari qo'llanadi. Oshxonada ishlatiladigan yuvish va yog' eritish vositalari ham Sog'liqni saqlash vazirligi tomonidan ma'qullangan va muvofiqlik sertifikatiga ega bo'lishi shart, shu sababli xarid qilishda sertifikat nusxasi talab etiladi [2]."
+      ]
+    },
+    {
+      "heading": "Ta'sir doirasi va samaradorlik",
+      "content": [
+        "Vosita keng antimikrob ta'sirga, ya'ni bakteritsid, virusotsid va fungitsid xossalarga ega bo'lishi, kasalxona shtammlariga ham samarali ta'sir qilishi kerak. Mikroorganizmlarda chidamlilik sekin shakllanishi yoki umuman shakllanmasligi, shuningdek vosita yuvish va dezinfeksiyalash xususiyatlarini birlashtirishi muhim afzallik hisoblanadi, ish eritmasini bir necha marta ishlatish imkoniyati ham iqtisodiy jihatdan foydali [2].",
+        "Xalqaro tajribada ham ideal dezinfeksiyalovchi vosita keng ta'sir doirasiga ega, tez ta'sir qiladi, suvda eriydi va yuvuvchi xususiyatga ega bo'lishi kerak. Tez ta'sir qilish muhim, chunki har bir vosita uchun ishlov vaqti aniq bo'ladi va bu vaqt qancha qisqa bo'lsa, tadbir davomiyligi shuncha kam bo'ladi [3]."
+      ]
+    },
+    {
+      "heading": "Zaharlilik va ruxsat etilgan miqdorlar",
+      "content": [
+        "Dezinfeksiya vositalarining suv havzalari suvidagi, atmosfera havosidagi va ishchi zona havosidagi ruxsat etilgan miqdori belgilanadi. Xlorli ishchi eritma uchun bu ko'rsatkichlar 0,2 mg/l, 0,6 mg/m³ va 5,2 mg/m³, kalsiy gipoxlorid uchun 0,24 mg/l, 0,1 mg/m³ va 6,0 mg/m³ bo'lib, oziq-ovqat mahsulotlarida bo'lishiga yo'l qo'yilmaydi [1].",
+        "Lizol uchun ruxsat etilgan miqdorlar 2,5 mg/l, 0,5 mg/m³ va 4,5 mg/m³, borat kislota uchun 1,5 mg/l, 0,3 mg/m³ va 3,3 mg/m³. Kemiruvchilarga qarshi vositalarda ruxsat etilgan miqdor ancha past: masalan, zookumarin uchun suv havzasida 0,0001 mg/l, atmosfera havosida 0,0006 mg/m³ va ishchi zonada 0,005 mg/m³ ruxsat etiladi [1]."
+      ]
+    },
+    {
+      "heading": "Tashqi omillarga chidamlilik",
+      "content": [
+        "Vosita tashqi omillar ta'sirida ish qobiliyatini yo'qotmasligi kerak, ya'ni qon, balg'am, najas kabi organik moddalar mavjudligida ham faol bo'lishi va sovun hamda yuvish vositalari bilan mos kelishi lozim. Organik moddalar dezinfeksiyalovchi vositaning ta'sirini susaytirib, uning mikroorganizm bilan tutashishiga ham to'sqinlik qiladi, shuning uchun ifloslangan yuza avval tozalanadi [3, 4].",
+        "Dezinfeksiya samaradorligiga mikroorganizmlar soni, qo'zg'atuvchining chidamliligi, vosita konsentratsiyasi, harorat, pH va ta'sir vaqti ham ta'sir qiladi. Shu sababli ishlovdan oldin buyumlar yoki yuzalar sinchiklab tozalanadi, ko'p qismli asboblar ajratib ishlanadi va vosita yorlig'idagi tartib saqlanadi, aks holda eritma ta'sir vaqti yetarli bo'lsa ham kutilgan samarani bermasligi mumkin [4]."
+      ]
+    },
+    {
+      "heading": "Materiallar bilan mosligi",
+      "content": [
+        "Vosita ishlov beriladigan buyum materialiga past agressivlikka ega bo'lishi kerak: u metallni korroziyaga uchratmasligi, mato, rezina, plastmassa buyumlarni buzmasligi lozim. Tibbiy buyumlar uchun vosita ishlab chiqaruvchi ko'rsatmasidagi mosligi alohida tekshiriladi, aks holda asbob xizmat muddati qisqaradi, qimmat jihozlar esa vaqtidan oldin ishdan chiqadi va tadbir xarajati oshadi [2, 3].",
+        "Masalan, gipoxloritlar yuqori konsentratsiyada, 500 ppm dan ortiq bo'lganda, metallarni korroziyaga uchratadi va gazlamani oqartiradi, uzoq tutashganda ham plastmassa va rezinaga zarar yetkazadi. Shu sababli buyumlar 30 daqiqadan ortiq eritmada ushlanmaydi, eritmalar esa kerakli konsentratsiyada tayyorlanadi, chunki ortiqcha konsentratsiya sirt shikastlanishini kuchaytiradi, past konsentratsiya esa samaradorlikni kamaytiradi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Barqarorlik va yaroqlilik muddati",
+      "content": [
+        "Vosita saqlash va tashish davomida barqaror bo'lishi, ish eritmasi esa ko'p martalab ishlatilishga yaroqli bo'lishi kerak. Yaroqlilik muddati tugaganda yoki foydalanib bo'lmaslik belgilari paydo bo'lganda, ya'ni vosita rangi o'zgarganda yoki yot moddalar bo'lganda, u ro'yxatdan chiqariladi va utilizatsiya qilinadi, ish eritmasini ko'p martalab ishlatish imkoniyati esa qo'llash ko'rsatmasiga muvofiq aniqlanadi [1, 2].",
+        "Ayrim vositalar ish konsentratsiyasida beqaror: xlor ajratuvchi eritmalar yorug'lik, issiqlik va og'ir metallar ta'sirida parchalanadi, bug'langanda faol xlor miqdori keskin kamayadi. Shu bois suyultirilgan gipoxlorit eritmasi har kuni yangi tayyorlanadi va yorug'lik o'tkazmaydigan idishda saqlanadi, ochiq idishda qoldirilmaydi; eritma tayyorlangan sana yorliqda qayd etilib, muddati o'tgan eritma ishlatilmaydi [4]."
+      ]
+    },
+    {
+      "heading": "Deratizatsiya vositalariga qo'shimcha talablar",
+      "content": [
+        "Deratizatsiya vositalari repellent ta'sirga ega bo'lishi kerak. Ularni tanlashda obyektning xususiyatlari, kemiruvchilarning turi va vositalarga chidamliligi hamda rodentitsidning ta'sir etuvchi moddasi va konsentratsiyasi, o'tkir yoki surunkali ta'siri, qo'llash shakli va usuli, odam va hayvonlar uchun zaharliligi hisobga olinadi, shuningdek xo'rak tayyorlash uchun kamida 12 m² maydonli maxsus xona kerak bo'ladi [1].",
+        "Xo'raklar odamlar va uy hayvonlari kira olmaydigan joylarda raqamlangan konteynerlarga joylanadi va ta'siri atrof-muhitga tarqalmasligi, oziq-ovqat mahsulotlari, dori-darmon va kundalik buyumlarga tushmasligi lozim. Birinchi va ikkinchi avlod antikoagulyantlari kumulyativ ta'sirga ega bo'lgani uchun bolalar va uy hayvonlaridan uzoqda, oziq-ovqat mahsulotlari va yem-xashakdan ham alohida holda qo'llanadi [1]."
+      ]
+    },
+    {
+      "heading": "Dezinseksiya vositalarini tanlash",
+      "content": [
+        "Dezinseksiya vositalarini tanlashda obyektning turi, toifasi va sanitar-texnik holati, bo'g'imoyoqlilarning turi, rivojlanish bosqichi va insektitsidlarga chidamliligi hamda vositaning repellent xususiyatlari inobatga olinadi. Turar joy va unga tutash obyektlarda sovuq va issiq tuman usullari bilan ishlov berishga yo'l qo'yilmaydi, xonalarda ishlov esa yopiq darcha va derazalarda o'tkaziladi, tugagach xona shamollatiladi [1].",
+        "Dezinseksiya vaqtida oziq-ovqat mahsuloti germetik yopiladigan idishga solinishi yoki germetik qadoqlangan bo'lishi kerak. Dezinseksiya vositasi oziq-ovqat mahsulotiga tushsa, mahsulot yo'q qilinadi, ishlovdan keyin esa xonalar shamollatilib, namli tozalash o'tkaziladi, shuning uchun vosita qoldig'i odamlarga xavf solmaydi; ishlov obyektda ish vaqti tugaganidan keyin yoki dam olish kunlarida o'tkaziladi [1]."
+      ]
+    },
+    {
+      "heading": "Saqlash xonasiga qo'yiladigan talablar",
+      "content": [
+        "Dezinfeksiya, dezinseksiya va deratizatsiya vositalari saqlanadigan omborxona quruq, yorug' bo'lishi, devorlari silliq va suvalgan, poli esa sementlangan yoki asfaltlangan bo'lishi lozim. Omborxonalar metall eshik, deraza romlaridagi panjara, qo'riqlash signalizatsiyasi, seyf yoki metall shkaf hamda metall stellaj va yog'och tokchalar bilan jihozlanadi, ular tabiiy shamollatish tizimiga ega bo'ladi [1].",
+        "Tashkilotning xonalarida ventilyatsiya, yoritish tizimi, markaziy suv tarmog'iga ulangan qo'l yuvish moslamasi, o'lchov idishlari, tarozi, sanitar ishlov uchun yuvinish vannasi va zaharlanishda birinchi yordam uchun dori qutisi bo'lishi shart. Dezinfeksiya xizmatini amalga oshiruvchi tashkilotni jamoat binolarida joylashtirishga yo'l qo'yilmaydi, xodimlar uchun shaxsiy shkafli kiyinish xonasi ajratiladi [1]."
+      ]
+    },
+    {
+      "heading": "Saqlash va tashish tartibi",
+      "content": [
+        "Vositalar to'g'ridan-to'g'ri quyosh nurlaridan himoyalangan holda, ishlab chiqaruvchining shikastlanmagan va zich yopilgan qadog'ida, yorliqda zaharli so'zi bo'lgan holda saqlanadi. Tara yorlig'i va ishchi eritma tayyorlash ko'rsatmasi butun saqlash davomida saqlanadi, omborda shaxsiy buyumlar, oziq-ovqat va ichimlik suvi saqlash, ovqatlanish hamda chekish mumkin emas, yaroqlilik muddati o'tgan vosita esa ro'yxatdan chiqariladi [1].",
+        "Vositalar faqat shu maqsad uchun mo'ljallangan maxsus transportda, quyosh nuri va past haroratdan himoyalangan holda tashiladi. Transport kuzovi qayta ishlashga chidamli materialdan bo'lishi, sochilgan vosita bo'lsa, dezaktivatsiya va tozalash o'tkazilishi, vagondan tushirishda esa ochishdan oldin yorlig'i tekshirilishi kerak, tarqatishda esa tayyorlovchi rekvizitlari ko'rsatilgan yorliq ochilmasligi lozim [1]."
+      ]
+    },
+    {
+      "heading": "Foydalanish va hisobga olish",
+      "content": [
+        "Qayta ishlangandan keyin ortib qolgan vositalar ish kuni oxirida omborga qaytariladi. Vositalar saqlangan taralar qoldiqlardan tozalanib, kalsiylangan soda eritmasining 3–5 foizlisi, ya'ni 10 l suvga 300–500 g bilan yuviladi, eritma tarada kamida 6 soat turadi, so'ng tara oqar suvda ikki marta yuviladi va tarada qoldiq vosita qolmasligi ta'minlanadi [1].",
+        "Vositalarning olib kelinishi, sarflanishi, qabul qilinishi va tarqatilishi maxsus jurnalda qayd etib boriladi. Xodimlar xavfsizlik qoidalariga rioya qiladi, birinchi tibbiy yordam dori qutisi va shaxsiy himoya vositalari bilan ta'minlanadi, tibbiy ko'rikdan o'tadi, zaharlanish yuz berganda esa maxsus tartib bo'yicha yordam ko'rsatiladi, tashkilotda bunday holatlar uchun mo'ljallangan dori qutisi esa doim tayyor turadi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Kimyoviy dezinfeksiyalash vositasi III–IV xavf sinfiga kiruvchi, ro'yxatdan o'tgan va sertifikatlangan, keng ta'sir doirasiga, past zaharlilikka, tashqi omillarga chidamlilikka, materiallar bilan moslikka va saqlashda barqarorlikka ega bo'lishi, ta'lim tashkilotlarida esa IV xavf sinfida bo'lishi lozim. Saqlash, tashish va ishlatish qoidalariga rioya etilishi xavfsizlikni ta'minlaydi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (dezinfeksiya vositalariga ehtiyojni hisoblash ilovasi). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+  ]
+}

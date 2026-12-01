@@ -1,0 +1,111 @@
+{
+ "number": 117,
+ "title": "117. Shigellyozning etiologiyasi, epidemiologiyasi va profilaktikasi",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shigellyoz, ya'ni bakterial dizenteriya, asosan yo'g'on ichakning yallig'lanishi bilan kechadigan o'tkir, ba'zan surunkali yuqumli kasallikdir. Qo'zg'atuvchi odam najasi bilan ajraladi va fekal-oral mexanizm bilan oziq-ovqat, suv va maishiy aloqa orqali boshqa odamga o'tadi. Shu sababli profilaktikaning asosi yuqish yo'llarini uzish va bemorlarni erta aniqlashdir. Kasallik ayniqsa bolalar jamoalarida tez tarqaladi [1, 4, 5].",
+    "Ushbu mavzuda qo'zg'atuvchining tuzilishi va chidamliligi, infeksiya manbai, yuqish yo'llari, mavsumiylik, tarqalish, yashirin davr, bemorni aniqlash va yotqizish, muloqotdagilar ustidan kuzatuv, dezinfeksiya, dispanser hamda sanitariya choralari ketma-ket ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya tartibidan olinadi, xalqaro ma'lumotlar esa umumiy tamoyillarni ko'rsatadi. Shu asosda amaliy xulosalar beriladi [1, 2, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Shigellalar tasnifi va toksinlari",
+   "content": [
+    "Dizenteriya qo'zg'atuvchilari enterobakteriyalar oilasiga mansub shigellalar bo'lib, to'rt tur farqlanadi: Shigella dysenteriae, S. flexneri, S. boydii va S. sonnei. Ular morfologik jihatdan bir-biridan farq qilmaydi, ammo biokimyoviy va serologik xususiyatlari bilan ajraladi. Shu belgilar laboratoriyada turni aniqlash va epidemiologik tahlil uchun asos bo'ladi. S. dysenteriae 12, S. boydii 18 serovarga bo'linadi [1, 3].",
+    "Shigella dysenteriae ekzotoksin va endotoksin ishlab chiqaradi, boshqa turlar faqat endotoksin hosil qiladi. Shuning uchun S. dysenteriae 1-tur og'ir kechadi va jahonda alohida xavfli hisoblanadi, boshqa turlar yengilroq o'tadi. Rivojlangan mamlakatlarda S. sonnei, rivojlanayotgan mamlakatlarda esa S. flexneri ko'proq uchraydi, bu farq epidemiologik tahlilda hisobga olinadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Morfologiya va tashqi muhitdagi chidamlilik",
+   "content": [
+    "Shigellalar harakatsiz, spora hosil qilmaydigan gramm-manfiy tayoqchalardir. Tashqi muhit omillariga chidamliligi yuqori emas: Zonne shigellasi yuqori, Fleksner shigellasi o'rtacha chidamlilikka ega. Qulay harorat va namlikda ular oziq-ovqatda bir necha kun, najasda ikki haftagacha saqlanadi, shu sababli ifloslangan mahsulot yoki buyum yuqish omiliga aylanadi. Shu sababli nazorat qo'l va idishlarga qaratiladi [1].",
+    "Shigellalar quyosh nuriga sezgir, nordon muhitda bir necha soatda nobud bo'ladi, dezinfeksiya vositalari va yuqori harorat ta'sirida bir zumda o'ladi. Bu xususiyat dezinfeksiya tadbirlarining samaradorligini asoslaydi. Biroq oz miqdordagi bakteriyani yutish ham kasallik chaqirishi mumkin, shu sababli qo'l, idish-tovoq va kran, eshik tutqichlari kabi buyumlarning toza saqlanishi muhim [1, 5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va moyillik",
+   "content": [
+    "Dizenteriya qo'zg'atuvchisi manbai bemorlar, tranzitor tashuvchilar va rekonvalessentlardir. Bakteriyalar najas bilan ajraladi, shuning uchun nafaqat o'tkir bemor, balki yaqinda kasallangan odam ham atrofdagilarga xavf soladi. Tashuvchilik bolalar muassasalari va oziq-ovqat korxonalarida ayniqsa xavfli, chunki bir kishi ko'plab odamni zararlashi mumkin. Shu sababli kasallik belgilari yo'qolgandan keyin ham gigiyena qoidalariga rioya qilinadi [1, 5].",
+    "Eng ko'p besh yoshgacha bolalar kasallanadi, lekin har qanday yoshdagi odam kasal bo'lishi mumkin. Ko'p hollarda epidemiyalar bolalar muassasalari va maktablarda yuz beradi, sayohatchilar, sanitariyasi yomon joylarda yashovchilar va uysizlar xavf ostida. Xavfsiz suv va sanitariyaga kirish imkoni kam bolalarda diareya kasalliklari ko'p uchraydi. Kasallik oilada ham tez tarqaladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi, yo'llari va omillari",
+   "content": [
+    "Yuqish mexanizmi fekal-oral bo'lib, alimentar, suv va maishiy-aloqa yo'llari orqali amalga oshadi. Alimentar yo'lda Zonne qo'zg'atuvchisi ko'proq zararlangan sabzavot, non, sut, sut mahsulotlari va yetarli termik ishlov berilmagan yarim tayyor mahsulotlar orqali tarqaladi. Suv yo'lida ifloslangan vodoprovod, quduq, buloq va ochiq suv havzalari orqali asosan Fleksner qo'zg'atuvchisi yuqadi [1].",
+    "Maishiy-aloqa yo'lida ifloslangan qo'l, idish-tovoq, ko'rpa-to'shak, kiyim, o'yinchoq, kran va eshik tutqichlari omil bo'ladi, bu yo'l Fleksner va Zonne dizenteriyasiga xos. Hovuz, ko'l va boshqa ochiq suv havzalaridagi suvni yutish ham xavfli. Kasallik tarqoq, guruhli va epidemiya ko'rinishida namoyon bo'ladi, epidemik va pandemik holatlar esa kamdan-kam uchraydi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Mavsumiylik va epidemik ko'rinishlar",
+   "content": [
+    "Dizenteriya yil davomida qayd etiladi, mavsumiy ko'tarilish may-iyun oylariga, kamayish oktyabr-noyabr oylariga to'g'ri keladi. Ichimlik suvi va oziq-ovqat mahsulotlari shigellalar bilan ifloslansa, kasallanish ommaviy va guruhli tarzda kuzatiladi. Shu sababli mavsum oldidan suv ta'minoti va ovqatlanish obyektlari nazorati kuchaytiriladi. Shuning uchun profilaktik choralar may oyidan oldin boshlanadi [1].",
+    "Guruhli kasallanish ko'pincha bolalar muassasalari, maktablar va umumiy ovqatlanish obyektlarida paydo bo'ladi, chunki odamlar zich bo'lib, qo'l gigiyenasi buzilsa, bakteriya tez tarqaladi. Bunday vaziyatda epidemiologik tekshiruv o'tkaziladi, bemorlar ajratiladi va muloqotdagilar tibbiy kuzatuvga olinadi. Suv va oziq-ovqat bo'yicha namunalar tekshiriladi. Bu tadbirlar o'choqda yangi holatlar paydo bo'lishini to'xtatadi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Tarqalishi va jamoat salomatligidagi ahamiyati",
+   "content": [
+    "Diareya bolalar o'limining yetakchi sabablaridan biri bo'lib, yiliga taxminan 443 ming besh yoshgacha bolaning o'limiga olib keladi. Qonli diareya dizenteriya deb ataladi. Shigella diareya qo'zg'atuvchilari qatoriga kiradi va ayniqsa xavfsiz suv hamda sanitariya yetishmaydigan mamlakatlarda keng tarqalgan. Shu sababli bolalarda diareyaning har bir holati e'tibor bilan baholanadi [4].",
+    "AQShda shigellyoz bilan yiliga taxminan 450 ming kishi kasallanadi, S. sonnei bu mamlakatda eng ko'p uchraydi, S. dysenteriae va S. boydii kam. Rivojlanayotgan mamlakatlarda esa S. dysenteriae 1-tur o'ldiruvchi bo'lishi mumkin. Xavfsiz suv, sanitariya va gigiyena shigellyoz yukini kamaytirishning asosiy yo'li hisoblanadi. Shu bois nazorat tadbirlari ham shu omillarga yo'naltiriladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik ko'rinish",
+   "content": [
+    "Belgilar odatda zararlanishdan 1-2 kun keyin boshlanadi va taxminan 7 kun davom etadi. Bemorlarning ko'pida qonli yoki uzoq davom etadigan diareya, isitma, qorin og'rig'i va ichak bo'sh bo'lsa ham hojat qilish istagi kuzatiladi. Yengil shakllarda kasallik antibiotiksiz 5-7 kunda o'tadi, faqat suyuqlik va dam olish kerak bo'ladi [5].",
+    "Diareyada asosiy xavf suvsizlanish bo'lib, u ayniqsa yosh bolalarda tez rivojlanadi. Og'ir va o'rtacha og'irlikdagi shakllarda bemorlar shifoxonaga yotqiziladi. Yo'qotilgan suyuqlikni ichiriladigan regidratatsiya eritmasi bilan to'ldirish asosiy davo choralaridan biri, sink qo'shimchasi esa diareya davomini qisqartiradi. Davolanmagan bemor atrofdagilar uchun manba bo'lib qoladi. Shu bois diareya paydo bo'lishi bilanoq suyuqlik berish boshlanadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Bemorni aniqlash va xabar berish",
+   "content": [
+    "O'tkir ichak kasalligiga gumon qilingan bemorlarni shifokor yoki feldsher tibbiy ko'rik, uyma-uy yurish va dispanserizatsiyaning barcha bosqichlarida aniqlaydi. Tashxis epidemiologik anamnez, klinik belgilar va laboratoriya xulosasiga asoslanadi. Bemor aniqlanganda 12 soat ichida telefon orqali hududiy markazga xabar beriladi, 58/U shaklidagi tezkor xabarnoma 24 soat ichida yuboriladi [1].",
+    "Qusuq massa, yuvilgan oshqozon suvi va najas namunalari etiotrop davo boshlanishidan oldin olinadi. Namuna maxsus yopiladigan idishda yo'llanma bilan 2 soat ichida bakteriologiya laboratoriyasiga yetkaziladi, yetkazib bo'lmasa muzlatgichda saqlanib, 12 soat ichida topshiriladi. Shifoxonaga yotqiziladigan bemordan namuna qabul bo'limida olinadi, shu bilan natija ishonchli bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Yotqizish va shifoxonadan chiqarish",
+   "content": [
+    "Kasallikning og'ir va o'rtacha og'irlikdagi shakli bilan og'rigan yosh bolalar hamda boshqa kasalliklar tufayli juda holsizlangan bemorlar shifoxonaga yotqiziladi. Epidemiologik ko'rsatma bo'yicha yashash joyida tadbirlar uchun sharoit bo'lmaganda ham yotqiziladi, oziq-ovqat va unga tenglashtirilgan korxona ishchilari tashxisni aniqlash uchun barcha holatlarda yotqiziladi. Shu tarzda tashxis tezroq tasdiqlanadi [1].",
+    "Oziq-ovqat korxonasi xodimlari, bolalar muassasalari va maktab-internatlarga qatnovchi bolalar davo kursidan 1-2 kun o'tgach bir marta bakteriologik tekshiriladi. Boshqa toifa bemorlar klinik sog'ayganidan keyin uyiga javob beriladi. Tekshiruvda musbat natija chiqsa davo takrorlanadi, shu davrda ular dispanser kuzatuviga olinadi va oziq-ovqat bilan bog'liq ishdan chetlatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik tekshiruv va muloqotdagilar kuzatuvi",
+   "content": [
+    "Epidemiologik tekshiruvdan maqsad infeksiya manbai, omillar va yuqish sharoitlarini erta aniqlash, tarqalish chegarasini belgilash hamda tadbirlarni o'tkazishdir. U epidemiologik ahamiyatga ega obyektlar xodimlari, maktabgacha muassasalarga qatnovchi bolalar va 2 yoshgacha uyushmagan bolalar orasida kasallik qayd etilganda, shuningdek bir o'choqda bir necha holat bo'lganda o'tkaziladi. Boshqa hollarda tekshiruv soni epidemiolog tomonidan belgilanadi [1].",
+    "Bemor bilan muloqotda bo'lganlar ustidan tibbiy kuzatuv 7 kun davom etadi. Har kuni sog'liq so'raladi, ko'rik o'tkaziladi, ich ketishi kuzatiladi va termometriya bajariladi. Jamoada kattalar va bolalar o'rtasida bir vaqtda kasallanish bo'lsa, muloqotdagilar bakteriologik tekshiriladi. Kuzatuv ma'lumotlari bolaning rivojlanish tarixi va ambulator kartasiga yoziladi. Bu ma'lumotlar tahlilda ishlatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "Bakterial dizenteriya o'choqlarida o'choqli (yakuniy) dezinfeksiya majburiy va bemor shifoxonaga yotqizilgan yoki jamoadan ajratilgan paytdan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi. Bitta o'choq uchun 1 litr 0,5 foizli natriy gipoxlorid, 1 litr 2 foizli septodez yoki 600 g kalsiy gipoxlorid sarflanadi, qorin tifi va paratif uchun ham shunday [2].",
+    "Dezinfeksiya bemor yotgan joy kirish eshigidan boshlab ketma-ketlikda olib boriladi: polga eritma purkaladi, ajralmalar va ovqat qoldiqlari zararsizlantiriladi, idishlar qopqoqli idishga yig'iladi, jihozlar va devorlar 2 m balandlikkacha ishlanadi. Sifat surtmalar bilan baholanadi, qoniqarsiz natijada ishlov takrorlanadi, ishlar F.323/U shaklida qayd etiladi. Yakuniy dezinfeksiyadan keyin xonalar shamollatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Dispanser kuzatuvi va sanitariya choralari",
+   "content": [
+    "Ichak infeksiyasidan sog'ayib chiqqan oziq-ovqat va unga tenglashtirilgan korxona ishchilari 1 oy dispanser kuzatuvida bo'ladi va shu davrda 2-3 kun oralatib 2 marta tekshiriladi. Maktabgacha muassasa va maktab-internat bolalari ham 1 oy kuzatuvda bo'ladi, bakteriologik tekshiruv ko'rsatma bo'yicha o'tkaziladi. Surunkali ichburug'li bemorlar 6 oy dispanser kuzatuvida bo'lib, har oy tekshiriladi [1].",
+    "Xalqaro amaliyotda profilaktika xavfsiz ichimlik suvi, takomillashgan sanitariya, sovun bilan qo'l yuvish, taglikni to'g'ri yo'q qilish, oziq-ovqat gigiyenasi va sog'liq ta'limiga asoslanadi. Kasal odam ovqat tayyorlamasligi, cho'milmasligi, maktab, tibbiyot, oziq-ovqat va bolalar parvarishi ishidan uyda qolishi kerak. Maxsus korxonada ishlab chiqarilgan mahsulot bilan bog'liq kasallik qayd etilsa, korxona faoliyati to'xtatiladi [1, 4, 6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shigellyoz fekal-oral mexanizm bilan oziq-ovqat, suv va maishiy aloqa orqali yuqadi, qo'zg'atuvchi oz miqdorda ham kasallik chaqiradi. Profilaktika bemorni erta aniqlash va 12 soat ichida xabar berish, yotqizish, muloqotdagilarni 7 kun kuzatish, 24 soat ichida yakuniy dezinfeksiya, suv va oziq-ovqat nazorati hamda 1-6 oylik dispanser kuzatuviga asoslanadi [1, 2, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2015-yil 25-martdagi 122-son buyrug'i. Respublika aholisi o'rtasida ich terlama, paratif, salmonellyoz va o'tkir ichak kasalliklarga qarshi olib borilayotgan chora-tadbirlarni takomillashtirish to'g'risida (1-ilova: o'tkir ichak infeksiyalarini olish borasida sanitariya-gigiyenik, profilaktik va epidemiyaga qarshi chora-tadbirlarni tashkil etish hamda amalga oshirish to'g'risidagi yo'riqnoma). Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 436.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Pokrovskiy V.I. (tahr.). Rukovodstvo po epidemiologii infektsionnykh boleznei. T. 2. Chastnaya epidemiologiya. Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2339.",
+  "World Health Organization. Diarrhoeal disease (fact sheet). Geneva: WHO, 2024. https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+  "Centers for Disease Control and Prevention. About Shigella Infection. Atlanta: CDC, 2024. https://www.cdc.gov/shigella/about/index.html",
+  "Centers for Disease Control and Prevention. Preventing Shigella Infection. Atlanta: CDC, 2024. https://www.cdc.gov/shigella/prevention/index.html"
+ ]
+}

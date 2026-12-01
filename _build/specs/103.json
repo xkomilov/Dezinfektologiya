@@ -1,0 +1,105 @@
+{
+  "number": 103,
+  "title": "103. Infeksiya manbalari sifatida kemiruvchilarning umumiy tasnifi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Kemiruvchilar o'ta xavfli va yuqumli kasalliklarning qo'zg'atuvchisini saqlaydigan, tashqi muhitga ajratadigan va odamga o'tkazadigan hayvonlar guruhidir. Ular zoonoz infeksiyalarda asosiy rezervuar, ba'zan esa ikkilamchi manba bo'lib xizmat qiladi, shu sababli deratizatsiya epidemiyaga qarshi tadbirlar tizimining doimiy qismi hisoblanadi. Ularning roli sinantrop va yovvoyi turlarda turlicha namoyon bo'ladi [1, 2, 4].",
+        "Ushbu mavzuda kemiruvchilarning epidemiologik ahamiyati, ekologik tasnifi, sinantrop va yovvoyi turlari, tabiiy hamda antropurgik o'choqlari, ular orqali tarqaladigan kasalliklar, yuqish yo'llari, epizootiya xususiyatlari, baholash mezonlari va nazorat tamoyillari ketma-ket ko'rib chiqiladi. Milliy sanitariya qoidalari asos qilib olingan, xalqaro yondashuv ularni to'ldiradi. Shu tariqa mavzu yaxlit tasavvur beradi [1, 2, 7]."
+      ]
+    },
+    {
+      "heading": "Epidemiologik ahamiyati",
+      "content": [
+        "Deratizatsiya turli xil o'ta xavfli va yuqumli kasalliklarning tashuvchisi bo'lgan kemiruvchilarni kamaytirish yoki yo'qotishga qaratilgan tadbirlar majmuidir. Bu aniqlama kemiruvchilarning faqat zararkunanda emas, balki infeksiya zanjirining bo'g'ini ekanini ko'rsatadi. Kemiruvchilarning ektoparazitlari ham qo'zg'atuvchi tarqatishda ishtirok etadi, shuning uchun tadbirlar ikkalasiga birdek qaratiladi. Bu yondashuv deratizatsiyani dezinseksiya bilan bog'laydi [1, 2].",
+        "Respublika o'lat profilaktika markazi o'lat va tulyaremiyaning tabiiy o'choqlarida kemiruvchilar hamda ularning burga va kanalarini muntazam o'rganadi. Qo'zg'atuvchining asosiy va ikkilamchi manbalari bo'lgan kemiruvchilar soni, dinamikasi va migratsiyasi baholanadi, epizootik holat bashorat qilinadi. Shu asosda dezinseksiya va deratizatsiya tadbirlari rejalashtiriladi. Natijada tadbirlar aniq hudud va muddatga bog'lanadi [2]."
+      ]
+    },
+    {
+      "heading": "Ekologik tasnif",
+      "content": [
+        "Kemiruvchilar inson yashash muhitiga bog'liqligiga qarab uch guruhga bo'linadi: sinantrop, yarim sinantrop va yovvoyi turlar. Sinantroplar odam bilan yonma-yon, bino va aholi punktlarida yashaydi. Yarim sinantroplar shahar chekkalarini egallaydi, yovvoyi turlar esa ochiq biotoplarda uchraydi va tabiiy o'choqlarni saqlab turadi. Har bir guruh o'ziga xos nazorat usulini talab qiladi [4, 6].",
+        "Bu bo'linish epidemiologik xavfni baholashda muhim, chunki infeksiya qo'zg'atuvchisining aylanish zanjiri turlar orasida farq qiladi. Masalan, psevdotuberkulyoz va ichak iersinioz qo'zg'atuvchilari sinantrop turlarda, ya'ni kulrang kalamush va uy sichqonida doimiy aniqlanadi, yarim sinantrop dala sichqonlarida esa ancha tez-tez topiladi. Shu sababli tadbirlar turga mos holda tanlanadi va natijasi tekshiriladi [6]."
+      ]
+    },
+    {
+      "heading": "Sinantrop kemiruvchilar",
+      "content": [
+        "Qora va kulrang kalamushlar sinantrop kemiruvchilarga kiradi. Ular o'latni tabiiy o'choqlardan olib, ikkilamchi o'choq hosil qiladi; bu odamlar uchun jiddiy xavf tug'diradi, chunki kalamushlar odamlar bilan yonma-yon yashaydi. O'rta asrlarda kasallikning odamlar orasida tarqalishi doimo kalamushlar epizootiyasi bilan bog'liq bo'lgan. Shuning uchun aholi punktlarida nazorat doimiy bo'ladi [3, 4].",
+        "Sinantrop o'choqda qo'zg'atuvchining asosiy saqlovchilari kanalizatsiya quvurlari, zovurlar, ariqlar, kanallar va uy tomlarida yashovchi kulrang hamda qora kalamushlardir. Bunday o'choq kalamush, shahar yoki port o'chog'i deb ham ataladi. Shaharlarda sinantrop kemiruvchilar va uy sichqonlari burgalarida ham bir qator infeksiyalar qo'zg'atuvchisi uchraydi. Bu turlar odam yashaydigan joylarda qulay sharoit topadi [3, 5]."
+      ]
+    },
+    {
+      "heading": "Yovvoyi kemiruvchilar",
+      "content": [
+        "O'latning tabiiy o'choqlarida qo'zg'atuvchini saqlashda katta qum sichqon, tushkan va qizil dumli qum sichqon, yumronqoziq, tovushqoncha va yovvoyi kalamushlar asosiy o'rin tutadi. O'latning qo'zg'atuvchisi qariyb 300 turdagi hayvonga yuqishi aniqlangan, ularning ko'pchiligini kemiruvchilar tashkil etadi. Qo'zg'atuvchi ularning populyatsiyasida davriy epizootiya shaklida aylanadi, shu sababli kuzatuv muntazam olib boriladi [3].",
+        "O'latga sezgir ayrim kemiruvchilar, masalan yumronqoziq, kasallangach uyquga ketadi, kasallik ularda yashirin kechadi va keyingi yilning bahor hamda kuzida ular yana infeksiya manbasiga aylanadi. Bahorda yangi tug'ilgan kemiruvchilar qo'zg'atuvchiga juda mayil bo'ladi, shu sababli epizootik jarayon davom etadi. Shu bilan qo'zg'atuvchi keyingi mavsumda ham saqlanib qoladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Tabiiy va antropurgik o'choqlar",
+      "content": [
+        "O'latning ikki turdagi o'chog'i ajratiladi: birinchisi tabiiy birlamchi, ya'ni yovvoyi o'lat o'chog'i bo'lib, unda qo'zg'atuvchini turli kemiruvchilar saqlaydi. Ikkinchisi sinantrop yoki antropurgik o'choqdir. O'latning tabiiy o'choqlari Antarktidadan boshqa barcha qit'alarda uchraydi, O'zbekiston hududida ham mavjud. Antropurgik o'choq odamning xo'jalik faoliyati bilan bog'liq bo'lib, shahar va qishloq sharoitida shakllanishi mumkin [3].",
+        "Zoonoz infeksiyalarning tabiiy va antropurgik o'choqlarida deratizatsiya epidemik va sanitariya-gigiyena ko'rsatkichlariga qarab, o'choqli tarzda o'tkaziladi. Aholi punktlari hududida hamda yuqumli antropozoonoz kasalliklarning tabiiy o'choqlarida ham ish shu ko'rsatkichlar asosida rejalashtiriladi, obyektda kemiruvchilar joylashuvi aniqlanadi. Rejalashtirishda epizootik holat, aholi soni va ish hajmi hisobga olinadi, tadbir esa ko'rsatkichlar yaxshilangunga qadar davom etadi [1]."
+      ]
+    },
+    {
+      "heading": "Kemiruvchilar bilan bog'liq kasalliklar",
+      "content": [
+        "Kemiruvchilar o'lat, tulyaremiya, leptospiroz, buyrak sindromli gemorragik isitma, psevdotuberkulyoz va ichak iersinioz kabi infeksiyalarda manba vazifasini bajaradi. Sichqonsimon kemiruvchilar va kalamushlar buyrak sindromli gemorragik isitmada virusni saqlaydi. Infeksion jarayon ularda belgisiz kechadi, virus esa so'lak bezlarida va najasda aniqlanib, tashqi muhitga ajraladi. Shu sababli nazorat har bir kasallikka moslanadi [4, 6].",
+        "Endemik toshmali tif, ya'ni kalamush tifi qo'zg'atuvchisi rikketsiyalarni tarqatishda kalamush, uy sichqoni, mushuk va itlarning burgalari muhim o'rin tutadi. Odam burganing zararlangan axlati jarohatlangan teriga, ko'z yoki burun shilliq qavatiga tushganda zararlanadi, burga chaqishi orqali ham yuqishi mumkin. Shuning uchun burgalarga qarshi ishlov deratizatsiya bilan birga rejalashtiriladi [5]."
+      ]
+    },
+    {
+      "heading": "Yuqish yo'llari",
+      "content": [
+        "Kemiruvchilar o'rtasida o'lat transmissiv yo'l bilan tarqaladi va uni turli turdagi burgalar ta'minlaydi. Xenopsylla cheopis burgasi oshqozonida qo'zg'atuvchi o'lat blokini hosil qiladi, keyingi qon so'rishda esa bakteriyalarni yangi kemiruvchiga o'tkazadi. Tabiiy o'choqda qo'zg'atuvchining uzoq saqlanishida kemiruvchilar emas, burgalar katta ahamiyatga ega. Shu sababli epizootiya burgalar soni bilan chambarchas bog'liq [4].",
+        "Odamga infeksiya alimentar yo'l, ya'ni kemiruvchi ajratmalari bilan ifloslangan oziq-ovqat orqali, hamda havo-chang mexanizmi bilan, ya'ni somon o'rish va don saqlash joylarida, yuqishi mumkin. Leptospirozda kemiruvchilar qo'zg'atuvchini bir necha oydan bir yilgacha ajratadi, antropurgik o'choqlarning doimiy saqlanishini esa sinantrop kemiruvchilar va itlar ta'minlaydi. Shu bois ombor va oshxonalar kemiruvchilardan muhofaza qilinadi [4]."
+      ]
+    },
+    {
+      "heading": "Epizootiya va mavsumiylik",
+      "content": [
+        "Kemiruvchilar o'rtasida o'lat epizootiyasi davriy kuzatiladi: ularning bir qismi nobud bo'ladi, boshqalari tuzalib, qo'zg'atuvchidan xalos bo'ladi. Kasallangan kemiruvchilarning bir qismi 5-10 kunlik kasallikdan so'ng tuzaladi. Epizootiya populyatsiya sonini kamaytiradi va Y. pestis tarqalishini susaytiradi yoki butunlay to'xtatadi. Shu bois kemiruvchilar sonining o'zgarishi epidemik xavfning muhim ko'rsatkichi sanaladi [4].",
+        "O'zbekiston hududidagi o'latning tabiiy o'choqlarida epizootiya davomiyligi 1, 3, 7, 14 va 21 yilni tashkil etadi. Tabiiy o'choqlar xavfli bo'lishi mumkin, chunki ularda ishlaydigan ekspeditsiya, geologiya va mavsumiy ishchilar xavf guruhiga kiradi. Shu sababli bunday aholi orasida sanitariya-targ'ibot ishlari o'tkaziladi. Ishchilar himoya vositalari bilan ta'minlanadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Deratizatsiya samaradorligini baholash",
+      "content": [
+        "Deratizatsiya samaradorligi baholanganda aholi yashamaydigan hududlarda kemiruvchilar sonining 80 foiz va undan ko'proqqa kamayishi, shuningdek binolar va qurilish maydonlarining kemiruvchilardan tozalanishi hisobga olinadi. Samara tuzoqlar, izlar va yangi axlat bo'yicha tekshiriladi. Ish tugagach kuzatuv davom ettiriladi va kemiruvchilar qayta paydo bo'lsa, ishlov takrorlanadi hamda natijalar yoziladi [1].",
+        "Obyekt kemiruvchilardan holi toifaga o'tkazilishi uchun qo'yilgan tuzoqlarga hayvon tushmasligi, izlar, uyalar va yangi axlat bo'lmasligi, mahsulot va idishlar shikastlanmasligi, kemiruvchilar ochiq harakatlanmasligi va yoyilgan xo'rakni yemasligi zarur. Vosita ikki haftadan ortiq tegilmasa, kemiruvchi yo'q hisoblanadi. Shu mezonlar bajarilmaguncha hudud toifasi o'zgartirilmaydi va tadbir kerak bo'lsa yana davom ettiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Deratizatsiya va ektoparazitlarga qarshi tamoyillar",
+      "content": [
+        "Deratizatsiya jamoat binolari, joylashtirish vositalari, ularga tutash ochiq hududlar va kemiruvchilar yashash joylarida o'tkaziladi. Qattiq maishiy chiqindi idishlarida kemiruvchilar paydo bo'lishining oldini olish uchun tadbir oyda bir marta bajariladi, hayvon topilsa darhol takrorlanadi. Vositalar odam va uy hayvonlari kirmaydigan, raqamlangan konteynerlarga joylanadi. Bu choralar ochiq hududlarga ham tatbiq etiladi [1].",
+        "Epidemiologik xavf yuqori bo'lsa, ish kemiruvchilar emas, avvalo burgalarga qarshi boshlanadi: burgalar kemiruvchilar yo'qotilgunga qadar yangi egalarga o'tib ketishi mumkin. O'lik hayvonlar jasadi infeksiya xavfini hisobga olib yo'q qilinadi, barcha qolgan xo'raklar yig'ilib utilizatsiya qilinadi. Bu tartib kemiruvchilar yo'qolgach ektoparazitlarning odamga o'tib qolishining oldini oladi [1, 7]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "O'lat kichik sutemizuvchilar va ularning burgalarida uchraydigan Yersinia pestis bakteriyasi qo'zg'atadi, odamga zararlangan burga chaqishi, kasal to'qima bilan aloqa va o'pka shaklida nafas yo'li orqali yuqadi. Bubon shaklida o'lim ko'rsatkichi 30-60 foiz, o'pka va sepsis shakllarida davolanmasa doim o'limga olib keladi. Shu sababli erta tashxis va davolash hayotni saqlab qoladi [7].",
+        "Aholini o'lat xavfi haqida xabardor qilish, burga chaqishidan saqlanish va hayvon jasadlariga tegmaslik maslahat beriladi. Tibbiy yordam ko'rsatilganda umumiy ehtiyot choralariga rioya etiladi, epidemiya o'chog'ida kemiruvchilar sonini nazorat qilish va epizootiyani kuzatish aholidagi kasallanish sonini kamaytiradi. Ushbu chora-tadbirlar milliy tizimni to'ldiradi, biroq uning o'rnini bosmaydi va mahalliy sharoitga moslashtiriladi [7]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Kemiruvchilar sinantrop, yarim sinantrop va yovvoyi turlarga bo'linadi va o'lat, tulyaremiya, leptospiroz, buyrak sindromli gemorragik isitma hamda boshqa zoonozlarda manba vazifasini bajaradi. Tabiiy o'choqlarda qo'zg'atuvchi burgalar orqali saqlanadi, sinantrop turlar esa ikkilamchi o'choq hosil qiladi. Shu sababli deratizatsiya burgalarga qarshi tadbir bilan birga o'tkaziladi [1, 2, 3, 4, 7]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 11-iyuldagi 32-son buyrug'iga 21-ilova. Respublika o'lat profilaktika markazi to'g'risida namunaviy nizom. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 291.",
+    "Saparov H.B. O'ta xavfli yuqumli kasalliklar. Toshkent: O'zbekiston Respublikasi Sog'liqni saqlash vazirligi, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+    "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+    "Jahongirov Sh.M., Nurmamatov Sh., Hamzaev R.A. Tibbiy entomologiya. O'quv qo'llanma. Samarqand: L.M. Isaev nomidagi tibbiy parazitologiya ilmiy-tadqiqot instituti, 2016. xayrullokomilov.uz/kutubxona, material ID 2357.",
+    "Pokrovskiy V.I. (tahr.). Rukovodstvo po epidemiologii infektsionnykh bolezney. 2-tom. Chastnaya epidemiologiya. Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2339.",
+    "World Health Organization. Plague (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/plague"
+  ]
+}

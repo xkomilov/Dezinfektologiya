@@ -1,0 +1,117 @@
+{
+  "number": 96,
+  "title": "96. Turar-joy binolarini tozalash uchun tavsiya etilgan xlor o'z ichiga oladigan preparatlar.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Turar-joy binolarida dezinfeksiya epidemiya ehtimolini kamaytirish uchun o'tkaziladi va bunda xlor tutuvchi preparatlar eng keng qo'llanadi: natriy va kalsiy gipoxloritlar, xlorli ohak, xloramin hamda izosiyanurat kislota tuzlari. Ular tez ta'sir qiladi, keng ta'sir doirasiga ega, arzon va zaharli qoldiq qoldirmaydi, shu sababli aholi yashaydigan binolarda ommaviy ishlatiladi [1, 3, 4].",
+        "Ushbu mavzuda profilaktik va o'choqli dezinfeksiya o'tkaziladigan joylar, preparat tanlashga qo'yiladigan talablar, har bir xlorli preparatning xususiyati, konsentratsiya va sarf, odamlar yashaydigan xonalardagi cheklovlar, ishlov tartibi, ruxsat etilgan miqdorlar hamda nazorat usullari ketma-ket ko'rib chiqiladi. Xalqaro ko'rsatkichlar milliy qoidalar bilan solishtiriladi [1, 2, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Dezinfeksiya o'tkaziladigan joylar",
+      "content": [
+        "Turar joy obyektlarining zinapoyalari, liftlari, chiqindi kameralari va chiqindilarni yig'ish moslamalarida profilaktik dezinfeksiya o'tkazilishi shart. Xuddi shunday aholi turar joylarini sanitar tozalash bilan shug'ullanuvchi tashkilotlar hududlari, qabristonlar, oqova suvlarni tozalash inshootlari va qattiq maishiy chiqindilarni utilizatsiya qiluvchi tashkilotlar hududlarida hamda rekreatsiya va sog'lomlashtirish obyektlarida ham dezinfeksiya o'tkaziladi [1].",
+        "Profilaktik dezinfeksiya oyda bir marta o'tkaziladi, epidemik kasalliklar mavsumida esa tadbir davriyligi ko'paytiriladi. Profilaktik dezinfeksiya o'tkaziladigan obyektlarda xodimlar ishlar haqida bir kun oldin ogohlantiriladi. Xonadonda yuqumli kasallik o'chog'i aniqlansa, qo'l tegadigan yuzalarda joriy dezinfeksiya o'tkaziladi, bundan oldin barcha yuzalar tozalanadi, keyin esa xona shamollatiladi va yuzalar nam mato bilan artiladi [1]."
+      ]
+    },
+    {
+      "heading": "Preparat tanlashga qo'yiladigan talablar",
+      "content": [
+        "Dezinfeksiya tadbirlarida inson va atrof-muhitga zarar yetkazmaslik uchun III–IV xavf sinfiga kiruvchi vositalardan foydalaniladi. Xlorli preparat tanlanganda ham xavf sinfi tekshiriladi, ishchi eritma esa qo'llash ko'rsatmasiga muvofiq tayyorlanadi, chunki konsentratsiya buzilsa, odamlar va uy hayvonlari zaharlanishi mumkin; shu sababli ishchi eritma har safar o'lchov idishida aniq tayyorlanadi [1].",
+        "Tanlovda vositaning keng ta'sir doirasi, kam zaharliligi, yuvish xususiyati, ish eritmasidan ko'p marta foydalanish imkoniyati, materiallarga past agressivligi va saqlashdagi barqarorligi hisobga olinadi. O'zbekistonda ro'yxatdan o'tmagan, muvofiqlik sertifikati va qo'llash ko'rsatmasi bo'lmagan preparat turar-joy tadbirlarida ishlatilmaydi, ehtiyoj esa ishlov sonini hisobga olib alohida hisoblanadi [2]."
+      ]
+    },
+    {
+      "heading": "Natriy gipoxlorid",
+      "content": [
+        "Natriy gipoxlorid suyuq xlorli preparat bo'lib, uning ishchi eritmasi turar-joy tadbirlarida keng qo'llanadi. Qorin tifi, paratif va dizenteriya o'choqlarida bitta o'choq uchun 1 litr 0,5 foizli, sil va kuydirgida 3 foizli, poliomielit va enterovirus infeksiyalarida 2 foizli, zamburug' kasalliklarida 5 foizli ishchi eritma sarflanadi [1].",
+        "Maishiy oqartirgich sifatida 5,25–6,15 foizli natriy gipoxlorit eritmasi ishlatiladi, ya'ni 52 500–61 500 ppm faol xlor. Toza sirtlarni 1:100 nisbatda suyultirilgan eritma bilan, ya'ni 525–615 ppm konsentratsiyada tozalash mumkin, 1:10 suyultirish esa 5250–6150 ppm bo'lib, katta miqdordagi qon to'kilganda ishlatiladi, so'ngra to'liq tozalash o'tkaziladi [3]."
+      ]
+    },
+    {
+      "heading": "Kalsiy gipoxlorid",
+      "content": [
+        "Kalsiy gipoxlorid quruq kukun ko'rinishidagi xlorli preparat bo'lib, uning faol xlor miqdori yuqori. Milliy qoidalarda bitta o'choq uchun sarfi qorin tifi, paratif va dizenteriyada 600 g, sil va kuydirgida 600–800 g, polio va boshqa enterovirusli infeksiyalar hamda zamburug'lik kasalliklarida 1000 g qilib belgilanadi va o'lchov idishlari hamda tarozi yordamida aniq tortiladi [1].",
+        "Kalsiy gipoxloridning neytral tuzi, ikki uchinchi asosli tuzi va texnik gipoxlorit turlari ma'lum: ularda faol xlor miqdori taxminan 30 dan 60 foizgacha o'zgaradi. Bu preparatlar odamlar bo'lmagan va yashash uchun mo'ljallanmagan xonalarda tindirilgan eritma holida, ya'ni cho'kma ajratilgan ko'rinishda qo'llanadi, quruq kukun esa ajralmalarni zararsizlantirishda ishlatiladi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Xlorli ohak",
+      "content": [
+        "Xlorli ohak va issiqlikka chidamli oqartiruvchi ohak quruq holda ajralmalarni zararsizlantirishda, ishchi eritma ko'rinishida esa xona, uskuna va chiqindilarni ishlashda qo'llanadi. Quruq ohak ajralmalarga 200 g/kg hisobida sepiladi, chiqindi uchun 10 foizli eritma yoki 20 foizli ohak suti tayyorlanadi, chiqindi esa yoqiladi yoki 120 daqiqa eritmada saqlanadi [2].",
+        "Turar-joyda ishlatiladigan xlorli ohak eritmasi tindirilgan, ya'ni cho'kmasiz bo'lishi kerak. Pol va devor uchun 0,5 foizli tindirilgan eritma qo'llanadi, ammo tindirilgan eritmalar faqat odamlar yo'q, yashash uchun mo'ljallanmagan xonalarda ishlatiladi, odamlar yashaydigan xonalarda esa xloramin kabi boshqa vositalar tanlanadi, bunda eritma sarfi va ekspozitsiya qo'llash ko'rsatmasiga mos olinadi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Xloramin",
+      "content": [
+        "Xloramin B va xloramin XB turar-joy xonalarida odamlar bor sharoitda ham ishlatiladigan preparatlardan biri hisoblanadi, ularning faol xlor miqdori taxminan 26–28 foiz. Xloramin eritmasi pol va devor uchun 0,5 foizli, ajralmalar idishi uchun 1 foizli, ifloslangan pol uchun 3 foizli konsentratsiyada ishlatiladi, ajralmalar idishlari esa eritmada 60 daqiqa saqlanadi [2, 5].",
+        "Faollashtirilmagan xloramin eritmalari ichak va tomchi infeksiyalarida, gripp va O'RVIda ishlatiladi, faollashtirilganlari sil, dermatomikoz, enterovirus infeksiyalari, gepatit va kuydirgida qo'llanadi. Xloramin eritmalari ajralmalar bilan ifloslangan buyum, idish, kir, xona va parvarish buyumlarini zararsizlantirishda qo'llanadi, shu sababli ular maishiy sharoitda qulay hisoblanadi, sarf miqdori esa ishlov usuliga, ya'ni artish yoki purkashga bog'liq [2, 5]."
+      ]
+    },
+    {
+      "heading": "Xlorli izosiyanuratlar",
+      "content": [
+        "Natriy dixlorizosiyanurat tabletkalari barqaror va ularning eritmasi tarkibida umumiy faol xlor miqdori bir xil bo'lgan gipoxlorit eritmasiga qaraganda faolroq bo'lishi mumkin. Buning sababi shundaki, ularda faol xlorning faqat yarmi erkin holda, qolgani esa bog'langan va erkin xlor sarflangach tiklanadi, shu bois eritma uzoqroq vaqt faol xlor ajratib turadi [3].",
+        "Natriy dixlorizosiyanuratning eritmalari kislotali, shu sababli ularda mikroblarga kuchliroq ta'sir qiluvchi gipoxlorit kislota ulushi ko'proq. Trixlorizosiyanur kislota suvda yomon eriydi, shuning uchun ishchi eritmani tayyorlashda iliq suv va soda qo'shiladi, ushbu modda kompozitsion tozalash va dezinfeksiyalash preparatlari tarkibiga kiradi, ular oqartirish va tozalash xossalariga ham ega [3, 5]."
+      ]
+    },
+    {
+      "heading": "Konsentratsiya va sarf",
+      "content": [
+        "Turar-joy obyektlaridagi yuzaga ishlov berishda 1 m² uchun o'rtacha 0,5 l dezinfeksiya vositasi sarflanadi. Kuydirgi o'chog'ida ikkinchi marta ishlov berilganda sarf 2 l ga oshadi, ichki kiyim uchun 1 kg ga 4 l, idishlar uchun bir to'plamga 2 l, tuproq yuzasi uchun 1 m² ga 2 l sarflanadi [1].",
+        "Ajralmalar uchun 1 l yoki 1 kg ga 0,2 kg xlorli preparat, ovqat qoldiqlari uchun ham 0,2 kg, kuydirgida esa 0,5 kg sarflanadi. Ichak infeksiyalarida pol va devor 300 ml/m² hisobida purkaladi, nam tozalashda artish uchun sarf 200 ml/m² bo'ladi, shuning uchun eritma miqdori oldindan hisoblanadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Yashash xonalaridagi cheklovlar",
+      "content": [
+        "Turar joy va ularga tutash obyektlarda sovuq va issiq tuman usullari bilan ishlov berishga yo'l qo'yilmaydi, xonalarda ishlov yopiq darcha va derazalarda o'tkaziladi. Tadbir tugagach xonalar shamollatiladi, barcha yuzalar nam mato bilan artiladi, oziq-ovqat germetik idishda saqlanadi, vosita tushgan mahsulot esa yo'q qilinadi, shamollatish esa ishlov tugagach amalga oshiriladi [1].",
+        "Tindirilgan xlorli ohak va kalsiy gipoxlorid eritmalari faqat odamlar yo'q va yashash uchun mo'ljallanmagan xonalarda ishlatiladi. Moyli bo'yoq bilan qoplangan sirtlarda natriy metasilikat ishlatilmaydi, sayqallangan mebel esa sayqal beruvchi vosita bilan namlangan latta bilan artiladi, ya'ni turar-joyda eritma tanlovi sirt materialiga ham bog'liq bo'lishi va uni oldindan aniqlash zarur [2]."
+      ]
+    },
+    {
+      "heading": "Ishlov tartibi",
+      "content": [
+        "Ishlovdan oldin barcha yuzalar tozalanadi, so'ng qo'l tegadigan joylar, ya'ni to'shak, stul, stol va eshik tutqichlari dezinfeksiyalovchi eritma bilan artiladi. Ishlov kirish eshigidan boshlanadi, pol dezinfeksiya qilinadi, bemor xonasi alohida ishlanadi, oshxona, hammom va hojatxona qayta ishlanadi, jihozlar va devorlar esa 2 m balandlikkacha dezinfeksiyali eritma bilan ho'llanadi [1].",
+        "Dezinfeksiya tugagach binoda shamollatish va nam tozalash o'tkaziladi, vosita ishlatilgan idish va asboblar yuviladi. Turar joy obyektlarining zinapoyalari, lift va chiqindi kameralarida ham ishlov nam usulda amalga oshiriladi, shu sababli xlorli eritma ishlatilgandan keyin sirtlarda qoldiq qolmasligi nazorat qilinadi, foydalanilgan maxsus kiyim esa dezinfeksiya qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Ruxsat etilgan miqdorlar",
+      "content": [
+        "Xlorli ishchi eritma uchun suv havzalarida 0,2 mg/l, atmosfera havosida 0,6 mg/m³ va ishchi zona havosida 5,2 mg/m³ ruxsat etiladi, oziq-ovqat mahsulotlarida bo'lishiga yo'l qo'yilmaydi. Xlor uchun bu ko'rsatkichlar 0,2 mg/l, 0,6 mg/m³ va 5,0 mg/m³, kalsiy gipoxlorid uchun 0,24 mg/l, 0,1 mg/m³ va 6,0 mg/m³ [1].",
+        "Xalqaro amaliyotda umumiy muhit dezinfeksiyasi uchun 1000 ppm, oziq-ovqat tayyorlanadigan joylar va bolalar idishlari uchun 125 ppm faol xlor ishlatiladi. Milliy qoidalarda konsentratsiya infeksiya turiga qarab belgilanadi, shu sababli xalqaro ko'rsatkichlar faqat solishtirish uchun hisobga olinadi va ularni milliy ruxsat etilgan miqdorlardan yuqori qo'llash mumkin emas [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xavfsizlik va saqlash",
+      "content": [
+        "Natriy yoki kalsiy gipoxlorit ammiak yoki kislotali tozalovchi vositalar bilan aralashtirilmaydi, chunki zaharli xlor gazi ajraladi. 500 ppm dan yuqori konsentratsiyalarda xlor metallarni zanglatadi, mato va gilamni oqartiradi, teri, ko'z va nafas yo'llarini tirnaydi, shu sababli himoya vositalarida ishlanadi, ishchi eritma esa ko'z va teriga tushmasligi kerak [3, 4].",
+        "Xlorli vositalar quyosh nuridan himoyalangan, quruq, zich yopilgan idishda, bolalar yetmaydigan joyda saqlanadi, yorliqda zaharli so'zi bo'ladi. Yaroqlilik muddati tugagan yoki rangi o'zgargan preparat utilizatsiya qilinadi, suyultirilgan gipoxlorit eritmasi har kuni yangi tayyorlanadi va ochiq idishda qoldirilmaydi, tara yorlig'i va ishchi eritma tayyorlash ko'rsatmasi esa butun saqlash davomida saqlanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Nazorat",
+      "content": [
+        "Profilaktik dezinfeksiyadan keyin yuzalardan bakteriologik usulda surtma olinadi va laboratoriya tekshiruvi o'tkaziladi. Surtmalarda E. coli tuman markazida 5 foizgacha, olis va chekka hududlarda 3 foizgacha aniqlansa, ishlov sifatli o'tkazilgan hisoblanadi, aks holda tadbir takrorlanadi; surtma olish va laboratoriya tekshiruvi profilaktik dezinfeksiyadan keyin majburiy o'tkaziladi, natijalar esa dezinfeksiya xizmati tomonidan qayd etiladi [1].",
+        "O'choqli dezinfeksiya sifati ijobiy surtmalarda patogen bo'lmagan mikroflora, qoldiq vositaning ekspress testi va qoniqarsiz tahlillar bo'yicha 5 foizdan oshmasligi bilan baholanadi. Bu tekshiruvlar xlorli eritma konsentratsiyasi va ishlov sifatini tasdiqlaydi, qoniqarsiz natijada esa ishlov qaytadan o'tkaziladi; shu bilan birga ishlov kamida 95 foiz qamrov bilan va 24 soat ichida bajarilishi tekshiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Turar-joy binolarini tozalash uchun natriy va kalsiy gipoxloritlar, xlorli ohak, xloramin hamda xlorli izosiyanuratlar ishlatiladi. Ular III–IV xavf sinfiga kirishi, ro'yxatdan o'tgan bo'lishi, konsentratsiya va sarfga rioya etilishi, odamlar yashaydigan xonalarda tindirilgan eritmalar ishlatilmasligi hamda ruxsat etilgan miqdorlar saqlanishi shart, nazorat esa surtmalar bilan amalga oshiriladi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (16-jadval «Qorin tifi, paratif, salmonellyoz va o'tkir ichak infeksiyalarida dezinfeksiya tadbirlari»; dezinfeksiya vositalariga ehtiyojni hisoblash ilovasi). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851",
+    "Pokrovskiy V.I. (tahr.). Rukovodstvo po epidemiologii infektsionnykh bolezney, 1-tom. Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "number": 83,
+ "title": "83. Qrim gemorragik isitmasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qrim gemorragik isitmasi, ya'ni Qrim-Kongo gemorragik isitmasi arbovirus qo'zg'atadigan, isitma va gemorragik belgilar bilan kechadigan, tabiiy sharoitda transmissiv yo'l bilan yuqadigan tabiiy o'choqli o'ta xavfli infeksiyadir. Kasallik klinik jihatdan og'ir kechadi, o'lim ko'rsatkichi yuqori bo'ladi va O'zbekistonda tabiiy o'choqlarning faollashuvi sababli sporadik holda qayd etilmoqda [1, 4].",
+    "Ushbu mavzuda qo'zg'atuvchining xossalari, tabiiy o'choqlar, infeksiya manbai va ko'chiruvchilar, yuqish mexanizmi va yo'llari, mavsumiylik, yashirin davr, epidemiologik surishtiruv, bemor va aloqadorlar bilan ishlash, kanaga qarshi tadbirlar, shifoxona ichida yuqishning oldini olish hamda dezinfeksiya masalalari ketma-ket ko'rib chiqiladi. Xalqaro tamoyillar ham hisobga olinadi [1, 2, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi",
+   "content": [
+    "Qo'zg'atuvchi Bunyaviridae oilasining Nairovirus avlodiga mansub, RNK saqlovchi sharsimon arbovirus bo'lib, diametri 92-96 nm. Genomi uch segmentdan, ya'ni kichik, o'rta va katta bo'laklardan iborat. O'zbekistonning turli joylaridan ajratilgan shtammlar S-segment bo'yicha bir-biriga juda o'xshash, Xitoy va Tojikistondagi Osiyo guruhi shtammlariga genetik jihatdan yaqin ekani aniqlangan [1, 3].",
+    "Virus past haroratda uzoq saqlanadi: minus 70 °C va suyuq azotda uzoq vaqt, +2-4 °C da ikki hafta, +20 °C da ikki sutka, +37 °C da 18 soat virulentligini saqlaydi. Qaynatilganda darhol nobud bo'ladi va dezinfeksiya vositalariga chidamsiz. Shu sababli tashqi muhitdagi zararsizlantirish oddiy xlorli vositalar bilan samarali amalga oshadi [1]."
+   ]
+  },
+  {
+   "heading": "Tabiiy o'choqlar",
+   "content": [
+    "O'zbekistonda birlamchi tabiiy, ikkilamchi aralash va antropurgik o'choqlar mavjud. Birlamchi o'choqlar Qizilqum cho'llarida saqlangan, virus manbai kichik sutemizuvchilar, asosan qum sichqonlari, tarqatuvchisi esa iksod kanalari bo'lib, Hyalomma asiaticum alohida ahamiyatga ega. Antropurgik o'choqlarda manba uy hayvonlari, shu bois aholining kanalar bilan aloqasi deyarli doimiy bo'ladi [1, 3].",
+    "Kanalar virusni Buxoro, Navoiy, Jizzax, Sirdaryo va Qashqadaryo viloyatlarida ko'proq saqlaydi, ular zararlanishni butun umr tashiydi va nasliga tuxum orqali ham o'tkazadi. Xalqaro tasnifda kasallik Afrika, Bolqon, O'rta Sharq va 50-parallelning janubidagi Osiyo mamlakatlarida endemik bo'lib, asosiy ko'chiruvchi esa Hyalomma avlodiga mansub kanalardir [3, 5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va ko'chiruvchilar",
+   "content": [
+    "Infeksiya manbai va saqlovchisi kanalar, qora mol, qo'y va echki kabi uy hayvonlari, yovvoyi mayda sutemizuvchilar va bemorlardir. Hayvonlar kana chaqishi orqali zararlanadi, ularning qonida virus taxminan bir hafta saqlanadi, shu davrda kana-hayvon-kana sikli davom etadi. Hayvonlarda kasallik belgisi kuzatilmaydi, shu sababli ular xavfli ekani bilinmaydi [1, 5].",
+    "Respublikada virus ko'chiruvchilari Hyalomma asiaticum, H. anatolicum, H. detritum, Alveonasus lahorensis va Boophilus annulatus kanalari hisoblanadi. Alveonasus lahorensis oktyabrdan aprelgacha, asosan yanvar-fevralda faollashadi, shu sababli kasallik qish oylarida ham uchrashi mumkin. Dasht o'zlashtirilishi iksod kanalarining sinantrop turlarga aylanishiga olib kelmoqda, ularning asosiy oziqlantiruvchilari qishloq xo'jalik hayvonlari bo'lib, qo'ralarda ko'payadi [1]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Virus odamga kana chaqishi yoki qishloq xo'jalik hayvonlari so'yilayotganda va undan keyin zararlangan hayvon qoni yoki to'qimasi bilan aloqada yuqadi. Kasallanganlarning aksariyati chorvachilik sohasida band, ya'ni qishloq xo'jaligi ishchilari, so'yish joyi xodimlari va veterinarlardir. Bundan tashqari kanani qo'l bilan ezish ham zararlanishga olib keladi [3, 5].",
+    "Buxoro viloyatida 1994-2005-yillarda qayd etilgan 44 holatning 36,4 foizi kana chaqishi, 22,7 foizi qo'y junini qirqish, 20,4 foizi qo'ylardagi kanani ezish, 15,9 foizi qo'ylarni kanadan tozalash jarayonida yuz bergan, bir holat bemorga tibbiy yordam ko'rsatishda sodir bo'lgan. Bu ko'rsatkichlar tadbirlarni aniq yo'naltirishga imkon beradi [3]."
+   ]
+  },
+  {
+   "heading": "Odamdan odamga yuqish",
+   "content": [
+    "Kasal odamning qoni, ajralmalari va a'zolari bilan yaqin aloqada ham yuqish mumkin. Shu sababli bemor atrofidagilar uchun xavf tug'diradi va u infeksiya manbaiga aylanadi. Shifoxona ichida yuqish tibbiy asboblarni noto'g'ri sterilizatsiya qilish, ignalarni qayta ishlatish va tibbiy buyumlar ifloslanishi natijasida ham yuzaga keladi [3, 5].",
+    "Qo'zg'atuvchining odamdan odamga yuqish xavfi yuqoriligi sababli bemorga yordam ko'rsatganda niqob, rezina qo'lqop, xalat, himoya ko'zoynagi qo'llanadi. Kasallikning tibbiy xodimlarda, oilada guruhli kasallanish sifatida qayd etilishi mumkin, shu bois parenteral muolajalar imkon qadar kamaytiriladi, faqat bir martalik shprits va ignalar ishlatiladi, ularni ishlatgandan keyin dezinfeksiyalovchi eritmaga solinadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Mavsumiylik va xavf guruhlari",
+   "content": [
+    "Kasallik o'ziga xos epidemiologik mavsumiylikka ega bo'lib, asosan aprel-sentabr oylarida qayd etiladi, 90-95 foizi aprel-iyun oylariga to'g'ri keladi. Bu iksod kanalari faolligining oshishi bilan bog'liq. Milliy tartibda epidemiologik mavsum aprel-oktyabr deb olinadi, shu davrda isitmali va gemorragik belgili bemorlarga, ayniqsa endemik hududlardan kelganlarga alohida e'tibor qaratiladi [1, 3].",
+    "Xavf guruhini cho'ponlar, mol boquvchilar, sut soguvchilar, qassoblar, veterinariya va tibbiyot xodimlari, cho'l hududlari bilan bog'liq kasb egalari, shuningdek qirqimga vaqtincha jalb etilganlar tashkil etadi. Kasallanganlarning 80 foizdan ko'prog'i 20-60 yoshda, 65-70 foizi erkaklar, chunki aynan ular chorva boqish, qirqim va cho'l ishlari bilan band bo'lib, kana bilan ko'proq aloqada bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik ko'rinish",
+   "content": [
+    "Yashirin davr zararlanish usuliga bog'liq: kana chaqqanda odatda bir-uch kun, eng ko'pi to'qqiz kun, infeksiyalangan qon yoki to'qima bilan aloqada besh-olti kun, hujjatlashtirilgan eng ko'pi o'n uch kun. Kasallik to'satdan isitma, mushak og'rig'i, bosh aylanishi, bo'yin og'rig'i va qattiqligi, bosh og'rig'i, ko'z og'rig'i bilan boshlanadi [5].",
+    "Ikki-to'rt kundan keyin qo'zg'alish o'rnini uyquchanlik va holsizlik egallaydi, jigar kattalashadi, teri va shilliq qavatlarda petexiya, keyin ekximozlar paydo bo'ladi. Beshinchi kundan keyin jigar, buyrak yoki o'pka yetishmovchiligi rivojlanishi mumkin. O'lim taxminan 30 foiz, xalqaro hisobda 10-40 foiz, odatda kasallikning ikkinchi haftasida sodir bo'ladi, tuzalayotganlarda yaxshilanish to'qqizinchi-o'ninchi kunlarda boshlanadi [5]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik surishtiruv",
+   "content": [
+    "Har bir holatda epidemiolog surishtiruv o'tkazadi, kerak bo'lsa entomolog va veterinariya shifokori jalb etiladi. Surishtiruvda o'choq paydo bo'lgan vaqt, joy va chegara, yashirin davrda endemik hududda bo'lish, mavsum, kasb, kana chaqishi yoki kana bilan aloqa, mol so'yishda ishtirok etish aniqlanib, epizootologik-epidemiologik tekshirish kartasi to'ldiriladi [1].",
+    "Bemor bilan aloqada bo'lganlar ro'yxati tuziladi, ularning aloqa xarakteri va darajasi, bemorning qoni va qonli ajralmalari bilan ishlagan yoki ishlamagani aniq yoziladi. Qishloqda surishtiruvda shaxsiy xo'jalikdagi hayvonlar, ularning boqilish joyi, qo'ra tozalash, sut sog'ish, kanani ko'rish va kanaga qarshi dori ishlatilgani, qo'y junini qirqish va mol so'yishda qatnashgani aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Bemor va aloqadorlar bilan ishlash",
+   "content": [
+    "Shubhali bemor hududiy yuqumli kasalliklar kasalxonasining maxsus jihozlangan xonasiga yotqiziladi. Uni tashiydigan mashinada dezinfeksiya vositalari zaxirasi bo'ladi, xodimlar xalat, tibbiy rezina qo'lqop, niqob, kerak bo'lsa ko'zoynak va fartuk taqadi. Bemorga yordam faqat maxsus tayyorgarlikdan o'tgan xodimlar tomonidan ko'rsatiladi, bemor parvarishida qarindoshlar ishtiroki cheklanadi [1, 2].",
+    "Bemor bilan aloqada bo'lgan shaxslar ustidan yetti kun davomida tibbiy nazorat o'rnatiladi, tana harorati kuniga ikki marta o'lchanadi va teri qoplami ko'rikdan o'tkaziladi. Xalqaro yondashuvda xodimlar uchun standart ehtiyot choralari, ya'ni qo'l gigiyenasi, himoya vositalari va xavfsiz inyeksiya qo'llanadi, namunalar maxsus xonalarda ishlanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Davolash va ekspozitsiyadan keyingi profilaktika",
+   "content": [
+    "Qrim-Kongo gemorragik isitmasiga qarshi maxsus davo tasdiqlanmagan, erta intensiv yordam omon qolish imkoniyatini oshiradi. Milliy tartibda kasallikni boshdan kechirib tuzalgan odamlardan olingan qon plazmasidan foydalanish joriy qilingan, har yili mart oyida oxirgi besh yilda kasallanganlar ro'yxati tuziladi va ularning qonida IgG antitanalari optik zichligi aniqlanadi [4, 5].",
+    "Shartlari bajarilgan fuqarolar immunlangan donor sifatida rasmiylashtiriladi. Shu plazma aloqadorlarga ham profilaktik maqsadda qo'llanadi, bunda kasallikning og'ir shakli to'qqiz baravar, o'lim esa olti baravar kam uchragan. Ribavirin samaradorligi aniq isbotlanmagan, uni faqat tadqiqot doirasida qo'llash tavsiya etiladi, dozalar milliy davolash tartibi bilan solishtirilmagani uchun keltirilmaydi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Kanaga qarshi tadbirlar",
+   "content": [
+    "Kana bilan kurash o'choqda veterinariya xodimlari bilan birga olib boriladi. Yil davomida hayvonlar boqiladigan oqilxonalar profilaktik maqsadda yilda to'rt marta ishlanadi: mart-aprel, may-iyun, iyul-avgust va sentabr-oktyabr oylarida. Hayvonlarni kanadan tozalash martdan noyabrgacha har 10 kunda amalga oshiriladi, mol joylari va yurish maydonlari insektoakaritsid bilan sug'oriladi [1, 2].",
+    "Dezinseksiya vositalarini tanlashda ob'ektning o'ziga xosligi, kananing turi va rivojlanish bosqichi hisobga olinadi, ochiq biotoplarda kanalar sonini hisobga olish quyoshli kunlarda tong otishidan oldin va kechqurun bayroq usulida bajariladi. Kanalarni qo'l bilan ushlash mumkin emas, ular rezina qo'lqop bilan terilib, kerosin yoki dizel yonilg'isiga solinadi, shundan keyin qo'llar sovun bilan yuviladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya tadbirlari",
+   "content": [
+    "Virusli gemorragik isitmalar o'choqlarida o'choqli (yakuniy) dezinfeksiya majburiy bo'lib, bemor evakuatsiya qilingach, vafotidan keyin yoki boshqa bo'limga o'tkazilgach, kamida 95 foiz qamrov bilan bemor yotqizilgan paytdan boshlab 24 soat ichida o'tkaziladi. Kamerali dezinfeksiya qilinadigan yumshoq buyumlar, ya'ni to'shak toplamlari va ustki kiyim tarkibida xlor saqlovchi 3 foizli eritmada namlangan qoplarda kameraga yuboriladi [2].",
+    "Bemor ajralmalariga 1:5 nisbatda xlor saqlovchi quruq preparat sepiladi, idish-tovoqlar suv qaynagandan keyin 60 daqiqa qaynatiladi, hammom 3 foizli kalsiy gipoxlorid bilan ishlanadi, tashigan transport 3-5 foizli faol xlorli eritma bilan sepilib bir soatga yopiladi. Xodimlar qo'llari 0,2 foizli xlorli eritma bilan zararsizlantiriladi, bu bemorga xizmat ko'rsatuvchi xodimlar uchun majburiy talab hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Shifoxona va murdani yorish",
+   "content": [
+    "Shifoxonada bemor qoni bilan ifloslangan asbob-uskunalar ham zararlanish omili bo'ladi, shu sababli vrach bemorni ko'rgandan, hamshira muolajani tugatgandan keyin qo'llarini 3 foizli xloramin eritmasi bilan namlangan sochiq bilan artadi. Bir martalik shprits va ignalar ishlatilgach xloraminli eritmaga solinadi, bog'lov materiallari yondiriladi, bemor ajralmalari kanalizatsiyaga qo'yilishdan oldin dezinfeksiya qilinadi [1, 2].",
+    "Murdani yorgandan keyin xodim asbob-anjomlari va maxsus kiyimi suv qaynagach 30 daqiqa qaynatiladi yoki 5 foizli kalsiy gipoxlorid eritmasida 30 daqiqa saqlanadi, hovlidagi axlat qurilmalari 10 foizli kalsiy gipoxlorid yoki 8 foizli lizol bilan ishlanadi. Shu bilan birga shaxsiy himoya vositalari bufer zonada qoldiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qrim gemorragik isitmasi kana chaqishi, hayvon qoni va to'qimasi bilan aloqa hamda bemor qoni orqali yuqadi. Samarali tadbirlar kanaga qarshi ishlov, hayvon bilan ishlaganda himoya, bemorni xavfsiz yotqizish, aloqadorlarni yetti kun kuzatish, shifoxona ichida yuqishning oldini olish va 24 soat ichida yakuniy dezinfeksiya o'tkazishdan iborat [1, 2, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2015-yil 23-yanvardagi 37-son buyrug'i. Respublikada aholi o'rtasida o'ta xavfli zooantropoz yuqumli kasalliklarga qarshi olib borilayotgan chora-tadbirlarni takomillashtirish to'g'risida (4-ilova. Aholi o'rtasida Qrim-Kongo gemorragik isitma kasalligining oldini olish chora-tadbirlarini tashkil etish va o'tkazish to'g'risidagi yo'riqnoma). Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 536.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Saparov H.B. O'ta xavfli yuqumli kasalliklar. Toshkent: Toshkent vrachlar malakasini oshirish instituti, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2016-yil 16-maydagi 226-son buyrug'i. Qrim-Kongo gemorragik isitma bilan kasallangan bemorlarni davolash tizimini takomillashtirish haqida. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 345.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever"
+ ]
+}

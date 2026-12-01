@@ -1,0 +1,103 @@
+{
+  "number": 107,
+  "title": "107. Sterilizatsiya, sterilizatsiya haqida umumiy tushuncha.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Sterilizatsiya tibbiy buyumlar sathidagi va ichidagi barcha mikroorganizmlarni, shu jumladan bakterial sporalarni yo'qotadigan jarayondir. U bemor to'qimasiga, qoniga yoki in'ektsion eritmalarga tegadigan har bir buyum uchun majburiy bo'lib, kasalxona ichi infeksiyalarining oldini olishning asosiy bo'g'inlaridan biri hisoblanadi. Shu sababli jarayonning har bir bosqichi qat'iy nazoratga olinadi va qayd etiladi [1, 2, 4].",
+        "Ushbu mavzuda sterilizatsiyaning tushunchasi, buyumlarning xavf toifalari, dezinfeksiya va sterilizatsiyadan oldingi tozalash, fizik va kimyoviy usullar, qadoqlash va saqlash, nazorat, sterilizatsiya markazining tuzilishi hamda xalqaro yondashuv ketma-ket ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan. Har bir bo'lim amaliy ishda xatoning oldini oluvchi aniq talablarni yoritadi va ularni izchil bog'laydi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Sterilizatsiya tushunchasi",
+      "content": [
+        "Sterilizatsiya jonsiz buyumlardagi barcha mikroorganizmlarni, ya'ni bakteriyalar, zamburug'lar va parazitlarni, bakterial sporalar bilan birga yo'q qilish jarayonidir. U yuqori bosimli bug' (avtoklav), quruq issiq havo yoki kimyoviy usul bilan amalga oshiriladi. Shu bilan u dezinfeksiyadan farqlanadi, chunki dezinfeksiyada sporalar saqlanib qolishi mumkin. Shuning uchun usul buyumga mos tanlanadi [1, 4].",
+        "Sterilizatsiyadan maqsad buyum sathida yoki ichida mikroorganizmlarni nobud qilishdir. Jarohat yuzasiga tegadigan, bemor qoniga kiradigan yoki qon bilan aloqada bo'ladigan buyumlar, in'ektsion eritmalar bilan ishlatiladigan asboblar hamda shilliq qavatga tekkanda uni shikastlashi mumkin bo'lgan buyumlar sterilizatsiyaga tortiladi, shuning uchun jarayon doimiy nazoratda turadi. Bunday buyumlar kasalxona ichi infeksiyalarining muhim xavf omilidir [1]."
+      ]
+    },
+    {
+      "heading": "Buyumlarning xavf toifalari",
+      "content": [
+        "Buyumlar infeksiya xavfiga qarab uch toifaga bo'linadi. Kritik buyumlar qon oqimiga yoki steril to'qimalarga kiradi, masalan jarrohlik asboblari, yurak ichi kateterlari va implantlar. Ularning barchasi steril bo'lishi shart, chunki har qanday ifloslanish kasallik yuqtirishi mumkin. Bunday buyumlar steril holda sotib olinadi yoki bug' bilan sterilizatsiya qilinadi [2, 4].",
+        "Yarim kritik buyumlar shilliq qavat yoki shikastlangan teriga tegadi: egiluvchan va qattiq endoskoplar, endotraxeal naychalar, nafas olish konturlari shular jumlasidandir. Ularni yuvib, yuqori darajali dezinfeksiya qilish kamida zarur. Kritik bo'lmagan buyumlar butun teriga tegadi va oddiy tozalash hamda past darajali dezinfeksiya bilan kifoyalanadi [2, 4]."
+      ]
+    },
+    {
+      "heading": "Dezinfeksiya va sterilizatsiyadan oldingi tozalash",
+      "content": [
+        "Qayta ishlatiladigan har bir buyum qo'llanilgandan keyin dezinfeksiya qilinadi, bunda tanlov buyumning xususiyati va vazifasiga bog'liq bo'ladi. Markazlashtirilgan sterilizatsiya bo'limiga asbob 0,5 foizli xlor saqlovchi vositada kamida 10 daqiqa ishlanib, suvda chayilgan holda topshiriladi. Bu bemor va xodimlarni ifloslangan asbobdan himoya qiladi. Eritma buyum materialiga mos tanlanadi [1].",
+        "Sterilizatsiyadan oldingi tozalash oqsil, yog' va mexanik ifloslanishni hamda dori qoldig'ini yo'qotadi. Uni stasionar bo'limlarida, operatsiya bloklarida va bog'lov xonalarida o'tkazish taqiqlanadi, tozalash faqat markazlashtirilgan sterilizatsiya bo'limida bajariladi. Mikroxirurgik aralashuvlar o'tkaziladigan stasionarlarda esa tozalash va sterilizatsiyaga operatsiya blokida ruxsat etiladi. Bu talab tozalash sifatini markazlashtirilgan nazoratda saqlash imkonini beradi [1]."
+      ]
+    },
+    {
+      "heading": "Tozalash sifatini nazorat qilish",
+      "content": [
+        "Tozalash sifati azopiram yoki amidopirin sinamasi bilan qon qoldig'iga, fenolftalein sinamasi bilan yuvish vositasining ishqoriy qoldig'iga tekshiriladi. Qon qoldig'iga nazorat har smenada qayta ishlangan har bir nomdagi buyumning 10 foizida, lekin kamida 3-4 sinamada, ishqor qoldig'iga esa har bir partiyadan kamida 3-4 sinamada o'tkaziladi [1].",
+        "Azopiram eritmasi 10 foiz amidopirin, 0,10-0,15 foiz anilin gidroxlorid va 95 foizli etil spirtidan iborat. Ish eritmasi azopiram bilan 3 foizli vodorod peroksidning teng hajmidan tayyorlanadi, qon bo'lsa bir daqiqa ichida binafsha rang paydo bo'ladi. Musbat natijada butun guruh qayta tozalanadi, natija 366/U jurnaliga yoziladi [1]."
+      ]
+    },
+    {
+      "heading": "Sterilizatsiya usullari",
+      "content": [
+        "Sterilizatsiya fizik va kimyoviy usullar bilan amalga oshiriladi. Fizik usullarga bug' (bosim ostidagi to'yingan suv bug'i), havo (quruq issiq havo) va qizigan sharchalar muhitida sterilizatsiya kiradi. Kimyoviy usullar kimyoviy vositalar eritmalari va gaz bilan sterilizatsiyani qamrab oladi. Usul buyum materialiga va uning issiqqa chidamliligiga qarab tanlanadi [1].",
+        "Bug' va havo usulida buyumlar qadoqlangan holda, sterilizatsiya uchun ruxsat etilgan bir martalik materiallarga yoki filtrli sterilizatsiya qutilariga joylanib ishlanadi. Stomatologiyada boralar va mayda asboblar uchun shisha sharchali sterilizatorlar qo'llanadi. Ultrabinafsha lampali bakterisid kameralar faqat saqlash uchun mo'ljallangan, ular sterilizatsiya o'rnini bosmaydi. Qadoqlash materiali usulga mos bo'lishi shart [1]."
+      ]
+    },
+    {
+      "heading": "Bug' usuli rejimlari",
+      "content": [
+        "Bug' usulida 132 °C haroratda (0,20 MPa) 20 daqiqa, 120 °C da (0,11 MPa) 45 daqiqa, 110 °C da (0,05 MPa) 180 daqiqa ushlab turiladi. Yangi avlod bug' sterilizatorlarida 134 °C da 5 daqiqalik ushlash qo'llanadi. Zang bosmaydigan metall, shisha, to'qima va rezina buyumlar yuqori haroratda, rezina va plastmassa past haroratda ishlanadi [1].",
+        "Jarrohlik choyshabi va bog'lov materiali sterilizatsiya qutilariga bug' yo'nalishiga parallel joylanadi va zich bosilmaydi. Rezina qo'lqoplar talk bilan sepilib, 120-122 °C da ishlanadi. Kapron ligatura ip faqat 120-122 °C da, boshqa turdagi ligatura esa 130-134 °C da ham bug' bilan sterilizatsiya qilinadi. Shartlari buzilgan ligatura bir marta qayta ishlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Havo va gaz usullari",
+      "content": [
+        "Havo usulida quruq buyumlar 160 °C da 150 daqiqa yoki 180 °C da 60 daqiqa ishlanadi. Sterilizatsiya qopchiq qog'ozda yoki ochiq idishlarda o'tkaziladi. Qadoqlanmagan buyum havo sterilizatorida saqlanmaydi va keyingi kuni ishlatilmaydi. Qadoqlangan buyumlarda sterilizatsiya muddati o'ramning turi va foydalanish ko'rsatmasi bilan aniqlanadi. Bu qoida ikkilamchi ifloslanish xavfini kamaytiradi [1].",
+        "Gaz usulida 40 foizli formaldegidning etil spirtidagi bug'laridan foydalaniladi: polimer buyumlar uchun harorat 80 °C, metall va shisha uchun 120 °C. Qon bilan aloqada bo'lgan rezina va plastmassa buyumlar sterilizatsiyadan keyin xona sharoitida ikki sutka gazsizlantiriladi. Pariformalin kameralari faqat zavod ishlab chiqargan, pasportli kameralar bo'lishi kerak [1]."
+      ]
+    },
+    {
+      "heading": "Kimyoviy sterilizatsiya va saqlash muddati",
+      "content": [
+        "Eritmalar bilan sterilizatsiya issiqqa chidamsiz buyumlar uchun, boshqa usullar yaroqsiz bo'lganda qo'llanadi. Buning uchun aldegid, kislorod va ba'zi xlor saqlovchi sporosid vositalar ishlatiladi. Buyum eritmaga kanal va bo'shliqlari to'ldirilgan holda to'liq botiriladi, eritma qatlami buyum ustida kamida bir santimetr bo'ladi. Chayish uchun faqat steril ichimlik suvi ishlatiladi [1, 4].",
+        "Barcha amallar aseptika qoidasi bilan, steril idish va steril ichimlik suvida bajariladi. Chayilgan buyum darhol ishlatiladi yoki filtrli steril qutida, steril choyshab ustida, ko'pi bilan 3 sutka saqlanadi. Filtrsiz qutida ikki qavat yumshoq o'ramda sterilizatsiyalangan buyumlar ham 3 sutka saqlanadi, muddati o'tgan buyum ishlatilmaydi [1]."
+      ]
+    },
+    {
+      "heading": "Sterilizatsiya nazorati",
+      "content": [
+        "Rejim parametrlari fizik usulda, ya'ni termometr va manovakuummetr bilan, hamda kimyoviy indikatorlar yordamida nazorat qilinadi. Indikatorlar har bir siklda tashqi va ichki joylashtiriladi. Bug' sterilizatori kamerasi hajmi 100 litrgacha bo'lsa 5 nuqtaga, 100 dan 750 litrgacha bo'lsa 11 nuqtagacha indikator qo'yiladi. Indikatorlarni joylashtirish, olish va natijani yozishni sterilizatsiyani o'tkazgan xodim bajaradi [1].",
+        "Indikator rangi to'q ko'k-binafsha tusga o'tsa, rejim bajarilgan hisoblanadi. Hatto bitta indikator sarg'ish yoki yashil qolsa, butun yuklama steril emas hisoblanadi, buyumlar qayta o'ralib, qaytadan ishlanadi. Tashqi indikatorlar 257/U jurnaliga yopishtirilib, 3 yil saqlanadi. Sterilizator har yili davlat tekshiruvidan o'tadi. Indikatorlar ishlab chiqaruvchi qadog'ida 5-40 °C da saqlanadi, kafolat muddati 24 oy [1]."
+      ]
+    },
+    {
+      "heading": "Sterilizatsiya markazi va xodimlar",
+      "content": [
+        "Sterilizatsiya markazi iflos zona, toza zona, steril zona va yordamchi xonalardan iborat bo'ladi. Zonalarni ajratish uchun to'siq turdagi yuvuvchi-dezinfeksiyalovchi mashinalar va sterilizatorlar o'rnatiladi, zonalar orasidagi o'tish bakterisid to'siqli shlyuzlar orqali amalga oshiriladi. Steril zonaga steril kiyim va niqobda kiriladi. Har bir zona o'z xonalari va jihozlari to'plamiga ega bo'lishi lozim [2].",
+        "Markaz xodimlari ishga kirishdan oldin bazaviy markazda kamida bir hafta o'qiydi, o'qishning 70 foizi amaliy mashg'ulotlarga ajratiladi. Avtoklav va quruq issiq shkaf bilan ishlovchilar yilda bir marta maxsus kursda tayyorlanadi va ruxsatnoma oladi. Sterilizatsiya jarayoni jurnalga yozib boriladi. Tibbiy ko'rik ham ishga kirishda, ham ish davomida muntazam o'tkaziladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "Xalqaro yondashuvda kritik buyumlar iloji bo'lsa bug' bilan sterilizatsiya qilinadi yoki steril holda sotib olinadi. Issiqqa chidamsiz buyumlar etilen oksidi, vodorod peroksidli gaz plazmasi yoki kimyoviy sterilantlar bilan ishlanadi. Suyuq sterilantlar tozalash avval o'tkazilgan va konsentratsiya, ta'sir vaqti, harorat hamda pH saqlangan taqdirdagina sterillikni kafolatlaydi [4, 5].",
+        "Kritik toifaga kiruvchi endoskoplar, ya'ni artroskop va laparoskoplar, har qo'llanishdan oldin sterilizatsiya qilinadi, imkon bo'lmasa kamida yuqori darajali dezinfeksiya va steril suv bilan chayish bajariladi. Tibbiy buyumlarni qayta ishlash uchun infratuzilma va yagona protseduralar infeksiyalarning oldini olishning asosi hisoblanadi. Shu yo'l bilan yuqori xavfli toifadagi buyumlar bemor uchun xavfsiz bo'ladi [3, 5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Sterilizatsiya bakterial sporalarni ham yo'qotadi va qon yoki steril to'qimaga tegadigan buyumlar uchun majburiy. Tozalash sifati azopiram va fenolftalein sinamalari bilan, rejim fizik va kimyoviy indikatorlar bilan nazorat qilinadi. Bug' usulida 132 °C da 20 daqiqa, havo usulida 180 °C da 60 daqiqa ushlanadi, saqlash muddati 3 sutkagacha [1, 2, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanQvaM № 0365-19. Tibbiy anjom-asboblar va buyumlarni sterilizatsiya qilish markazlarini loyihalashtirish, qurish va ekspluatatsiya qilish sanitariya qoidalari va me'yorlari. Toshkent, 2019. xayrullokomilov.uz/kutubxona, material ID 760.",
+    "World Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. ISBN 9789241549851. https://www.who.int/publications/i/item/9789241549851",
+    "Rutala W.A., Weber D.J., HICPAC. A Rational Approach to Disinfection and Sterilization. In: Guideline for Disinfection and Sterilization in Healthcare Facilities. Atlanta: CDC, 2008. https://tools.cdc.gov/api/v2/resources/media/315970/content.html",
+    "Rutala W.A., Weber D.J., HICPAC. Recommendations for Disinfection and Sterilization in Healthcare Facilities. In: Guideline for Disinfection and Sterilization in Healthcare Facilities. Atlanta: CDC, 2008. https://tools.cdc.gov/api/v2/resources/media/315971/content.html"
+  ]
+}

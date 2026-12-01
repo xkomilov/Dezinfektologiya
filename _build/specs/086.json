@@ -1,0 +1,109 @@
+{
+ "number": 86,
+ "title": "86. Epidemik o'choqdagi qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Epidemik o'choq infeksiya manbai joylashgan va qo'zg'atuvchi u bilan aloqada bo'lgan odamlarga o'ta oladigan hudud bo'lib, qarshi chora-tadbirlar shu o'choqda yuqish zanjirini uzishga qaratiladi. Tadbirlar manbaga, yuqish mexanizmiga va moyil aholiga yo'naltirilib, ularning hajmi infeksiya turiga qarab belgilanadi, shu sababli o'choqni aniq tavsiflash avvalo zarur [1, 2].",
+    "Ushbu mavzuda o'choq tushunchasi, uning chegarasi va davomiyligi, epidemiologik surishtiruv usullari, manba, yuqish mexanizmi va moyil aholiga qaratilgan tadbirlar, joriy va yakuniy dezinfeksiya, sifat mezonlari, xodimlar himoyasi va xalqaro yondashuv ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya normalari va epidemiologiya asoslari uyg'unlashtiriladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Epidemik o'choq tushunchasi",
+   "content": [
+    "Epidemik o'choq deganda infeksiya manbaining atrofidagi hudud chegarasida qo'zg'atuvchi manbadan u bilan aloqada bo'ladigan kishilarga o'ta oladigan joy tushuniladi, ya'ni yuqish ehtimoli mavjud makon. O'choq xonadonlarda, maktabgacha ta'lim va ta'lim muassasalarida, sanoat korxonalarida, muayyan hududlarda va boshqa joylarda paydo bo'lishi mumkin, tadbirlar esa shu joyning xususiyatiga moslanadi [2].",
+    "O'choqda holatlar soni bitta kasallangan shaxs bilan cheklanishi yoki kasallanganlarning ko'pligi bilan avj olish tarzida namoyon bo'lishi mumkin. O'choqni tavsiflaydigan ikkita asosiy tushuncha mavjud: uning chegaralari va mavjud bo'lish davomiyligi. Ikkalasi ham tadbirlar hajmini va muddatini belgilaydi, shuning uchun epidemiologik tashxis tezlik bilan qo'yilishi talab etiladi [2]."
+   ]
+  },
+  {
+   "heading": "O'choq chegarasi va davomiyligi",
+   "content": [
+    "O'choq chegaralari muayyan infeksiyaning yuqish mexanizmi xususiyatlariga va infeksiya manbai bo'lgan muhitning o'ziga xos jihatlariga bog'liq. Shu sababli bir xil usulda chegara belgilanmaydi: har bir infeksiya va har bir holat alohida baholanib, aloqada bo'lganlar doirasi, ya'ni xavf ostidagi shaxslar aniqlanadi, tadbirlar esa shu doirada o'tkaziladi [2].",
+    "O'choqning mavjud bo'lish davomiyligi infeksiya manbai mavjud bo'lgan vaqt va ushbu kasallikning maksimal yashirin davri muddati bilan belgilanadi. Bemor ketgandan yoki sog'aygandan keyin ham o'choq maksimal yashirin davr mobaynida o'z ahamiyatini saqlaydi, chunki yangi bemorlar paydo bo'lishi ehtimoli bor, shu sababli kuzatuv shu muddat davom ettiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik surishtiruv usullari",
+   "content": [
+    "O'choqda epidemiologik tekshirish shoshilinch tarzda olib boriladi, chunki epidemiologik tashxissiz maqsadli tadbirlarni ishlab chiqib bo'lmaydi. Maqsad infeksiya manbaini, yuqish yo'llari va omillarini hamda yuqtirish xavfi bo'lgan aloqadorlarni aniqlashdir. Epidemiolog bemordan va u bilan birga bo'lgan shaxslardan so'rab-surishtiradi, hujjatlarni o'rganadi, o'choqni sanitariya jihatidan ko'zdan kechiradi [2].",
+    "Usullar qatoriga bemor, aloqadorlar va yuqtirish omillariga shubha qilinganlarni laboratoriya usulida tekshirish hamda maksimal yashirin davr mobaynida epidemiologik kuzatuv ham kiradi. Zoonozlarda veterinariya xizmati hujjatlari ham o'rganiladi. Natijalar o'choqni epidemiologik tekshirish xaritasi yoki dalolatnomada rasmiylashtiriladi, ular keyingi tadbirlarni rejalashtirishga va ularning samaradorligini baholashga xizmat qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Yuqish davrini aniqlash",
+   "content": [
+    "Epidemiologning ishi o'choqqa borishdan oldin boshlanadi: u davolash-profilaktika muassasalarining hujjatlarini o'rganadi va laboratoriyaning aloqadorlardan namuna olishga tayyorligini ta'minlaydi. Keyin epidemiologning ishi bevosita o'choqda davom etadi, bunda yuqish ehtimoli bo'lgan vaqt chegarasi aniqlanadi, buning uchun o'choqni hosil qilgan odamning kasallanish vaqti aniq bilinishi zarur bo'ladi [2].",
+    "Minimal va maksimal yashirin davrlar oralig'idagi vaqt yuqish vaqtiga mos keladi. Shu davrda bemorning joylashgan joylari, aloqalari va iste'mol qilgan mahsulotlari o'rganiladi. Natijada yuqish yo'llari va omillari bo'yicha ish taxminlari tuziladi, ular laboratoriya natijalari bilan tasdiqlanadi yoki rad etiladi, shunda o'choqdagi tadbirlar aniq yo'naltiriladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Manbaga qaratilgan tadbirlar",
+   "content": [
+    "Infeksiya manbaiga nisbatan bemorlar alohidalanadi va kasalxonaga yotqiziladi, yaqqol klinik shakllari bo'lgan bemorlar hamda bakteriya tashuvchilar faol aniqlanadi, so'rov, klinik ko'rik va laboratoriya tekshiruvlari o'tkaziladi, observatsion va karantin tadbirlari qo'llanadi. Zoonozlarda xo'jalik jihatdan qimmatli bo'lmagan kasal hayvonlar qirib tashlanadi, qimmatli hayvonlar ajratiladi va davolanadi [2].",
+    "Xalqaro tajribada bemorni davolash ham manbaga ta'sir qilish usuli hisoblanadi, masalan sil kabi kasallikda antibiotik bilan davolash infeksiyani yo'qotish bilan birga boshqalarga yuqish xavfini kamaytiradi. Yuqish muhitga bog'liq bo'lsa, bevosita yuqishda alohida shaxs izolyatsiya qilinadi, bir xil infeksiyali bemorlarni birga joylashtirish, ya'ni kogortalash ham qo'llanadi [4]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmiga qaratilgan tadbirlar",
+   "content": [
+    "Yuqish yo'llariga qarshi umumsanitariya tadbirlari suv ta'minoti, ovqatlanish, chiqindilarni olib chiqish tizimi, quduqlarni saqlash, hammom va kir yuvish xizmati, shaxsiy gigiyena va shifoxonalarda sterilizatsiyani qamrab oladi. Profilaktik dezinfeksiya va dezinseksiya, ayrim zoonozlarda esa kemiruvchilarga qarshi deratizatsiya, shuningdek ularning yuqish omillarini zararsizlantirish shu bo'g'inni uzishga qaratiladi [2].",
+    "Xalqaro yondashuvda yuqish mexanizmini uzishning har bir turi o'z usuliga ega bo'lib, ular infeksiyaning xususiyatiga qarab tanlanadi: bevosita yuqishda izolyatsiya, vosita orqali yuqishda ifloslangan mahsulotni yo'qotish, ichak infeksiyalarida atrof-muhitni tartibga solish va qo'l yuvish, havo infeksiyalarida ventilyatsiya, transmissiv yuqishda esa, masalan, chivinlar sonini kamaytirish uchun purkash qo'llanadi [4]."
+   ]
+  },
+  {
+   "heading": "Moyil aholiga qaratilgan tadbirlar",
+   "content": [
+    "Moyil jamoaga nisbatan reja bo'yicha emlash, yuqish xavfi paydo bo'lganda emlash, ma'lum kasbdagi shaxslarni va faol tabiiy o'choqda yashovchi aholini emlash qo'llanadi. Sanitariya-ma'rifat ishlari ham shu yo'nalishga kiradi, ular ayrim kasbdagi shaxslar va kasal bo'lib o'tganlar o'rtasida o'tkazilib, takroriy kasallanishni kamaytiradi va qayta zararlanishning oldini oladi [2].",
+    "Xalqaro tajribada profilaktik dori vositalari va emlash xavf ostidagi shaxslarning himoyasini oshiradi, himoya vositalari esa kirish eshiklarini to'sadi, masalan, niqob, qo'lqop yoki uzun kiyim. Nazorat choralari o'choq bo'yicha ma'lum bo'lgan darajada, hatto tadqiqot tugamasdan ham erta boshlanadi, chunki ularni kechiktirish yangi holatlarga olib keladi [4]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Ko'p kvartirali va yakka tartibdagi uy-joylarda yuqumli kasallik o'chog'i aniqlanganda bemor boshqa oila a'zolaridan alohida saqlanadi, xona har kuni shamollatiladi va quyosh nuri kirishiga sharoit yaratiladi. Bemorning sochiq, yuvish vositalari kabi shaxsiy gigiyena buyumlari boshqalarnikidan ajratiladi, joriy dezinfeksiya o'tkazishdan oldin barcha yuzalar tozalanadi, bu ishlov samaradorligini oshiradi [1].",
+    "Bemor yotgan xonadagi qo'l tegadigan barcha yuzalar, ya'ni to'shak, stul, stol va eshik tutqichlarida joriy dezinfeksiya amalga oshiriladi. U infeksiya manbai mavjud bo'lgan butun yuqumlilik davri mobaynida uzluksiz va qayta-qayta o'tkaziladi, uni xonadonda, kasalxonada va izolyatorda parvarish qiluvchi tayyorlangan shaxslar yoki tibbiyot xodimlari bajaradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "O'choqli (yakuniy) dezinfeksiya infeksiya manbai bartaraf etilgandan keyin, ya'ni bemor shifoxonaga joylashtirilgach, vafot etgach, ambulator davo tugagach yoki salbiy test olingach, patogenlarni to'liq yo'q qilish uchun o'tkaziladi. U vabo, o'lat, qorin tifi, difteriya, kuydirgi, virusli gemorragik isitmalar, A va E gepatitlari va boshqa ro'yxatdagi kasalliklar o'choqlarida majburiy [1, 3].",
+    "Yakuniy dezinfeksiya kamida 95 foiz qamrov bilan, bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan alohidalangan paytdan boshlab 24 soat ichida o'tkaziladi. Ishlarni odatda dezinfeksiya stansiyasi xodimlari, davolash-profilaktika muassasalari va bolalar muassasalarining tibbiyot xodimlari hamda ko'rsatma olgan shaxslar bir marta bajaradi, o'ta xavfli infeksiyalarda esa maxsus himoya kostyumlari kiyiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ketma-ketlik va sifat",
+   "content": [
+    "Bemor joylashgan joyning kirish eshigidan boshlab dezinfeksiyalovchi eritma polga purkaladi, ovqat qoldiqlari va ajralmalar zararsizlantiriladi, idishlar qopqoqli idishga yig'iladi, yumshoq buyumlar kameraga topshiriladi, jihozlar va devorlar 2 m balandlikkacha ishlanadi. Oshxona, hammom, hojatxona va yo'lak ishlanib, o'choqdan chiqishdan oldin pol qayta dezinfeksiya qilinadi, bemorni olib kelgan transport ham ishlanadi [1].",
+    "Sifat surtmalar va eritma tahlili bilan baholanadi: patogen bo'lmagan mikroflora musbat natijali surtmalarda 5 foizdan oshmasligi, dezinfeksiya vositasining qoldiq miqdori ekspress testda 5 foizdan oshmasligi, eritmalarning qoniqarsiz tahlillari umumiy namunalarning 5 foizidan ko'p bo'lmasligi kerak. Natija qoniqarsiz bo'lsa, ishlov qaytadan o'tkaziladi, ish F.323/U shaklida qayd etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xodimlar himoyasi va tugallovchi ishlar",
+   "content": [
+    "O'ta xavfli yuqumli kasalliklarga gumon qilingan yoki tasdiqlangan holatlarda kasallik o'chog'ida dezinfeksiya o'tkazuvchi xodimlar maxsus himoya kiyimi bilan ta'minlanadi, ishdan keyin shaxsiy himoya vositalari iflos va toza zonalar orasidagi bufer xonada qoldiriladi. Ishlatilgan maxsus kiyimlar dezinfeksiya qilinadi, ishlarda qatnashganlar esa sanitar ishlovdan o'tadi [1, 2].",
+    "Dezinfeksiya tugagandan keyin kasallik o'choqlari aniqlangan binolarda shamollatish va nam tozalash ishlari o'tkaziladi. Kamerali dezinfeksiya o'ta xavfli kasalliklarda, shuningdek bakteriyalar, viruslar, zamburug'lar, parazit hasharotlar va gelmintlar, ularning tuxumlari va sporalarini yo'q qilish uchun bug'li, issiq havoli, bug'-formalinli yoki gazli usullarda bajariladi, buyumlar materialiga qarab oldindan saralanadi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va kuzatuvni yakunlash",
+   "content": [
+    "O'choqning ahamiyati bemor ketgandan keyin ham maksimal yashirin davr mobaynida saqlanadi, shu sababli kuzatuv shu muddat davom ettiriladi. Xalqaro tajribada ham nazorat choralaridan keyin kuzatuv davom ettiriladi, yangi holatlar to'xtagan yoki to'xtamaganini tahlil qilish orqali samaradorlik baholanadi, bu keyingi qarorlar uchun asos bo'ladi [2, 4].",
+    "Agar yangi holatlar butun hududda paydo bo'lsa, tadbirlar umuman samarasiz bo'lishi mumkin, agar faqat ayrim joylarda bo'lsa, ishlar to'liq qamralmagan bo'lishi mumkin. Shu sababli kuzatuvni davom ettirish va xulosalarni yozma hisobotda yoritish zarur, bu hisobot kelgusidagi o'xshash holatlarda tayanch bo'lib xizmat qiladi va ish tajribasini saqlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Epidemik o'choqdagi qarshi chora-tadbirlar o'choqning chegarasi va davomiyligini aniqlash, tezkor epidemiologik surishtiruv, manba, yuqish mexanizmi va moyil aholiga yo'naltirilgan tadbirlar, joriy va yakuniy dezinfeksiya hamda sifat nazoratini birlashtiradi. Yakuniy dezinfeksiya 24 soat ichida kamida 95 foiz qamrov bilan o'tkazilishi va natijalarni kuzatish muhimdir [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Mirtazaev O.M. Epidemiologiya (4-bob. Epidemik o'choqlarni epidemiologik tekshirish usuli; 15-bob. Profilaktik va epidemiyaga qarshi chora-tadbirlar). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 1-tom. Umumiy epidemiologiya masalalari (Dezinfeksiya va sterilizatsiyaning zamonaviy muammolari). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340.",
+  "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, Third Edition. Lesson 6: Investigating an Outbreak, Section 2: Steps of an outbreak investigation. Atlanta: CDC, 2006 (2011 yangilanishi). https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson6/section2.html"
+ ]
+}

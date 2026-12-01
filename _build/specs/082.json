@@ -1,0 +1,112 @@
+{
+ "number": 82,
+ "title": "82. Kana ensefalitida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kana ensefalitida yuqish mexanizmi asosan transmissiv bo'lib, qo'zg'atuvchini zararlangan iksod kanalari odamga o'tkazadi. Kasallik o'tkir virusli tabiiy o'choqli infeksiya bo'lib, isitma, intoksikatsiya va ko'pincha markaziy asab tizimining zararlanishi bilan kechadi. Shu sababli epidemik qarshi tadbirlar asosan kana bilan aloqani va uning sonini kamaytirishga qaratiladi [3, 5].",
+    "Ushbu mavzuda qo'zg'atuvchining xossalari, tarqalishi, infeksiya manbai va ko'chiruvchilari, yuqish mexanizmi va yo'llari, mavsumiylik, yashirin davr, klinik shakllar, epidemiologik nazorat, emlash, kanaga qarshi tadbirlar hamda dezinfeksiya masalalari ketma-ket ko'rib chiqiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga bog'lanadi, xalqaro tamoyillar ham hisobga olinadi [1, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi",
+   "content": [
+    "Kana ensefaliti virusi Flaviviridae oilasining Flavivirus avlodiga mansub, RNK saqlovchi arbovirus hisoblanadi. U 1937-yilda bemorlar qonidan, orqa miya suyuqligidan, iksod kanalaridan va yovvoyi umurtqali hayvonlardan ajratilgan. Ba'zi tadqiqotchilar g'arbiy va sharqiy variantlarni farqlaydi, xalqaro tasnifda esa g'arbiy, sibir va uzoq sharq kichik turlari ajratiladi [3, 5].",
+    "Virusning tabiatda saqlanishi ko'chiruvchi kanalarning rivojlanish sikli bilan chambarchas bog'liq. Virus kanalarning barcha rivojlanish bosqichida, to'yingan va och holatda umr bo'yi saqlanadi, shuningdek tuxum orqali va bir bosqichdan boshqasiga o'tadi. Shu sababli kanalar nafaqat ko'chiruvchi, balki tabiiy o'choqlarda qo'zg'atuvchining uzoq muddatli saqlovchisi hamda tarqatuvchisi hamdir [3]."
+   ]
+  },
+  {
+   "heading": "Tarqalish hududi",
+   "content": [
+    "Kana ensefaliti Atlantika okeanidan Tinch okeanigacha Yevrosiyoning janubiy o'rmon mintaqasi bo'ylab deyarli uzluksiz tarqalgan va yetti katta guruhga birlashtirilgan 70 ga yaqin aniq o'choq hududini, ya'ni juda keng maydonni egallaydi. Tabiiy o'choqlar Ukraina, Rossiya, Belarus, Qozog'iston, Qirg'iziston, Litva, Latviya, Estoniya va Moldovada qayd etilgan [3].",
+    "Kasallik Yevrosiyoning janubiy tropik bo'lmagan o'rmon mintaqasida endemik bo'lib, yiliga taxminan 10-12 ming holat qayd etiladi, aslida bu raqam kam hisobga olinganligi sababli ancha ko'p bo'lishi mumkin. Kasallanishning eng yuqori ko'rsatkichlari Boltiqbo'yi davlatlari, Sloveniya va Rossiya Federatsiyasida kuzatilib, yuz ming aholiga yiliga 2-10 holatni tashkil etadi [5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va ko'chiruvchilar",
+   "content": [
+    "Odam uchun qo'zg'atuvchi manbai ko'pincha taygadagi Ixodes persulcatus va o'rmondagi Ixodes ricinus iksod kanalari bo'lib, ular bir vaqtning o'zida kasallikning asosiy ko'chiruvchisi va uzoq muddatli saqlovchisi hisoblanadi. Virus bilan tabiiy zararlanish 16 turdagi iksod kanasida va bir qator boshqa bo'g'imoyoqli hamda umurtqali hayvonlarda aniqlangan [3].",
+    "Kanalar lichinka, nimfa va imago bosqichida kichik sutemizuvchilar, qushlar, o'rta va yirik yovvoyi hamda uy hayvonlari bilan oziqlanadi. Hayvonlarda virusemiya yuqori bo'lsagina kana virusni keyingi bosqichga uzatadi. Bemor odam kana uchun manba bo'la olmaydi, shuning uchun u virus uchun berk tupik hisoblanadi, tadbirlar bemorga emas, o'choqqa qaratiladi [3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Odam odatda transmissiv yoki alimentar yo'l bilan zararlanadi. Transmissiv yo'l epidemiologik jihatdan eng muhim bo'lib, kana so'lagi bilan birinchi tomchilardayoq virusni yuboradi, shuning uchun zararlangan kana tanada qisqa muddat turgan bo'lsa ham infeksiya yuzaga kelishi mumkin. Kana topilmasa, to'liq to'yinguncha bir necha kun tanada qoladi [3].",
+    "Alimentar yo'l ko'pincha xom echki suti, kamroq sigir suti va sut mahsulotlarini iste'mol qilishga bog'liq, bunday holatda oilaviy guruhli kasallanish yuzaga kelishi mumkin. Ko'pchilik holatlar o'rmon hududlarida kana chaqishi bilan, ba'zan esa pasterizatsiya qilinmagan sut mahsulotlari orqali, jumladan zararlangan sigir va echkilardan yuqadi [3, 5, 6]."
+   ]
+  },
+  {
+   "heading": "Mavsumiylik va xavf guruhlari",
+   "content": [
+    "Kasallikka qat'iy bahor-yoz mavsumiyligi xos bo'lib, u kanalarning faolligi bilan belgilanadi: voyaga yetgan Ixodes persulcatus kanalari aprelning ikkinchi yarmi va may boshida paydo bo'ladi, soni may oxiri va iyun boshida eng yuqori darajaga chiqadi. Ixodes ricinus kanasida esa bahor va yoz oxirida ikkita cho'qqi kuzatiladi [3].",
+    "Kana ensefaliti virusini tarqatuvchi kanalar aprel-noyabr oylarida eng faol bo'ladi, o'rmon yonida yoki o'rmonda vaqt o'tkazadigan odamlar eng yuqori xavf ostida bo'ladi. Shaharliklar shahar atrofidagi o'rmonlar, bog'-poliz uchastkalari va shahardan yuzlab kilometr uzoqlikdagi hududlarda zararlanadi, bu ko'proq shaxsiy transport, turizm hamda qishloq xo'jalik ishlariga bog'liq [3, 6]."
+   ]
+  },
+  {
+   "heading": "Aholi punktidagi holatlar va epidemik o'choq tushunchasi",
+   "content": [
+    "Kana ensefaliti qayd etilgan aholi punktini epidemik o'choq hisoblash mumkin emas, chunki bu yerda qo'zg'atuvchi, ko'chiruvchi va moyil umurtqali hayvonning majburiy aylanishi yo'q. Eng asosiy bo'g'in bo'lgan ko'chiruvchining erkin yashovchi populyatsiyasi mavjud emas, shu sababli bunday joyni soxta o'choq deb atash tavsiya etilgan, bu tadbirlar hajmini to'g'ri belgilashga yordam beradi [4].",
+    "Shunday qilib, shahar parklari va dam olish bog'larida kana chaqishi bilan zararlanish odamlarni kasalliklarga duchor qilsa ham, ular tabiiy o'choq hisoblanmaydi. Epidemik qarshi tadbirlar zararlanish sodir bo'lgan tabiiy biotoplarga va oziq-ovqat omillariga, ya'ni echki sutiga, hayvon mahsulotlariga qaratilib, tadbirlar hajmi shunga qarab belgilanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik shakllar",
+   "content": [
+    "Yashirin davr 8 kundan 23 kungacha davom etadi, boshlanish odatda o'tkir, ko'pincha to'satdan, titroq, kuchli bosh og'rig'i, harorat 38-39 °C gacha ko'tarilishi, ko'ngil aynishi va qayt qilish bilan kechadi. Klinik jihatdan isitma, meningeal va o'choqli shakllar farqlanadi, isitma shakli prognoz jihatidan eng qulay hisoblanadi [3].",
+    "Kasallikning taxminan uchdan bir qismida ikki fazali kechish kuzatiladi: nospetsifik alomatli birinchi fazadan keyin markaziy asab tizimining turli ko'rinishdagi zararlanishi, ko'pincha ensefalit rivojlanadi. O'lim ko'rsatkichi 1-20 foiz orasida, ensefalitli holatlarning 40 foizigacha qaytmas asoratlar qoladi, kasallik keksa yoshdagilarda og'irroq kechadi, shu sababli yoshga qarab emlash rejalashtiriladi [5]."
+   ]
+  },
+  {
+   "heading": "Aniqlash va hisobga olish",
+   "content": [
+    "Kana ensefalitining ehtimoliy holati og'ir o'tkir kasallik sifatida belgilanadi: yuqori isitma, intoksikatsiya va meningit yoki meningoensefalit sindromi bilan kechib, bosh og'rig'i, qayt qilish, meningeal belgilar kabi kamida to'rt alomat hamda kana chaqishi, kana bilan aloqa yoki tasdiqlangan holat bilan epidemiologik bog'liqlik bo'lishi shart, bu aniqlashning boshlang'ich mezoni hisoblanadi [1].",
+    "Tasdiqlangan holat sifatida IgM antitanalarining ELISA usulida aniqlanishi, PZR yordamida virus RNKsining topilishi, qon yoki orqa miya suyuqligidan virusning ajratilishi yoki IgG titrining to'rt baravar va undan ko'p oshishi qabul qilinadi. Laboratoriya tasdig'i epidemiologik surishtiruvni to'ldiradi va yuqish joyi hamda sharoitini aniqlashga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "Immunizatsiya kana ensefalitidan himoyalanishning eng samarali usuli hisoblanadi. Hozir sifati kafolatlangan to'rtta keng qo'llaniladigan vaksina mavjud, ularning barchasi hujayra kulturasida o'stirilgan, formalin bilan inaktivlangan virus shtammlaridan tayyorlanadi, birlamchi kurs uch dozadan iborat, lekin dozalar orasidagi muddat vaksina turiga qarab farq qiladi, qisqartirilgan jadval esa tezkor himoya uchun ham qo'llanishi mumkin [5].",
+    "Kasallanish yuz ming aholiga yiliga 5 va undan yuqori bo'lgan yuqori endemik hududlarda barcha yoshdagilarni emlash zarur, kasallanish past bo'lsa, eng ko'p zararlanuvchi guruhlar emlanadi, bu vaksinadan oqilona foydalanish imkonini beradi. Kana chaqqanidan keyin emlash tavsiya etilmaydi, maxsus immunoglobulin G'arbiy Yevropada qo'llanilmaydi, Rossiyada esa ba'zan qo'llanadi [5]."
+   ]
+  },
+  {
+   "heading": "Kanaga qarshi tadbirlar",
+   "content": [
+    "Kanalar sonini kamaytirish uchun hududni akaritsidlar bilan cheklangan maydonda ishlash aniq epidemiologik ko'rsatkichlar bo'yicha o'tkaziladi, shunda ayrim hududlarda kasallanish uzoq muddat sezilarli kamayishi mumkin. Biroq akaritsidlar bilan kanalarni yo'q qilish ishlari ancha vaqt amalda deyarli bajarilmagan, bu tabiiy o'choqlarda kanalar sonini nazorat qilishni ancha murakkablashtirgan, shu sababli aniq ko'rsatkichlar zarur [3].",
+    "Milliy sanitariya qoidalarida dezinseksiya vositalarini tanlashda ob'ektning o'ziga xosligi, bo'g'imoyoqlilarning turi, rivojlanish bosqichi va insektitsidlarga chidamliligi, shuningdek vositalarning qo'rqituvchi xususiyati va ularning aholiga xavfsizligi hisobga olinadi. Ochiq biotoplarda kanalar sonini hisobga olish quyoshli ob-havoda tong otishidan oldin va kechqurun, bulutli kunlarda faqat kunduzi bayroq usulida amalga oshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya va oziq-ovqat nazorati",
+   "content": [
+    "Profilaktikada kanalarning hujumidan himoyalanish uchun, kanalar sonini kamaytirish bilan birga, shaxsiy himoya vositalari ham ishlatiladi: himoya kiyimi, to'rlar, kana o'tkazmaydigan to'siqlar, shuningdek teri va kiyimga surtiladigan repellentlar. Repellentning himoya ta'siri 0,5 soatdan 7 soatgacha, ishlov berilgan kiyimda esa 1 sutkadan 80 sutkagacha davom etadi [7].",
+    "Oziq-ovqat yo'li bilan zararlanishning oldini olish uchun, ayniqsa oilaviy kasallanish xavfi bo'lganda, xom echki va sigir suti hamda uning mahsulotlarini termik ishlovsiz iste'mol qilish cheklanadi. Bu chora oilaviy guruhli kasallanishlarning oldini oladi va mavsumdan qat'i nazar zarur, chunki zararlanish ko'pincha yaylov hayvonlarining sutiga bog'liq bo'ladi [3, 5, 6]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya masalalari",
+   "content": [
+    "Kana ensefaliti zoonoz infeksiya bo'lib, bemor odam manba hisoblanmaydi, shu sababli bemor yotgan joyda yakuniy dezinfeksiya o'tkazish talab etilmaydi, chunki bemor kana uchun virus donori bo'lolmaydi. Yuqumli kasalliklar o'choqlarida yakuniy dezinfeksiya amaldagi sanitariya qoidalarida sanab o'tilgan kasalliklar bo'yicha amalga oshiriladi va kana ensefaliti bu ro'yxatga kiritilmagan [2, 3].",
+    "Zoonozlarda dezinfeksiya faqat yuqish omili bo'lishi mumkin bo'lgan ob'ektlarga yo'naltiriladi, masalan, zararlangan sut idishlari va hayvon qo'ra-xonalariga, kanalar ko'p bo'lgan joylarga, bunda mexanik tozalash ham qo'llanadi va ishlov natijasi baholanadi. Dezinseksiya tadbirlarining muddatlari mahalliy sharoit va entomologik tekshiruv natijalariga qarab belgilanadi, bu 0090-25 bo'yicha majburiy talabdir [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kana ensefaliti tabiiy o'choqli transmissiv infeksiya bo'lib, qo'zg'atuvchi iksod kanalari chaqishi, kamroq xom sut orqali yuqadi, odamdan odamga o'tmaydi. Samarali tadbirlar endemik hududlarda emlash, kanaga qarshi ishlov, shaxsiy himoya, xom sut iste'molini cheklash va ehtimoliy holatlarni o'z vaqtida aniqlash hamda hisobga olishdan iborat [1, 2, 3, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2005-yil 27-dekabrdagi 631-son buyrug'i. Ayrim yuqumli kasalliklarni aniqlash va hisobga olish tizimida standart ta'riflarni joriy etish to'g'risida. Toshkent, 2005. xayrullokomilov.uz/kutubxona, material ID 397.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 2-tom. Xususiy epidemiologiya (Kana ensefaliti bobi). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2339.",
+  "Jahongirov Sh.M. Tibbiy entomologiya. Samarqand, 2016. xayrullokomilov.uz/kutubxona, material ID 2357.",
+  "World Health Organization. Vaccines against tick-borne encephalitis: WHO position paper (qisqacha mazmuni). Weekly Epidemiological Record, 2011, 86(24): 241-256. https://www.who.int/publications/i/item/who-wer-8624-241-256",
+  "Centers for Disease Control and Prevention. Tick-borne encephalitis (TBE) (arxivlangan sahifa). Atlanta: CDC, 2022. https://web.archive.org/web/20231230152824/https://www.cdc.gov/tick-borne-encephalitis/index.html",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 1-tom. Umumiy epidemiologiya masalalari (Dezinfeksiya, dezinseksiya, deratizatsiya bobi). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340."
+ ]
+}

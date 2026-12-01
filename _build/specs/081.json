@@ -1,0 +1,109 @@
+{
+ "number": 81,
+ "title": "81. Tulyaremiyaning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tulyaremiya Francisella tularensis qo'zg'atadigan o'tkir tabiiy o'choqli zoonoz infeksiya bo'lib, isitma, intoksikatsiya, limfa tugunlarining yallig'lanishi va klinik ko'rinishlarning xilma-xilligi bilan kechadigan, aholining deyarli barchasi moyil bo'lgan xavfli kasallik hisoblanadi. Qo'zg'atuvchining yuqish yo'llari ko'p bo'lgani uchun epidemik qarshi tadbirlar yuqish mexanizmining har bir turiga moslab tashkil etiladi [1, 3].",
+    "Ushbu mavzuda qo'zg'atuvchining xossalari va chidamliligi, infeksiya manbai, yuqish mexanizmi va yo'llari, epidemiologik tiplar, yashirin davr, epidemiologik nazorat, o'choqdagi surishtiruv, emlash, dezinfeksiya, dezinseksiya va deratizatsiya ketma-ket ko'rib chiqiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga yo'naltirilib, xalqaro tamoyillar ham hisobga olinadi, shunda tadbirlar tizimli bo'ladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va uning tashqi muhitdagi chidamliligi",
+   "content": [
+    "Qo'zg'atuvchi mayda, ko'pincha polimorf, harakatsiz, gramm bo'yicha bo'yalmaydigan, shilimshiq kapsula bilan o'ralgan tayoqchadir. U sun'iy oziq muhitlarda qiyin o'sadi, streptomitsin, levomitsetin va tetratsiklinga sezgir, penitsillinga chidamli. Hayvonlar orasida kemiruvchilar, ayniqsa oq sichqon va dengiz cho'chqasi unga o'ta sezgir bo'lib, kichik dozadan ham nobud bo'ladi [3].",
+    "Mikrob past harorat va yuqori namlikda uzoq saqlanadi: suvda 13-15 °C da uch oygacha, 4 °C da to'rt oydan ko'proq, tuproq va loyqada 4-7 °C da ikki-uch oygacha, sut, don va somonda ham uzoq tirik qoladi. Quyosh nurida 20-30 daqiqada, 60 °C da 15-20 daqiqada nobud bo'ladi, qaynatilganda darhol o'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Qo'zg'atuvchi manbai tabiiy sharoitda kasallanadigan yoki tashuvchi bo'lgan ko'p turdagi hayvonlardir, ularning orasida oddiy dala sichqonlari, uy sichqonlari va suv kalamushlari eng ko'p, quyonlar, ondatralar va boshqa hayvonlar esa kamroq manba bo'ladi. Sovet davrida tabiiy o'choqlarda 73 turdagi yovvoyi umurtqali hayvonning zararlanganligi, ulardan 43 turi kemiruvchilar ekanligi aniqlangan [3].",
+    "Bemor odam infeksiya manbai emas, chunki kasal odam atrofida qo'zg'atuvchining yuqishi hech qachon qayd etilmagan. Qo'zg'atuvchi aylanishida iksod, argas va gamaz kanalari qatnashadi, kanalar mikrobni umr bo'yi saqlashi mumkin. Shu sababli epidemik qarshi tadbirlar bemorga emas, tabiiy o'choq, hayvon manbalari va yuqish omillariga qaratiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Tulyaremiyaga mexanizmlar va yo'llarning ko'pligi, odamlarning deyarli 100 foiz moyilligi hamda yosh va jinsga bog'liq farq yo'qligi xosdir. Transmissiv yo'l chivin, so'na va kanalarning chaqishi orqali amalga oshadi, kontakt yo'l esa kasal yoki o'lgan kemiruvchi va quyonlar bilan aloqada shikastlangan teri va shilliq qavat orqali yuzaga keladi [1].",
+    "Alimentar yo'l kemiruvchilar zararlagan non, quruq non, qishloq xo'jalik mahsuloti va quduq, tog' soyi kabi ochiq suvdan foydalanganda ro'y beradi. Aspiratsion yo'l don qayta ishlash, pichan va somon ag'darish, lavlagi yuvish va maydalash jarayonida hosil bo'ladigan changli yoki suyuq aerozolni nafas olganda amalga oshadi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik tiplar",
+   "content": [
+    "Zararlanish sharoitiga qarab insonlar orasida kasallanishning transmissiv, hayvon ovlash, ovchilik-oziq-ovqat, suv, qishloq xo'jalik, maishiy, mahsulot va ishlab chiqarish tiplari ajratiladi. Transmissiv tipda manba suv sichqonlari yoki quyonlar bo'lib, kasallanish may oyida boshlanadi, avgustda eng yuqori darajaga chiqadi va sentabrda tugaydi, bunda ko'proq yarali-bubon shakli qayd etiladi [1].",
+    "Suv tipida zararlanish ifloslangan soy, quduq yoki mahalliy suv quvuri suvi orqali yuz beradi, qishloq xo'jalik va maishiy tiplarda aspiratsion yo'l ustun turadi, o'pka shakli ko'proq uchraydi. Ishlab chiqarish tipi qand, spirt, kanop zavodlari, elevatorlar va go'sht kombinatlarida, shuningdek hayvonni so'yishda qayd etilgan [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik shakllar",
+   "content": [
+    "Yashirin davr odatda 3-7 kun davom etadi, ayrim holatlarda esa bir necha soatdan 21 kungacha cho'ziladi. Kasallik keskin boshlanadi, harorat 38-40 °C ga ko'tariladi, bosh og'rig'i va mushak og'rig'i kuzatiladi, har qanday shaklda turli joylashuvdagi limfa tugunlari kattalashadi, limfa tugunlaridagi jarayon esa 1-1,5 oygacha davom etadi [1, 3].",
+    "Kirish darvozasiga qarab yarali-bubon, bubon, ko'z-bubon va angina-bubon shakllari rivojlanadi, bu shakllarning aniqlanishi muhim, o'pka shakli aspiratsion, qorin shakli alimentar zararlanishga mos keladi. Bu klinik-epidemiologik mosliklar yuqish mexanizmini bemor ko'rigidan aniqlashga imkon beradi, aniq tashxisda esa serologik reaksiyalar hal qiluvchi ahamiyatga ega bo'lib, agglyutinatsiya reaksiyasida 1:100 va undan yuqori titr diagnostik hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Epidemiologik nazorat kasallanishni hududlar, yosh va kasb guruhlari bo'yicha kuzatish, ustun klinik shakl va epidemiologik tiplarni aniqlash, xavf ostidagi aholini emlash bilan qamrash darajasini nazorat qilish hamda aholining immun tuzilmasini baholashni o'z ichiga oladi. Kasallanish tarqoq holatlar yoki turli kuchdagi epidemik avj olish tarzida qayd etiladi [1].",
+    "Epizootologik nazorat hududdagi kemiruvchilar va kanalar sonini kuzatish, yovvoyi hayvonlar orasida epizootiyani o'z vaqtida aniqlash, suv, em-xashak va in-uyalarda qo'zg'atuvchi yoki antigen borligini tekshirishni qamrab oladi. Faol tabiiy o'choqlar kamida bahor va kuzda, kam faol o'choqlar esa ikki-uch yilda bir marta tekshiriladi, yangi xavfli hududlar esa uch-besh yilda qidiriladi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqdagi epidemiologik surishtiruv",
+   "content": [
+    "Har bir kasallanish holati batafsil surishtiriladi: manba, yuqish yo'li va sharoiti aniqlanib, tadbirlar shunga moslab tuzatiladi. So'rov yashash va ish joyi, xizmat safari, baliq ovi, ov, rezavor va qo'ziqorin terish haqida yashirin davr ichida, ya'ni 3-7 kun mobaynida olib boriladi, yozda suv havzasi yaqinligi alohida ahamiyatga ega [1].",
+    "Dastlabki so'rov vaziyatni aniqlashtirmasa, qo'shimcha ravishda oila a'zolari, hamkasblar va birga borgan shaxslar so'raladi, ishlab chiqarish kasalliklarida korxona tekshiriladi. Natijalar o'choqni epidemiologik tekshirish kartasiga yoziladi, unda kasallik sanasi, klinik shakl, laboratoriya natijalari hamda manba, mexanizm va zararlanish joyi haqidagi epidemiologik xulosa ko'rsatiladi, shu asosida tadbirlar tuzatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Emlash va shoshilinch profilaktika",
+   "content": [
+    "Tulyaremiya profilaktikasining asosi xavf ostidagi aholini tirik vaksina bilan emlashdir, uning hajmini davlat sanitariya-epidemiologik nazorat markazlari epizootik va epidemik holatning ko'p yillik tahlili asosida belgilaydi. Qayta emlash besh yildan keyin o'tkaziladi, emlash bilan boshqa emlashlar orasida kamida bir oy, bolalarda ikki oy tanaffus saqlanadi [1].",
+    "Xavf guruhiga zavod, elevator, go'sht kombinati xodimlari, ovchilar, baliqchilar, cho'ponlar, geologlar, o'ta xavfli infeksiyalar bo'limi xodimlari hamda dezinfeksiya va deratizatsiya bilan band shaxslar kiradi. Shoshilinch emlash hudud noxush deb topilganda va immun qatlam past bo'lganda tashkil etiladi, dori sxemalari amaldagi davolash tartibi bo'yicha belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya tadbirlari",
+   "content": [
+    "Bemor odam manba bo'lmagani uchun tulyaremiyada o'choqli dezinfeksiya bemor yotgan xonada emas, faqat yuqish omili deb aniqlangan ob'ektlarda o'tkaziladi. Shoshilinch dezinfeksiya, dezinseksiya va deratizatsiya yovvoyi sutemizuvchilar jasadi, em-xashak va qishloq xo'jalik xom ashyosida qo'zg'atuvchi topilganda, ularni yo'qotish yoki zararsizlantirish bilan birga olib boriladi, shuning uchun hududda zudlik bilan harakat qilinadi [1].",
+    "Ovda terini shilgandan va ichki a'zolarni olgandan keyin qo'llar albatta dezinfeksiya qilinadi, quyon go'shti yaxshilab termik ishlanadi, chala tuzlangan go'sht iste'mol qilinmaydi. Ifloslangan suv havzasida cho'milish va suvdan foydalanish to'xtatiladi, quduq kemiruvchi jasadlaridan tozalanib suvi dezinfeksiya qilinadi, ichish uchun qaynatilgan suv beriladi, bu suv omilini to'xtatadi [1]."
+   ]
+  },
+  {
+   "heading": "Dezinseksiya va kanaga qarshi kurash",
+   "content": [
+    "Transmissiv yo'lda qon so'ruvchi hasharotlardan himoya qilish uchun repellent, himoya kiyimi qo'llanadi, emlanmagan aholining noxush hududga kirishi cheklanadi, ba'zan suv havzalarida dezinseksiya o'tkaziladi. Tabiatga chiqqanda o'z-o'zini va bir-birini ko'zdan kechirib, ilashgan iksod kanalarni ezmasdan olib tashlash, chaqqan joyni yod yoki yashil bo'yoq bilan ishlash kerak [1].",
+    "Kanalar sonini kamaytirish uchun chorvani bahorgi o'tlatishni kechiktirish, tabiiy o'tloqlar maydonini qisqartirish, sun'iy yaylovlardan foydalanish hamda kana bosgan mollarni akaritsidlar yoki mexanik usul bilan ishlash qo'llanadi. Ommaviy kanalanishda ishlov 7-10 kun oralig'ida takrorlanadi, lichinka va nimfalarga qarshi esa 12-15 kundan keyin o'tkaziladi, ikkala holda ham ishlov mavsumga qarab rejalashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Deratizatsiya",
+   "content": [
+    "Deratizatsiya tadbirlari tizimi kemiruvchilarni qirishni ham, ularning ko'payishini cheklovchi agrotexnik choralarni ham o'z ichiga oladi. Pichanni toylash, g'aramlarni ammiak suvi bilan ishlash, em-xashakni kemiruvchi kirmaydigan omborlarda saqlash yaxshi samara beradi, g'aram va somon uyumlarini jarlik chekkasi yoki o'rmon yoqasida qurish tavsiya etilmaydi, chunki hayvonlar u yerdan g'aramga tez ko'chib o'tadi [1].",
+    "Aholi punktlarida kemiruvchilar sonini nazorat qilish uchun don va sabzavot omborlari, yem omborlari va suv manbalarini kemiruvchiga o'tkazmaydigan qilish, qopqon, zaharli yem va kimyoviy vositalardan foydalanish zarur. Zoonoz infeksiyalarning tabiiy o'choqlarida o'choqli deratizatsiya epidemik va sanitariya-gigiyenik ko'rsatkichlar bo'yicha o'tkaziladi, qirg'in samaradorligi har bir ishlovdan keyin baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro tajribada tulyaremiya iksod kanalari va kiyik pashshalarining chaqishi, kasal hayvon to'qimasini ushlash, zararlangan changni nafas olish va tozalanmagan ichimlik suvi orqali yuqadi, odamdan odamga yuqishi qayd etilmagan. Ifloslangan suv ichish orofaringeal shaklga, chang nafas olish esa o'pka shakliga olib kelishi mumkin, shu sababli qo'shimcha himoya choralari talab qilinadi [4].",
+    "Himoya uchun ruxsat etilgan repellent, uzun yeng va shim, uzun paypoq kiyish, kanani tez olib tashlash, ochiq suvni tozalamay ichmaslik tavsiya etiladi. Hayvonni shilganda qo'lqop kiyiladi, o'yin go'shti yaxshi pishiriladi, o'tni o'rishdan oldin o'lgan hayvon qoldiqlari tekshiriladi, chang aerozoli xavfini niqob kamaytirishi mumkin, ammo bu o'rganilmagan [4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tulyaremiya tabiiy o'choqli zoonoz bo'lib, transmissiv, kontakt, alimentar va aspiratsion yo'llar bilan kemiruvchilar, kanalar va ifloslangan muhit orqali yuqadi, odamdan odamga o'tmaydi. Samarali tadbirlar epizootik nazorat, xavf guruhlarini emlash, yuqish omillarini zararsizlantirish, kanaga va kemiruvchilarga qarshi kurash hamda aholini ogohlantirishdan iborat [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2003-yil 22-iyuldagi 343-son buyrug'i. Tulyaremiyani aniqlash va profilaktikasi bo'yicha chora-tadbirlar to'g'risida (2-ilova. Tulyaremiya infeksiyasi ustidan epidemiologik nazorat; 5-ilova. Tulyaremiya profilaktikasi). Toshkent, 2003. xayrullokomilov.uz/kutubxona, material ID 488.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 2-tom. Xususiy epidemiologiya (Tulyaremiya bobi). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2339.",
+  "Centers for Disease Control and Prevention. Tularemia: Transmission; Prevention (arxivlangan sahifalar, Atlanta: CDC, 2018-2023). https://web.archive.org/web/20231206201339/https://www.cdc.gov/tularemia/transmission/index.html; https://web.archive.org/web/20231202005039/https://www.cdc.gov/tularemia/prevention/index.html"
+ ]
+}

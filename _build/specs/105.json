@@ -1,0 +1,104 @@
+{
+  "number": 105,
+  "title": "105. DDD usullari (mexanik, kimyoviy, biologik, fizik)",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Dezinfeksiya, dezinseksiya va deratizatsiya (DDD) yuqumli va parazitar kasalliklarning yuqish zanjirini uzishga qaratilgan uchta yo'nalishdir. Dezinfeksiya mikroorganizmlarni, dezinseksiya hasharotlarni, deratizatsiya kemiruvchilar hamda ularning ektoparazitlarini kamaytiradi. Har bir yo'nalishda mexanik, fizik, kimyoviy va biologik usullar qo'llanadi, ularning tanlovi obyekt va xavf darajasiga bog'liq bo'ladi [1, 2].",
+        "Ushbu mavzuda DDD tushunchalari, usullar tasnifi, har bir guruhning mazmuni, dezinseksiya va deratizatsiyani o'tkazish shartlari, samaradorlikni baholash mezonlari, vositalarni saqlash hamda xodimlar xavfsizligi ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan, xalqaro yondashuv esa usullar uyg'unligini to'ldiradi. Shu bilan usullarning o'zaro bog'liqligi va amaliy qo'llanish tartibi yoritiladi [1, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Asosiy tushunchalar",
+      "content": [
+        "Dezinfeksiya yuqish zanjirini uzish va kasalliklarning kelib chiqishini oldini olish uchun tashqi muhit obyektlarida patogen mikroorganizmlarni yo'q qilishga qaratilgan tadbirlar majmuidir. Dezinseksiya hasharotlarni yo'q qilish va paydo bo'lishining oldini olishga, deratizatsiya esa kemiruvchilar va ularning ektoparazitlarini yo'q qilish, ko'payishini nazorat qilish va ular tarqatadigan kasalliklarning oldini olishga yo'naltirilgan [1].",
+        "Tadbirlar profilaktik, joriy va o'choqli yoki yakuniy turlarga bo'linadi. Profilaktik tadbirlar epidemiya holatidan qat'i nazar doimiy bajariladi, joriy tadbirlar epidemiologik ahamiyatga ega muassasalarda muntazam o'tkaziladi, o'choqli tadbirlar esa infeksiya manbasi bartaraf etilgandan keyin patogenlarni to'liq yo'qotish uchun amalga oshiriladi. Shu sababli usul har bir turga moslab tanlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Usullar tasnifi",
+      "content": [
+        "Hasharotlarga qarshi kurash usullari mexanik, fizik, kimyoviy va biologik guruhlarga ajratiladi. Mexanik usullar to'siq va tutish vositalariga, fizik usullar yuqori haroratga, kimyoviy usullar insektitsid va larvitsidlarga, biologik usullar esa tabiiy dushmanlar va entomopatogen preparatlarga asoslanadi. Kemiruvchilarga qarshi kurashda ham tuzoq, rodentitsid va repellentlar qo'llanadi [1, 2].",
+        "Usul tanlanganda obyektning xususiyati, ya'ni turi, toifasi va sanitariya-texnik holati, shuningdek bo'g'imoyoqlilarning turi, rivojlanish bosqichi va insektitsidlarga chidamliligi hisobga olinadi. Zararkunandalarga qarshi vositalarning repellent xususiyatlari ham inobatga olinadi. Bunday yondashuv kimyoviy yuklamani kamaytiradi va usullarni bir-birini to'ldiruvchi tizimga birlashtiradi. Natijada har bir obyekt uchun eng xavfsiz va samarali usul majmuasi shakllanadi [1]."
+      ]
+    },
+    {
+      "heading": "Mexanik usullar",
+      "content": [
+        "Mexanik usullar hasharot va kemiruvchining odamga yetib kelishini jismonan to'sadi yoki ularni tutib oladi. Odamni chivin chaqishidan saqlash uchun pashshaxonalar, derazadagi to'rlar, himoya kiyimi va repellentlar qo'llanadi. Insektitsid shimdirilgan to'rlar va pashshaxonalar, odatda piretroidlar bilan, endemik hududlarda keng ishlatiladi. Bunday vositalar odam bilan hasharot aloqasini kamaytiradi [2, 5].",
+        "Deratizatsiyada kemiruvchilar uchun tuzoqlar qo'yiladi, ularga hayvon tushmasligi hududni kemiruvchilardan holi toifaga o'tkazish mezonlaridan biridir. Yopishqoq qog'oz va karton hasharot sonini aniqlash hamda dezinseksiya samarasini baholash uchun joylashtiriladi. Xonadagi oziq-ovqat germetik yopiladigan idishga solinadi, shu bilan vosita ichiga tushish xavfi cheklanadi. Shu tariqa qo'shimcha zaharli vosita ishlatish zarurati kamayadi [1]."
+      ]
+    },
+    {
+      "heading": "Fizik usullar",
+      "content": [
+        "Fizik usullarda hasharotlar va ularning tuxumlariga yuqori harorat, bug' yoki sovuq ta'sir qiladi. Suvaraklarga qarshi qaynoq suv va bug' ishlatiladi, ayrim hollarda muzlatish ham qo'llanadi. Bu usullar kimyoviy vositasiz ishlov kerak bo'lgan joylarda foydali bo'ladi. Fizik ishlov kimyoviy qoldiq qoldirmaydi, biroq uning samarasi harorat va ta'sir muddatiga qat'iy bog'liq [2].",
+        "Kamerali dezinfeksiya fizik usulga kiradi va parazit hasharotlar hamda gelmint tuxumlarini yo'qotishga ham xizmat qiladi. Bug'li usulda buyumlar 100-110 °C bug' bilan, issiq havoli usulda 80 dan 180 °C gacha quruq issiq havo bilan ishlanadi. Kamerali ishlov talab etilgan hajmning kamida 95 foizini qamrab olishi shart [1]."
+      ]
+    },
+    {
+      "heading": "Kimyoviy usullar",
+      "content": [
+        "Kimyoviy usul dezinfeksiya, dezinseksiya va deratizatsiyada asosiy hisoblanadi. U dezinfeksiya vositalari, insektitsid va larvitsidlar, rodentitsidlar va repellentlarni qamrab oladi. Vositalar inson va atrof-muhitga zarar yetkazmasligi uchun III-IV xavf sinfiga kirishi lozim, ta'lim tashkilotlarida esa faqat IV xavf sinfidagi vositalar ishlatiladi. Vositaning xavf sinfi har bir ishlovdan oldin tekshiriladi [1].",
+        "Pestitsidlar zaharliligi va xavfliligiga ko'ra to'rt guruhga bo'linadi: o'ta zaharli I, zaharli II, o'rtacha zaharli III va kam zaharli IV guruh. I va II guruhdagi vositalar bilan ishlaganda maxsus mato kiyim, fartuk va yengchalar kabi qo'shimcha himoya vositalaridan foydalaniladi. Vositalar ishlab chiqaruvchi talablariga qat'iy rioya qilgan holda qo'llanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Biologik usullar",
+      "content": [
+        "Biologik usullar hozirgi vaqtda asosan bezgak chivinlarining lichinkalariga qarshi qo'llanadi. Ular lichinkalar bilan oziqlanuvchi baliqlar, ayniqsa gambuziya, va entomopatogen preparatlarga asoslanadi. Bacillus thuringiensis preparatlari ham ishlatiladi. Bu usul chivin ko'payadigan suv havzalarida, lichinkalar bosqichida qo'llanadi. Baliqlar bahorda suv havzalariga qo'yiladi va lichinkalarni yeb, ularning rivojlanishiga to'sqinlik qiladi [2, 3].",
+        "Lichinka yeydigan baliqlarning samarasi juda zich suv o'tlari bilan qoplangan va ifloslangan suv havzalarida, harorat, kislorod va tuz rejimi mos kelmaydigan joylarda hamda baliqlarning tabiiy dushmanlari ko'p bo'lgan suv havzalarida pasayadi. Shu sababli biologik usul qo'llanishidan oldin suv havzasining sharoiti baholanadi. Shuningdek, har bir havza uchun eng mos biologik vosita tanlanadi [2]."
+      ]
+    },
+    {
+      "heading": "Dezinseksiyani o'tkazish shartlari",
+      "content": [
+        "Dezinseksiya obyektlarda ish vaqti tugagach yoki sanitariya hamda dam olish kunlari o'tkaziladi. Jamoat binolari va joylashtirish vositalarida u bahor, yoz va kuz mavsumlarida, oyda bir marta, boshqa sanoat obyektlarida esa har 3 oyda bir marta bajariladi. Muddatlar mahalliy sharoit va entomologik o'rganish natijalariga qarab belgilanadi [1].",
+        "Turar joy va ularga tutash obyektlarda sovuq va issiq tuman usullari bilan dezinseksiya o'tkazish mumkin emas. Ishlov yopiq darcha va derazalarda o'tkaziladi, tugagach xonalar shamollatiladi va nam usulda tozalanadi. Oziq-ovqat germetik idishda saqlanadi, vosita oziq-ovqatga tushsa, mahsulot yo'q qilinadi. Epidemik mavsumda chivinlarga qarshi ishlov aprel, may va avgustda o'tkaziladi [1]."
+      ]
+    },
+    {
+      "heading": "Dezinseksiya samaradorligi",
+      "content": [
+        "Dezinseksiya bir sutka davomida bitta yopishqoq qog'ozda 1 dona lichinka, g'umbak yoki qanotli pashsha aniqlansa samarali hisoblanadi. Oqova suv tarmog'i bo'lmagan hududlarda ko'rsatkich 3-5 donadan oshmasligi kerak. Agar hasharot ishlovdan keyin bir oy qayta topilmasa, tadbir to'xtatiladi, obyektning 20 foizidan ortig'ida topilsa, ishlov qaytariladi [1].",
+        "Burgalarga qarshi tadbir xonada har 10 m2 polga ikkitadan yopishqoq karton qo'yib baholanadi: kuniga bitta kartonda ikkitagacha burga bo'lsa samarali, 3 dan 10 gacha bo'lsa qoniqarli, 10 va undan ko'p bo'lsa qoniqarsiz. Qanotli chivinlarga qarshi ishlovdan keyin yerto'laning har 1 m2 maydonida lichinka va g'umbak 5-7 kundan so'ng 1 tadan oshmasa, tadbir samarali bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Deratizatsiyani o'tkazish va baholash",
+      "content": [
+        "To'siqli va tutash deratizatsiya o'tkir ta'sir etuvchi vositalar yoki antikoagulyant bilan o'tkaziladi. Zoonoz kasalliklar va tabiiy antropurgik o'choqlarda rodentitsid paketchalar yoki maxsus konteynerlarda joylanadi. Qattiq maishiy chiqindi idishlarida tadbir oyda bir marta, kemiruvchi aniqlansa zudlik bilan bajariladi, xo'raklar odam va hayvonlar kirmaydigan raqamlangan konteynerlarga solinadi [1].",
+        "Vositalarga ikki haftadan ortiq tegilmasa, kemiruvchi yo'q hisoblanib, kuzatuv to'xtatiladi. Samara aholi yashamaydigan hududlarda kemiruvchilar sonining 80 foiz va undan ko'proq kamayishi bilan baholanadi. Tadbir tugagach xo'rak qoldiqlari yig'ilib yo'q qilinadi, o'lik hayvonlar jasadi esa odam va hayvonlarga yuqishi mumkin bo'lgan infeksiyalarni hisobga olgan holda yo'qotiladi [1]."
+      ]
+    },
+    {
+      "heading": "Vositalarni saqlash va xodimlar xavfsizligi",
+      "content": [
+        "DDD vositalari quyosh nuridan himoyalangan, quruq va yorug' omborda, ishlab chiqaruvchining shikastlanmagan zich yopiq taralarida saqlanadi. Omborda shaxsiy buyum, oziq-ovqat va ichimlik saqlash, ovqatlanish va chekish taqiqlanadi. Yaroqlilik muddati tugagan yoki rangi o'zgargan vositalar ro'yxatdan chiqarilib utilizatsiya qilinadi, kirim va sarf jurnalda yuritiladi. Ombor devorlari silliq, pollari sementlangan yoki asfaltlangan bo'ladi [1].",
+        "Xodimlar tibbiy ko'rikdan o'tadi, birinchi tibbiy yordam dori qutisi va shaxsiy himoya vositalari bilan ta'minlanadi. Vosita teriga tushsa, 15-20 daqiqa ko'p suv bilan yuviladi, so'ng 2 foizli soda eritmasi bilan ishlanadi, ko'zga tushsa ko'z shu muddat suv yoki 2 foizli soda bilan chayiladi. Zaharlanishda ish to'xtatilib, xonadan chiqiladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "Bezgakka qarshi kurashda vektor nazorati asosiy hisoblanadi, uning ikkita asosiy tadbiri insektitsid shimdirilgan to'rlar va xonalarning ichki yuzasiga qoldiq ta'sirli insektitsid sepishdir. Anopheles chivinlarida insektitsidlarga chidamlilik paydo bo'ladi va bu muvaffaqiyatni xavf ostiga qo'yadi, shu sababli usullar almashtirib va birga qo'llanadi. Shu bois chidamlilik kuzatuvi vektor nazoratining doimiy qismi hisoblanadi [5].",
+        "O'lat o'choqlarida burgalarga qarshi nazorat kemiruvchilarga qarshi kurashdan oldin o'tkaziladi, chunki kemiruvchilar burgalardan oldin o'ldirilsa, burgalar yangi egalarga sakraydi. Umumiy ehtiyot choralari, aholini xabardor qilish va hayvon populyatsiyasini muntazam kuzatish ham xalqaro yondashuvning bir qismidir va usullar uyg'unligini ta'minlaydi. Kuzatuv natijalari tadbirlarni o'z vaqtida sozlash imkonini beradi [6]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "DDD usullari mexanik, fizik, kimyoviy va biologik guruhlardan iborat bo'lib, ular obyekt, zararkunanda turi va epidemiologik xavfga qarab uyg'unlashtiriladi. Tadbirlar o'z muddatida, III-IV xavf sinfidagi vositalar bilan, aniq samaradorlik mezonlari asosida, xodimlar xavfsizligini ta'minlagan holda o'tkaziladi, saqlash tartibi esa vositalar sifatini muhofaza qiladi [1, 2, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "Jahongirov Sh.M., Nurmamatov Sh., Hamzaev R.A. Tibbiy entomologiya. O'quv qo'llanma. Samarqand: L.M. Isaev nomidagi tibbiy parazitologiya ilmiy-tadqiqot instituti, 2016. xayrullokomilov.uz/kutubxona, material ID 2357.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 1-ilova. Aholi o'rtasida bezgak kasalligining profilaktikasi va chetdan kirib kelishini oldini olish chora-tadbirlari to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1523.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 12-fevraldagi 6-son qarori bilan tasdiqlangan 0067-24-son SanQvaN. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar (0321-15-son SanQvaN o'rniga). Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 642.",
+    "World Health Organization. Malaria (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "World Health Organization. Plague (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/plague"
+  ]
+}

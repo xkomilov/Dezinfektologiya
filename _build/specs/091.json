@@ -1,0 +1,112 @@
+{
+  "number": 91,
+  "title": "91. O'choqli dezinfeksiya qanday hollarda amalga oshiriladi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "O'choqli dezinfeksiya yuqumli kasallik o'chog'ida qo'zg'atuvchini yo'qotishga qaratilgan chora-tadbirlar majmuidir va joriy hamda yakuniy turlarga bo'linadi. Uning vazifasi kasallikning bemordan atrofdagilarga yuqishini oldini olish hamda qo'zg'atuvchi o'choqdan tashqariga chiqib ketishiga yo'l qo'ymaslikdan iborat bo'lib, tadbir epidemik ko'rsatkichlarga asoslanadi va infeksiya turiga qarab hajmi aniqlanadi, ishlov esa o'z vaqtida o'tkaziladi [1, 5].",
+        "Ushbu mavzuda o'choqli dezinfeksiya o'tkaziladigan holatlar, yakuniy dezinfeksiya majburiy bo'lgan kasalliklar, uy-joy va transportdagi tadbirlar, ishlov ketma-ketligi, kamerali usul, bajaruvchilar, himoya kiyimi hamda sifatni baholash tartibi ko'rib chiqiladi. Xalqaro tamoyillar bilan solishtirish ham amaliy ahamiyatga ega, chunki ular ishlov usullarini umumiy ilmiy tamoyillar bilan taqqoslashga imkon beradi [1, 6, 7]."
+      ]
+    },
+    {
+      "heading": "Maqsad va o'rni",
+      "content": [
+        "O'choqli dezinfeksiya epidemik o'choqlarda o'tkaziladi va uning maqsadi bemordan atrofdagi shaxslarga kasallik yuqishining oldini olish hamda qo'zg'atuvchining o'choqdan tashqariga chiqishini to'sishdir. Profilaktik dezinfeksiya esa muassasalar, bolalar tashkilotlari va jamoat joylarida epidemik holatdan qat'iy nazar rejali o'tkaziladi, shu bilan o'choqli tadbirdan farqlanadi va uni almashtirmaydi [1, 5].",
+        "Amaldagi qoidalarda o'choqli (yakuniy) dezinfeksiya infeksiya manbai bartaraf etilgandan keyin, ya'ni bemorlar shifoxonaga joylashtirilganda, o'lim holatida, ambulator davolanish tugaganda va salbiy testlar olinganda patogenlarni to'liq yo'qotish uchun o'tkaziladigan tadbirlar majmui sifatida aniqlanadi. Shu lahzalar tadbirni boshlash sababi hisoblanadi, kechiktirilgan ishlov esa qo'zg'atuvchining atrofga tarqalishiga imkon beradi [1]."
+      ]
+    },
+    {
+      "heading": "Joriy va yakuniy dezinfeksiya",
+      "content": [
+        "Joriy dezinfeksiya infeksiya manbai mavjud bo'lgan butun yuqumlilik davri mobaynida uzluksiz va takror-takror o'tkaziladi. U uydagi o'choqlarda, kasalxonalarda va izolyatorlarda amalga oshiriladi; bemorning qayerda bo'lishiga qarab uni parvarish qilayotgan tayyorgarlikdan o'tgan shaxslar yoki tibbiyot xodimlari bajaradi. Maqsad bemor ajratmalari bilan ifloslangan muhit obyektlarini muntazam zararsizlantirishdan iborat [1, 5].",
+        "Yakuniy dezinfeksiya bemor shifoxonaga yotqizilgandan keyin uning uyida, sog'ayganidan yoki vafotidan keyin esa shifoxonada o'tkaziladi. Sil kabi surunkali infeksiyalarda bemor yangi turar joyga ko'chganda ham o'tkaziladi, ish odatda bir marta bajariladi va dezinfeksiya xizmati xodimlari yoki o'qitilgan shaxslar tomonidan amalga oshiriladi, bunda buyumlarning bir qismi kamerada zararsizlantirilishi mumkin [5]."
+      ]
+    },
+    {
+      "heading": "Yakuniy dezinfeksiya boshlanadigan lahzalar",
+      "content": [
+        "Yuqumli kasallik o'choqlarida o'choqli (yakuniy) dezinfeksiya uch holatda o'tkaziladi: bemor o'choqdan evakuatsiya qilingandan keyin, bemor vafot etgandan keyin hamda bemor joylashtirilgan muassasa yoki shifoxonaning boshqa bo'limiga ko'chirilgandan so'ng. Har bir holatda ishlov hajmi infeksiya turiga qarab aniq belgilab olinadi, shu sababli ishlov boshlashdan oldin o'choq chegarasi aniqlanadi [1].",
+        "Ishlov o'z vaqtida o'tkazilishi shart: bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan alohidalangan paytdan boshlab 24 soat ichida bajariladi. Tadbir kamida 95 foiz qamrov bilan o'tkaziladi, kamerali dezinfeksiya ham talab qilingan hajmda, ya'ni kamida 95 foizni qamrab olgan holda amalga oshiriladi, natijalar esa sifat bo'yicha baholanadi [1]."
+      ]
+    },
+    {
+      "heading": "Yakuniy dezinfeksiya o'tkaziladigan kasalliklar",
+      "content": [
+        "O'ta xavfli infeksiyalarda, ya'ni vabo, o'lat, qaytalanuvchi tif, epidemik toshmali tif, Brill kasalligi, Ku isitmasi, kuydirgi va yuqori darajada yuqumli virusli gemorragik isitmalarda o'choqli dezinfeksiya majburiy. Qorin tifi, paratif, salmonellyoz, bakterial dizenteriya, rotavirus infeksiyalari, ichak iersinioz va o'tkir ichak infeksiyalari ham shu guruhga kiradi, ularning o'choqlarida ishlov muddati va hajmi qat'iy saqlanadi [1].",
+        "Shuningdek, A va E virusli gepatitlar, poliomielit va boshqa enterovirus infeksiyalari, difteriya, moxov, ornitoz, qichima, soch, teri va tirnoq zamburug'lari kasalliklari o'choqlarida ham o'tkaziladi. Qo'zg'atuvchisi noma'lum kasallik o'chog'ida ham tadbir o'tkazilishi shart, o'ta xavfli infeksiyaga gumon qilingan holatda maxsus himoya kiyimi beriladi, kamerali ishlov kerak bo'lgan kasalliklar esa alohida aniqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Uy-joy o'choqlaridagi tadbirlar",
+      "content": [
+        "Ko'p kvartirali va yakka tartibdagi uy-joylarda infeksiya o'chog'i aniqlanganda bemor boshqa oila a'zolaridan alohida saqlanadi, xona har kuni shamollatiladi va quyosh nuri kirishi ta'minlanadi. Bemorning sochig'i, yuvish vositalari boshqalarnikidan ajratiladi, qo'l tegadigan yuzalarda joriy dezinfeksiya o'tkaziladi, oldin esa yuzalar tozalanadi, ish tugagach esa xona yana shamollatiladi [1].",
+        "Ichak infeksiyalarida nam tozalash kuniga kamida ikki marta, 1 m² yuzaga 200 ml eritma sarfi bilan bajariladi, yakuniy dezinfeksiyada pol va devor 300 ml/m² hisobida ishlanadi. Salmonellyoz o'chog'ida joriy ishlarni oilaning kattalari tibbiyot xodimlari maslahatiga asosan o'tkazadi, yakuniy ishni huquqli tashkilot mutaxassislari bajaradi, bajarilgan ishlar esa maxsus shaklda qayd etiladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Transport vositalari va havo kemalari",
+      "content": [
+        "Qo'nib turgan havo kemasida yuqumli kasallik belgilari bo'lgan yoki kasallikka shubha qilingan bemorlar bo'lsa, epidemik ko'rsatkichlar bo'yicha o'choqli (yakuniy) dezinfeksiya o'tkaziladi. Ishlov havo kemasida aniqlangan infeksiya turidan kelib chiqib amalga oshiriladi, shu sababli avval tashxis yoki gumon qilingan kasallik turi aniqlanadi, ishlov esa epidemik ko'rsatkichlar bo'yicha rejalashtiriladi va kechiktirilmaydi [1].",
+        "Bemorni kasalxonaga olib kelgan transport ham yakuniy dezinfeksiya qilinadi. O'lat va gemorragik isitmada transport faol xlor tutuvchi 3–5 foizli ishchi eritma bilan yaxshilab sepiladi va 1 soatga yopib qo'yiladi, o'latda esa bemor yoki jasadni tashigan transportga darhol lizolning 10 foizli eritmasi purkaladi; ichak infeksiyalarida esa transport gidropultdan sepiladi yoki ikki marta artiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Ishlov hajmi va ketma-ketligi",
+      "content": [
+        "O'chog'da ishlov bemor joylashgan joyning kirish eshigidan boshlanadi: avval pol dezinfeksiyalovchi eritma bilan purkaladi, bemorning ovqat qoldiqlari va ajralmalari zararsizlantiriladi, idishlar qopqoqli idishga yig'ilib dezinfeksiya qilinadi. Yumshoq buyumlar dezinfeksiya kamerasiga yig'iladi, jihozlar va devorlar 2 m balandlikkacha ishlanadi, ishlov esa kirish eshigidan chiqish tomon ketma-ket davom ettiriladi [1].",
+        "Keyin bemor va u bilan aloqada bo'lganlar xonalari, oshxona, hammom, hojatxona va yo'lak zararsizlantiriladi, chiqishdan oldin pol qayta dezinfeksiya qilinadi. Shaxta quduqlari bo'lsa, qopqoqlari ishlanadi va suv xlorlanadi, zarur hollarda dezinseksiya ham o'tkaziladi, bemorni tashigan transport esa alohida dezinfeksiya qilinadi, bajarilgan ishlar esa qayd etiladi [1]."
+      ]
+    },
+    {
+      "heading": "Kamerali dezinfeksiya",
+      "content": [
+        "Kamerali dezinfeksiya o'ta xavfli kasalliklarda, ya'ni o'lat, vabo, tif guruhi, kuydirgi, sil, moxov, difteriya, qichima, zamburug' kasalliklari va virusli gepatitda, shuningdek parazit hasharotlar va gelmintlar tuxumini yo'q qilish uchun o'tkaziladi. Katta hajmli buyumlar uchun statsionar, epidemik o'choqlar uchun ko'chma kameralar qo'llanadi, ya'ni ishlov o'choqning o'zida ham tashkil etilishi mumkin [1].",
+        "Kamera usullari to'rtta: bug'li (100–110 °C), issiq havoli (80–180 °C), bug'-formalinli va gazli. Ustki kiyim, ko'rpa-to'shak, matras, yostiq, gilam, kitob va bemorning shaxsiy buyumlari kameraga yuboriladi; buyumlar material turiga qarab saralanadi, chunki har bir usul faqat ma'lum materialga mos keladi va rejim ko'rsatkichlari nazorat qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Bajaruvchilar va ish tashkili",
+      "content": [
+        "O'choqli dezinfeksiya bo'limi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati tarkibida yuqumli kasalliklarning mamlakatga tashqaridan kirib kelishi va hududlarda tarqalishining oldini olish bo'yicha tadbirlarni hududiy bo'limlar orqali muvofiqlashtiradi. Uning vazifalariga o'choqlarni bartaraf etish tadbirlarida qatnashish va ularni nazorat qilish hamda dezinfeksiya, dezinseksiya va deratizatsiya bo'yicha qoidalar loyihalarini ishlab chiqish kiradi [4].",
+        "Salmonellyoz o'choqlarida yakuniy dezinfeksiya dezinfeksiya faoliyati huquqiga ega tashkilotlar mutaxassislari tomonidan o'tkaziladi, joriy ishlar esa oilaning kattalari tomonidan tibbiyot xodimlari maslahatiga asosan bajariladi. Yuqumli kasalliklar o'choqlarida dezinfeksiya bo'limi mutaxassislarining uslubiy yordami va xodimlar malakasini oshirish ham tadbir sifatiga ta'sir qiladi; shu sababli kadrlar tayyorlash va uslubiy yordam doimiy olib boriladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Himoya kiyimi va sanitariya ishlovi",
+      "content": [
+        "Yakuniy dezinfeksiya tugagach, shaxsiy himoya vositalari iflos va toza zonalar orasidagi bufer zonada qoldiriladi. Foydalanilgan maxsus kiyim, ya'ni poyabzal, qo'lqop, fartuk, yeng va himoya kiyimi dezinfeksiya qilinadi, tadbirda qatnashganlar esa sanitariya ishlovidan o'tadi. Bu tartib qo'zg'atuvchining o'choqdan tashqariga olib chiqilishining oldini oladi, shuning uchun u majburiy hisoblanadi [1].",
+        "O'ta xavfli infeksiyalarda himoya kiyimi to'rt turga bo'linadi: birinchi tur kasallik yuqtirganlar bilan ishlashda, ikkinchi tur o'chog'da dezinfeksiya va dezinseksiya o'tkazishda, uchinchi tur shifoxonada, to'rtinchi tur aloqada bo'lganlar joylashtirilgan izolyatorda qo'llanadi. O'pka shaklidagi o'lat bemorlari bilan ishlovchilar xalqaro amaliyotda himoya vositalari va 7 kunlik kimyoprofilaktika bilan ta'minlanadi [1, 7]."
+      ]
+    },
+    {
+      "heading": "Sifat va hisobga olish",
+      "content": [
+        "Ishlov tugagach binoda shamollatish va nam tozalash o'tkaziladi, bajarilgan ishlar haqidagi ma'lumotlar maxsus F.323/U shaklida qayd etiladi. Sifat musbat surtmalarda patogen bo'lmagan mikroflora 5 foizdan oshmasligi, qoldiq vosita manfiy ekspress testda 5 foizdan oshmasligi va qoniqarsiz tahlillar 5 foizdan oshmasligi bilan baholanadi, tadbir qamrovi esa kamida 95 foiz bo'lishi kerak [1].",
+        "Sifat baholashda qoniqarsiz natija olinsa, o'choqli dezinfeksiya qaytadan o'tkaziladi. Tadbirlar hududiy bo'lim mutaxassislarining uslubiy yordami va nazorati ostida olib boriladi, bu bo'limlar o'choqlarni bartaraf etish bo'yicha majmuaviy sanitariya-gigiyena tadbirlarini tashkil etishda ishtirok etadi. Ishning qamrovi, o'z vaqtida bajarilishi va dezinfeksiya vositasi sarfi ham tekshiriladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xalqaro tamoyillar",
+      "content": [
+        "Xalqaro amaliyotda yuqumli bemorlar joylashtirilgan xonalar bemor chiqarilgandan keyin dezinfeksiya qilinishi lozim: bunda ro'yxatdan o'tgan dezinfeksiyalovchi vosita yoki maishiy oqartirgichning suv bilan 1:100 nisbatdagi eritmasi ishlatiladi. Qon va tana suyuqliklari bilan ifloslangan yuzalar zudlik bilan tozalanib, dezinfeksiya qilinadi, vosita qo'llash rejimiga esa qat'iy rioya etiladi [6].",
+        "O'lat bo'yicha xalqaro amaliyotda katta yuzalarni har kuni yangi tayyorlangan 10 foizli oqartirgich eritmasi bilan dezinfeksiya qilish mumkin, shubhali o'lat bilan vafot etganlar jasadi esa dezinfeksiyalovchi eritmaga ho'llangan mato bilan yopiladi. Bu usullar milliy qoidalardagi xlorli eritmalar bilan ishlov tamoyiliga mos keladi va ularni to'ldiradi [6, 7]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "O'choqli dezinfeksiya bemor o'choqdan evakuatsiya qilingandan, vafot etgandan yoki boshqa bo'limga ko'chirilgandan keyin o'ta xavfli, ichak va boshqa ro'yxatdagi infeksiyalar o'choqlarida, shuningdek qo'zg'atuvchisi noma'lum kasalliklarda o'tkaziladi. Ish bemor yotqizilgan paytdan 24 soat ichida, kamida 95 foiz qamrov bilan bajariladi va sifat bo'yicha qayd etiladi [1, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (16-jadval «Qorin tifi, paratif, salmonellyoz va o'tkir ichak infeksiyalarida dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 122-son buyrug'iga 3-ilova. Salmonellyoz kasalliklarini oldini olish borasida sanitariya-gigiyenik, profilaktik va epidemiyaga qarshi chora-tadbirlarni tashkil etish hamda amalga oshirish to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 436.",
+    "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2021-yil 5-fevraldagi 20-son buyrug'iga 36-ilova. O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining o'choqli dezinfeksiya bo'limi to'g'risida nizom. Toshkent, 2021. xayrullokomilov.uz/kutubxona, material ID 275.",
+    "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization. Plague (fact sheet). Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/plague"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "number": 104,
+  "title": "104. Sinantrop kemiruvchilarning xarakterli biologik va epidemiologik belgilari.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Sinantrop kemiruvchilar odam yashaydigan bino, ombor, kanalizatsiya va chiqindi joylarida doimiy yashab, uning xo'jalik faoliyatidan oziq va boshpana topadigan hayvonlardir. Ularning epidemiologik xavfi odam bilan yaqin yashashi, ektoparazitlarni tashishi va tashqi muhitni ajratmalar bilan ifloslantirishi bilan belgilanadi, shuning uchun nazorat har bir aholi punktida doimiy olib boriladi [1, 3, 4].",
+        "Ushbu mavzuda sinantrop turlar, yashash joylari, faollik izlari, ektoparazitlar, ajratmalar orqali ifloslanish, o'lat, tulyaremiya, iersinioz, rikketsioz va leptospirozdagi roli, vositalarga munosabati hamda nazorat choralari ko'rib chiqiladi. Milliy sanitariya qoidalari asos qilib olingan. Shu bilan nazorat yaxlit tizim sifatida yoritiladi va epidemiologik ko'rsatkichlarga bog'lanadi [1, 2, 4]."
+      ]
+    },
+    {
+      "heading": "Sinantrop turlar",
+      "content": [
+        "Qora va kulrang kalamushlar sinantrop kemiruvchilarga kiradi. Kulrang kalamush Rattus norvegicus, qora kalamush R. rattus, uy sichqoni esa Mus musculus nomi bilan yuritiladi. Ular odam bilan yonma-yon yashagani uchun infeksiyani tabiiy o'choqdan aholi orasiga olib o'tuvchi ikkilamchi manba vazifasini bajaradi. Shu sababli ular aholi uchun doimiy epidemiologik xavf manbai hisoblanadi [3, 6].",
+        "Yarim sinantroplarga oddiy dala sichqonlari kiradi, ular shahar chekkalarini egallaydi. Psevdotuberkulyoz va ichak iersinioz qo'zg'atuvchilari sinantrop turlarda doimiy, yarim sinantroplarda esa ancha tez-tez, ochiq biotoplarda yashovchi yovvoyi turlarda kamroq aniqlanadi. Shu bois shahar chekkalarida ham kemiruvchilar sonini kuzatish va o'z vaqtida kamaytirish zarur bo'ladi [6]."
+      ]
+    },
+    {
+      "heading": "Yashash joylari",
+      "content": [
+        "O'latning sinantrop o'chog'ida kulrang va qora kalamushlar kanalizatsiya quvurlari, zovurlar, ariqlar, kanallar va uy tomlarida yashaydi. Shu sababli bunday o'choqlar kalamush, shahar yoki port o'choqlari deb ham ataladi. Shu sababli kanalizatsiya, zovur va ariq tarmoqlari deratizatsiya va epidemik kuzatuvda alohida e'tiborga olinadi, tabiiy o'choqlar bilan aloqasi esa o'rganiladi [4].",
+        "Deratizatsiya jamoat binolari, joylashtirish vositalari, ularga tutash ochiq hududlar va kemiruvchilar yashash joylarida o'tkaziladi. Qattiq maishiy chiqindi idishlari kemiruvchilar paydo bo'ladigan joy hisoblanadi, shuning uchun u yerda tadbir oyda bir marta bajariladi. Obyektda kemiruvchilar joylashuvi avval aniqlanadi. Bu tartib kemiruvchilarning boshpana va oziq manbalarini birgalikda cheklaydi [1]."
+      ]
+    },
+    {
+      "heading": "Faollik izlari",
+      "content": [
+        "Kemiruvchilar mavjudligi ularning izlari, uyalari, yangi axlati, mahsulot, idish va boshqa buyumlarning shikastlanishi hamda ochiq harakati bilan aniqlanadi. Qo'yilgan tuzoqqa hayvon tushmasligi va yoyilgan xo'rakni yemasligi kemiruvchilar yo'qligini ko'rsatadi, shuning uchun bu belgilar hududni kemiruvchilardan holi deb baholashda hisobga olinadi. Bu belgilar deratizatsiya natijasini baholash uchun asosiy ko'rsatkich hisoblanadi [1].",
+        "Zaharli xo'rak joylashtirilgan joylar deratizatsiya davomida kuzatiladi. Agar vositalarga ikki haftadan ortiq tegilmasa, kemiruvchilar mavjud emas deb hisoblanadi, kuzatuv to'xtatiladi, xo'raklar esa profilaktik vosita sifatida qoldiriladi yoki yig'ilib utilizatsiya qilinadi. Bu qoida aniq mezon asosida qaror qabul qilish imkonini beradi. Ish davomida o'lik kemiruvchilar jasadi ham yo'q qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Ektoparazitlar",
+      "content": [
+        "Sinantrop kemiruvchilarning epidemiologik xavfi ularning burgalari bilan chambarchas bog'liq. Xenopsylla cheopis burgasi o'lat qo'zg'atuvchisini kemiruvchilar orasida tashiydi. Shaharlarda kalamush hamda uy sichqonlari burgalarida yolg'on sil, listerioz, eritsipeloid, qorin tifi va kuydirgi qo'zg'atuvchilari uchraydi, bu kasalliklar bilan odamlar ham zararlanishi mumkin. Shu sababli kemiruvchi va burgalar birgalikda o'rganiladi [3, 5].",
+        "Epidemik xavf yuqori bo'lsa, tadbir avvalo burgalarga qarshi boshlanadi. Kemiruvchilar burgalardan oldin yo'qotilsa, burgalar yangi egalarga sakraydi. Shu sababli deratizatsiya dezinseksiya bilan birga rejalashtiriladi, o'lik hayvon jasadlari esa infeksiya xavfini hisobga olgan holda yo'q qilinadi. Ish tartibi epidemiologik ko'rsatkichlar va entomologik tekshiruv natijalariga tayanadi [1, 2, 7]."
+      ]
+    },
+    {
+      "heading": "Ajratmalar va tashqi muhitning ifloslanishi",
+      "content": [
+        "Buyrak sindromli gemorragik isitmada kemiruvchilarda infeksion jarayon belgisiz kechadi, virus o'pka, jigar va buyrakda ko'payadi, so'lak bezlarida hamda najasda aniqlanib, tashqi muhitga ajraladi. Virus ajralishi o'rtacha bir oy davom etadi. Kulrang kalamushlar bu kasallikning manbalari qatoriga kiradi. Shuning uchun o'choqlarda kemiruvchi ajratmalari bilan aloqa xavfli hisoblanadi [4].",
+        "Odamga virus kemiruvchi ajratmalari bilan ifloslangan oziq-ovqat orqali va havo-chang mexanizmi bilan, ya'ni somon o'rish, yig'ish va don saqlash joylarida yuqishi mumkin. Shu sababli oziq-ovqat mahsulotlari kemiruvchilardan himoya qilinadi va xo'rak qoldiqlari oziq-ovqatga tushishiga yo'l qo'yilmaydi. Deratizatsiya xodimlari shaxsiy himoya vositalari bilan ta'minlanadi va xavfsizlik qoidalariga rioya qiladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "O'latdagi roli",
+      "content": [
+        "Qora va kulrang kalamushlar o'latni tabiiy o'choqlardan oladi va odamlar bilan yonma-yon yashagani uchun ikkilamchi o'choq hosil qiladi. O'rta asrlarda kasallikning odamlar orasida tarqalishi doimo kalamushlar epizootiyasi bilan bog'liq bo'lgan. Hozirgi vaqtda o'lat tarqalishida kalamushlarning roli sezilarli darajada kamaygan. Shu bois kalamush epizootiyasi o'latning odamlarga o'tishi xavfining muhim belgisi hisoblanadi [4].",
+        "Kalamushlar o'latga sezgir, kasallangan hayvonlarda burga orqali yuqish transmissiv yo'l bilan kechadi. Xalqaro yondashuvda o'lat epidemiyasida avval burgalar nazorati o'tkaziladi, chunki kemiruvchilar burgalardan oldin o'ldirilsa, burgalar yangi egalarga sakraydi. Aholi burga chaqishidan saqlanish va hayvon jasadlariga tegmaslik haqida xabardor qilinadi. Bu tartib kasallik xavfini sezilarli kamaytiradi [4, 7]."
+      ]
+    },
+    {
+      "heading": "Tulyaremiya va yersiniozlar",
+      "content": [
+        "Tulyaremiyaning tabiiy o'choqlarida suv kalamushlari, sichqonlar va boshqa kemiruvchilar kasallik tashuvchisi hisoblanadi. Laboratoriya sharoitida qo'zg'atuvchining burgalar orqali o'tishi kam kuzatilgan, shu sababli burgalar bu kasallikda tasodifiy tashuvchi bo'lishi mumkin, doimiy epizootiyalar davrida va hayvonlar soni ko'payganda ularning ahamiyati ortadi. Tulyaremiya o'choqlarida kuzatuv Respublika o'lat profilaktika markazi tomonidan olib boriladi [5].",
+        "Shaharlarda psevdotuberkulyoz va iersinioz o'choqlari kemiruvchilar populyatsiyasi hisobiga paydo bo'ladi. Qo'zg'atuvchilar sinantrop turlarda, ya'ni kulrang kalamush va uy sichqonida doimiy aniqlanadi, yarim sinantrop sichqonlarda ancha tez-tez topiladi. Shu sababli oziq-ovqat bilan ishlaydigan obyektlarda kemiruvchilar nazorati alohida ahamiyatga ega. Kemiruvchilar kuzatuvi epidemiologik tekshiruv natijalari bilan birga baholanadi va tadbir rejasiga kiritiladi [6]."
+      ]
+    },
+    {
+      "heading": "Rikketsiozlar",
+      "content": [
+        "Endemik toshmali tif, ya'ni kalamush tifi qo'zg'atuvchisi rikketsiyalarni tarqatishda kalamush, uy sichqoni, mushuk va itlarning burgalari muhim o'rin tutadi. Odamlar zararlangan burga axlati jarohatlangan teriga, ko'z yoki burun shilliq qavatiga tushganda zararlanadi. Burga chaqishi orqali ham yuqishi mumkin, chunki rikketsiyalar burga so'lak bezlariga ham o'tadi [5].",
+        "Mushuk va it burgalari it hamda kalamush sestodlari uchun oraliq xo'jayin bo'lib xizmat qiladi. Odamlar, ayniqsa bolalar, bu kasalliklar bilan ko'proq zararlanadi. Shuning uchun kemiruvchilar bilan bir qatorda uy hayvonlarining ektoparazitlari ham kuzatuv ostida saqlanadi, bu rikketsiozlarning oldini olishda muhim hisoblanadi. Bu choralar kasallik tarqalishini cheklaydi [5]."
+      ]
+    },
+    {
+      "heading": "Antropurgik o'choqlar va leptospiroz",
+      "content": [
+        "Leptospirozning tabiiy o'choqlarida kemiruvchilar katta ahamiyatga ega: ularda jarayon surunkali kechib, qo'zg'atuvchi bir necha oydan bir yilgacha ajraladi. Kulrang va qora kalamush Icterohaemorrhagiae serogruppasi leptospiralarining asosiy manbalari hisoblanadi. Qo'zg'atuvchi siydik bilan ko'p va uzoq vaqt ajralib chiqadi. Shu sababli kemiruvchilar tabiiy o'choqlarda epizootik va epidemik jarayonning davomiyligini ta'minlaydi [4].",
+        "Ro'yxatga olingan leptospiroz holatlarining aksariyatida odam qishloq xo'jaligi hayvonlari va antropurgik o'choqlardan zararlanadi. Bu o'choqlar aniq landshaftga ega emas: ular qishloqda, shaharda va hayvon mahsulotlarini ishlaydigan korxonalarda uchraydi. Ularning doimiy saqlanishida sinantrop kemiruvchilar va itlar asosiy rol o'ynaydi. Shu bois ularni nazorat qilishda sinantrop kemiruvchilar sonini kamaytirish muhim hisoblanadi [4]."
+      ]
+    },
+    {
+      "heading": "Vositalarga munosabat va xavfsizlik",
+      "content": [
+        "Deratizatsiya vositasi tanlanganda kemiruvchilarning turi, joylashish xususiyatlari va vositalarga chidamliligi, shuningdek rodentitsidning ta'sir etuvchi moddasi, konsentratsiyasi, o'tkir yoki surunkali ta'siri, qo'llash shakli va odam hamda hayvonlar uchun zaharliligi hisobga olinadi. Vositalar repellent ta'sirga ega bo'lishi kerak. Bu talablar vositaning samarali va odam hamda atrof-muhit uchun xavfsiz bo'lishini ta'minlaydi [1].",
+        "Xo'raklar odamlar va uy hayvonlari kirmaydigan joylarda raqamlangan konteynerlarga solinadi. Birinchi va ikkinchi avlod antikoagulyantlari kumulyativ ta'sirga ega, shu sababli bolalar va uy hayvonlaridan uzoqda, oziq-ovqat va yem-xashakdan alohida qo'llanadi. Deratizatsiya tugagach xo'rak qoldiqlari yig'ilib yo'q qilinadi. Qolgan vositalar ish tugagach omborga qaytariladi va hisobga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Nazorat va profilaktika tadbirlari",
+      "content": [
+        "Aholi punktlari hududida va yuqumli antropozoonoz kasalliklarning tabiiy o'choqlarida deratizatsiya epidemik ko'rsatkichlar va sanitariya-gigiyena tadbirlariga muvofiq o'tkaziladi. Havo kemasida kemiruvchilar aniqlansa, deratizatsiya zudlik bilan bajariladi. Samaradorlik aholi yashamaydigan hududlarda kemiruvchilar sonining 80 foiz va undan ko'proq kamayishi bilan baholanadi. Shu tariqa tadbir natijasi aniq ko'rsatkichlar bilan tekshiriladi [1].",
+        "Respublika o'lat profilaktika markazi tabiiy o'choqlarda kemiruvchilar va ularning burga hamda kanalarini o'rganadi, epizootik holatni bashorat qiladi va dezinseksiya hamda deratizatsiyani amalga oshiradi. Xavfli guruhga kiruvchi aholi orasida sanitariya-targ'ibot ishlari olib boriladi, qo'shni davlatlar bilan chegara hududlarida kuzatuv o'tkaziladi. Bunday kuzatuv o'lat va tulyaremiya bo'yicha epidemik barqarorlikni saqlashga xizmat qiladi [2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Sinantrop kemiruvchilar, ya'ni kulrang va qora kalamush hamda uy sichqoni, odam yashaydigan muhitda ikkilamchi o'choq hosil qiladi va burgalar, ajratmalar hamda ifloslangan oziq-ovqat orqali o'lat, iersinioz, rikketsioz, buyrak sindromli gemorragik isitma va leptospirozni tarqatadi. Shu sababli deratizatsiya dezinseksiya bilan birga, aniq mezonlar asosida o'tkaziladi [1, 2, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 11-iyuldagi 32-son buyrug'iga 21-ilova. Respublika o'lat profilaktika markazi to'g'risida namunaviy nizom. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 291.",
+    "Saparov H.B. O'ta xavfli yuqumli kasalliklar. Toshkent: O'zbekiston Respublikasi Sog'liqni saqlash vazirligi, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+    "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+    "Jahongirov Sh.M., Nurmamatov Sh., Hamzaev R.A. Tibbiy entomologiya. O'quv qo'llanma. Samarqand: L.M. Isaev nomidagi tibbiy parazitologiya ilmiy-tadqiqot instituti, 2016. xayrullokomilov.uz/kutubxona, material ID 2357.",
+    "Pokrovskiy V.I. (tahr.). Rukovodstvo po epidemiologii infektsionnykh bolezney. 2-tom. Chastnaya epidemiologiya. Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2339.",
+    "World Health Organization. Plague (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/plague"
+  ]
+}

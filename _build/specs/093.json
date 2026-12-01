@@ -1,0 +1,104 @@
+{
+  "number": 93,
+  "title": "93. O'tkir ichak infeksiyasi bilan og'rigan bemorning kvartirasida joriy dezinfeksiya qilish uchun qanday usullarini tavsiya qilish kerak?",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "O'tkir ichak infeksiyalari qo'zg'atuvchisi bemor ajralmalari bilan tashqi muhitga chiqadi, shuning uchun uydagi bemor atrofida joriy dezinfeksiya yuqish zanjirini uzishning asosiy vositasi hisoblanadi. U bemor kasallikning butun yuqumlilik davri mobaynida kvartirada qolgan paytda muntazam, uzluksiz va oila a'zolari kuchi bilan o'tkaziladi, shu bois usullar sodda va ishonchli bo'lishi kerak [1, 3, 4].",
+        "Ushbu mavzuda bemorni ajratish, ajralmalar, idish-tovoq, kiyim-kechak, xona yuzalari, hojatxona va chiqindilarni zararsizlantirish usullari, eritmalar bilan ishlash xavfsizligi hamda nazorat qilish tartibi ketma-ket yoritiladi. Usullar milliy sanitariya qoidalariga tayanadi va xalqaro tamoyillar bilan to'ldiriladi, bunda eritma konsentratsiyalari faqat amaldagi qoidalardan olinadi [1, 2, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Maqsad va bajaruvchilar",
+      "content": [
+        "Joriy dezinfeksiya epidemiologik ahamiyatga ega tashkilot va muassasalarda yoki xonadonda infeksiya tarqalishining oldini olish uchun muntazam yoki doimiy olib boriladigan chora-tadbirlar majmuidir. Uyda uni bemorni parvarish qilayotgan oila a'zolari bajaradi, shuning uchun ularga usullar va eritmalarni tayyorlash tartibi aniq tushuntirilishi zarur, aks holda ishlov sifatsiz bo'lishi mumkin [1, 3].",
+        "Salmonellyoz o'chog'ida joriy zararsizlantirish va tozalash ishlari oiladagi katta yoshdagi shaxslar tomonidan tibbiyot xodimlari bergan maslahatga asosan o'tkaziladi. Yakuniy dezinfeksiya esa bemor shifoxonaga yotqizilgandan yoki davolanish tugagandan keyin dezinfeksiya faoliyati huquqiga ega tashkilot mutaxassislari tomonidan alohida amalga oshiriladi, shu sababli oila ularning ishini almashtirmaydi, aksincha uni to'ldiradi [3]."
+      ]
+    },
+    {
+      "heading": "Bemorni ajratish va xonani parvarishlash",
+      "content": [
+        "Ko'p kvartirali va yakka tartibdagi uylarda bemor boshqa oila a'zolaridan alohida xonada saqlanadi, bu xona har kuni shamollatiladi va quyosh nurining kirishiga sharoit yaratiladi. Bemorning sochig'i, yuvish vositalari va boshqa shaxsiy gigiyenik buyumlari oilaning qolgan a'zolarinikidan to'liq ajratib qo'yiladi, bemor bilan boshqa oila a'zolarining aloqasi esa imkon qadar cheklanadi [1].",
+        "Bemor yotgan xonadagi qo'l tegadigan barcha yuzalarda, ya'ni to'shak, stul, stol va eshik tutqichlarida joriy dezinfeksiya o'tkaziladi. Dezinfeksiyadan oldin barcha yuzalar tozalanadi, chunki ifloslik dezinfeksiyalovchi vositaning ta'sirini susaytiradi, tadbir tugagach esa yuzalar nam mato bilan artilib, xona shamollatiladi, shu tariqa dezinfeksiya vositasining qoldig'i havoda qolmaydi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Bemor ajralmalarini zararsizlantirish",
+      "content": [
+        "Najas, siydik va qusuq massalarini zararsizlantirish eng muhim usul hisoblanadi. Ajralmalar quruq xlorli ohak bilan 200 g/kg hisobida 60 daqiqaga yoki kalsiy gipoxloridning ikki uchinchi asosli tuzi bilan 100 g/kg hisobida shuncha vaqtga ishlanadi, neytral kalsiy gipoxlorid esa 150 g/kg hisobida 120 daqiqa saqlanadi [2].",
+        "Zich ajralmalarga suv 1:4 nisbatda qo'shiladi, siydikka esa litriga 10 g quruq xlorli ohak yoki 5 g kalsiy gipoxlorid qo'shib aralashtiriladi va 5 daqiqadan keyin kanalizatsiyaga, hojatxonaga quyiladi. Bu usullar bemor kasalxonada yoki uyda ekanligidan qat'i nazar bir xil bo'lib, joriy tadbir yakuniy ishlov bilan bir xil eritmalarga tayanadi [2]."
+      ]
+    },
+    {
+      "heading": "Ajralmalar idishlari",
+      "content": [
+        "Ajralmalar solingan idishlar, ya'ni tuvak, tagiga qo'yiladigan idish va siydikdon bo'shatilgach dezinfeksiyalovchi eritmaga solinadi. Buning uchun 1 foizli xloramin eritmasi, 1 foizli xlorli ohak eritmasi yoki 0,5 foizli tindirilgan kalsiy gipoxlorid eritmasi qo'llanadi, idish eritmada 60 daqiqa saqlanadi, shundan keyingina qayta ishlatishga yaroqli hisoblanadi [2].",
+        "Dezinfeksiyadan keyin idishlar suv bilan sinchiklab yuviladi, qoldiq eritma qolmasligi nazorat qilinadi. Bemorga qarash uchun ishlatiladigan va qaynatishga yaramaydigan buyumlar, ya'ni muz uchun xaltacha, isitgich, kleyonka va matras g'ilofi dezinfeksiyalovchi eritma bilan ho'llangan lattada artiladi, ekspozitsiya 30 dan 60 daqiqagacha davom etadi va ish tugagach qo'llar yuviladi [2]."
+      ]
+    },
+    {
+      "heading": "Idish-tovoq va ovqat qoldiqlari",
+      "content": [
+        "Bemorning choy va ovqat idishlari ovqat qoldig'idan tozalangach, soda eritmasida qaynash boshlangandan 15 daqiqa qaynatiladi. Qaynatish imkoni bo'lmasa, idishlar dezinfeksiyalovchi eritmalardan birida 60 daqiqa saqlanadi: 1 foizli xloramin, 1 foizli xlorli ohak, 0,5 foizli tindirilgan kalsiy gipoxlorid yoki vodorod peroksidi aralashmasi qo'llanadi, keyin idishlar oqar suvda yaxshilab yuviladi [2].",
+        "Ovqat qoldiqlari 15 daqiqa qaynatiladi yoki quruq xlorli ohak bilan 200 g/kg hisobida aralashtirilib, 60 daqiqa saqlanadi. Zich va quyuq qoldiqlarga suv 1:4 nisbatda qo'shiladi. Idish yuvadigan latta va mochalkalar ham 15 daqiqa qaynatiladi yoki 1 foizli xlorli eritmaga 60 daqiqaga solinadi, keyin suvda yaxshilab yuviladi [2]."
+      ]
+    },
+    {
+      "heading": "Ichki kiyim va choyshablar",
+      "content": [
+        "Ifloslanmagan ichki kiyim va choyshablar 2 foizli soda eritmasida yoki kir yuvish kukunining eritmasida qaynash boshlangandan 15 daqiqa qaynatiladi. Qaynatish imkoni bo'lmasa, ular 0,2 foizli xloramin yoki xlorli ohak eritmasida 60 daqiqa ivitiladi, keyin yuvilib, iliq suvda yaxshilab chayiladi, shu bilan kir oila a'zolari uchun xavfsiz bo'ladi [2].",
+        "Ajralmalar bilan ifloslangan kir ham 15 daqiqa qaynatiladi yoki 1 foizli xloramin yoki xlorli ohak eritmasida 120 daqiqa ivitiladi. Bemor kelgan paytdagi ustki kiyim, ko'rpa, yostiq va matras dezinfeksiya kamerasida ishlanadi, kamera bo'lmasa, mato eritma bilan namlangan cho'tkada tozalanadi, ishlov tugagach buyumlar ochiq havoda quritiladi [2]."
+      ]
+    },
+    {
+      "heading": "Xona yuzalari va sanitariya jihozlari",
+      "content": [
+        "Bemor yotgan xonada nam tozalash kuniga kamida ikki marta, joriy dezinfeksiyada ishlatiladigan eritmalardan biri bilan bajariladi, bunda artish uchun sarf 1 m² yuzaga 200 ml bo'ladi. Polga ajralma tushsa, uni darhol 3 foizli xloramin eritmasi bilan to'ldirib, keyin tozalash zarur, so'ng pol ishlovdan o'tkaziladi [2].",
+        "Tindirilgan xlorli ohak va kalsiy gipoxlorid eritmalari faqat odamlar bo'lmagan va yashash uchun mo'ljallanmagan xonalarda qo'llanadi, shu sababli odamlar yashaydigan xonada xloramin ishlatiladi. Moylangan bo'yoq bilan qoplangan sirtlarda natriy metasilikat ishlatilmaydi, sayqallangan mebel esa sayqal beruvchi vosita bilan namlangan latta bilan artiladi, shu tariqa yuza buzilmaydi va ishlov samarali bo'ladi [2]."
+      ]
+    },
+    {
+      "heading": "Hojatxona, chiqindi va yuvindi suv",
+      "content": [
+        "Hovlidagi hojatxonalar, chiqindi hovuzlari va axlat qutilari 10 foizli xlorli ohak yoki 5 foizli kalsiy gipoxlorid eritmasi bilan sepiladi, yog'och qismlari esa har kuni ichkaridan shu eritmalar bilan ishlanadi. Chiqindi mumkin bo'lsa yoqiladi, yoqish imkoni bo'lmasa, dezinfeksiyalovchi eritma quyilib, 120 daqiqa saqlanadi, 20 foizli xlorli ohak suti bilan ishlov esa 60 daqiqa davom etadi [2].",
+        "Bemorni yuvgandan keyin hosil bo'lgan yuvindi suv ham zararsizlantiriladi: 10 l suvga 50 g xlorli ohak yoki 25 g kalsiy gipoxlorid solinadi, aralashtirilib 30 daqiqa qoldiriladi. Yuvish va tozalash uchun ishlatilgan latta qaynatiladi yoki 1 foizli xlorli eritmada 60 daqiqa saqlanadi, keyin chayiladi va quritiladi [2]."
+      ]
+    },
+    {
+      "heading": "Qo'l gigiyenasi va oila a'zolarining himoyasi",
+      "content": [
+        "Ichak infeksiyalari ifloslangan oziq-ovqat yoki ichimlik suvi orqali, shuningdek yomon gigiyena sababli odamdan odamga yuqadi. Qo'llarni sovun bilan yuvish, xavfsiz ichimlik suvi va yaxshilangan sanitariya yuqish xavfini kamaytiradi, shuning uchun oila a'zolari bunga alohida e'tibor berishi kerak, chunki bu eng sodda va samarali himoya choralaridan biri [4].",
+        "Bemorga qarayotgan shaxs ajralmalar va ifloslangan buyumlar bilan ishlaganda qo'lqop kiyadi, ishdan keyin esa qo'llarini sovun va oqar suv bilan yuvadi. Xavfsiz ichimlik suvi, to'g'ri saqlangan va tayyorlangan oziq-ovqat, tozalash vositalarini bemor ishlatadigan buyumlardan alohida saqlash ham joriy dezinfeksiya samaradorligini oshiradi; bemorda suvsizlanish belgilari bo'lsa, regidratatsiya eritmasi beriladi va shifokorga murojaat qilinadi [2, 4]."
+      ]
+    },
+    {
+      "heading": "Eritmalar bilan ishlash xavfsizligi",
+      "content": [
+        "Dezinfeksiya vositalari uchun III–IV xavf sinfiga kiruvchi mahsulot tanlanadi, ular bilan ishlaganda qo'llanish ko'rsatmasiga rioya etiladi. Xlorli ishchi eritmaning ruxsat etilgan miqdori atmosfera havosida 0,6 mg/m³, ishchi zona havosida 5,2 mg/m³, suv havzalarida 0,2 mg/l bo'lib, oziq-ovqat mahsulotlarida bo'lishiga yo'l qo'yilmaydi, shu sababli idish-tovoq eritmadan so'ng chayiladi [1].",
+        "Xlorli eritmalar ammiak yoki kislota bilan aralashtirilmaydi, chunki zaharli xlor gazi ajralib chiqadi. Eritmalar kerak bo'lgan vaqtda yangi tayyorlanadi, qopqoqli va yorug'lik o'tkazmaydigan idishda saqlanadi, bolalar yetmaydigan joyga qo'yiladi; ishdan keyin yuzalar suv bilan artilib, xona shamollatiladi, qo'lqop va himoya vositalari esa ishdan keyin yechiladi [1, 5, 6]."
+      ]
+    },
+    {
+      "heading": "Nazorat va yakuniy dezinfeksiyaga o'tish",
+      "content": [
+        "Joriy dezinfeksiya bemor o'choqdan olib chiqilguncha davom etadi va bu davrda bemorni ajratish hamda shaxsiy buyumlarni alohida saqlash tartibi saqlanadi. Salmonellyoz o'chog'ida aloqada bo'lganlar ustidan 7 kun tibbiy nazorat o'rnatiladi: so'rov, ko'rik, ajralmalar xususiyatini baholash va termometriya o'tkaziladi. Oila a'zolarida belgi paydo bo'lsa, tibbiyot xodimiga zudlik bilan xabar beriladi [3].",
+        "Bemor shifoxonaga yotqizilgach, xonada yakuniy dezinfeksiya bemor yotqizilgandan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi, ishlov hajmi infeksiya turiga qarab aniqlanadi. Tadbir sifati surtma, ekspress test va eritma tahlili bilan baholanadi, qoniqarsiz natijada ish qaytariladi, o'choq esa shamollatilib, nam usulda tozalanadi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "O'tkir ichak infeksiyasi bilan og'rigan bemorning kvartirasida joriy dezinfeksiya bemorni ajratish, xonani shamollatish va nam tozalash, ajralmalar, idish-tovoq, kiyim-kechak, hojatxona va chiqindilarni xlorli eritmalar bilan yoki qaynatib zararsizlantirish hamda qo'l gigiyenasiga rioya qilish orqali amalga oshiriladi. Ishlarni oila a'zolari bajaradi, yakuniy dezinfeksiya esa 24 soat ichida mutaxassislar tomonidan o'tkaziladi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (16-jadval «Qorin tifi, paratif, salmonellyoz va o'tkir ichak infeksiyalarida dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 122-son buyrug'iga 3-ilova. Salmonellyoz kasalliklarini oldini olish borasida sanitariya-gigiyenik, profilaktik va epidemiyaga qarshi chora-tadbirlarni tashkil etish hamda amalga oshirish to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 436.",
+    "World Health Organization. Diarrhoeal disease (fact sheet). Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+  ]
+}

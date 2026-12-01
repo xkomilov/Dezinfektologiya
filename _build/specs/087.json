@@ -1,0 +1,110 @@
+{
+ "number": 87,
+ "title": "87. Yakuniy dezinfeksiya paytida qanday belgilar hisobga olinadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Yakuniy dezinfeksiya infeksiya manbai bartaraf etilgandan keyin o'choqda qolgan qo'zg'atuvchini to'liq yo'qotish uchun o'tkaziladigan tadbirlar majmuidir. Uning hajmi, usuli va vositasi tasodifiy tanlanmaydi, balki kasallik turi, qo'zg'atuvchi xususiyati, ob'ekt materiali va o'choq sharoitini aks ettiruvchi bir qator belgilarga tayanadi, shu sababli har bir o'choqda ular alohida baholanadi [1, 3].",
+    "Ushbu mavzuda yakuniy dezinfeksiyani boshlash sharti, kasallik turi, qo'zg'atuvchi chidamliligi, hajm, muddat va qamrov, ob'ekt va buyum xususiyati, kamerali usul, vosita xavf sinfi va sarf me'yori, sifat mezonlari hamda xodim himoyasi kabi belgilar ketma-ket ko'rib chiqiladi. Amaldagi sanitariya normalari va xalqaro tamoyillar birgalikda yoritiladi [1, 2, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Tadbirni boshlash sharti",
+   "content": [
+    "Eng avval infeksiya manbaining bartaraf etilgani hisobga olinadi: bemorning shifoxonaga joylashtirilishi, vafot etishi, ambulator davolanishning tugashi yoki salbiy test olinishi yakuniy dezinfeksiya uchun asos bo'ladi. Yuqumli kasalliklar o'choqlarida u bemorni o'choqdan evakuatsiya qilgandan keyin, o'limidan keyin yoki muassasa yoki shifoxonaning boshqa bo'limiga ko'chirilgandan so'ng, ya'ni manba o'choqdan chiqqanida o'tkaziladi [1].",
+    "Shifoxona sharoitida yakuniy dezinfeksiya palatadan bemorlar bir vaqtda chiqarilgandan keyin, bo'limni ta'mirlashdan oldin yoki bo'limni boshqa profilga o'tkazganda bajariladi, uni kasalxona xodimlari bo'lim mudiri rahbarligida amalga oshiradi. Izolyatorda va bemor aniqlangan palatada ham bemor yuqumli kasalliklar shifoxonasiga o'tkazilgandan keyin amaldagi ko'rsatmalar bo'yicha dezinfeksiya qilinadi, hajmini epidemiolog belgilaydi [2]."
+   ]
+  },
+  {
+   "heading": "Kasallik turi",
+   "content": [
+    "Yakuniy dezinfeksiya majburiy bo'lgan kasalliklar ro'yxati belgilangan: vabo, o'lat, qaytalanuvchi tif, epidemik toshmali tif, Brill kasalligi, Ku isitmasi (o'pka shakli), kuydirgi, yuqori darajada yuqumli virusli gemorragik isitmalar, qorin tifi, paratif, salmonellyoz, moxov, ornitoz, difteriya, qichima, zamburug' kasalliklari. Bu ro'yxatda A va E gepatitlari, poliomielit va boshqa enterovirus infeksiyalari ham bor [1].",
+    "Ro'yxatga bakterial dizenteriya, rotavirus infeksiyalari, ichak iersiniozi, o'tkir ichak infeksiyalari hamda qo'zg'atuvchisi noma'lum kasallik o'choqlari ham kiradi. Zoonozlarda esa bemor odam manba bo'lmagani uchun yakuniy dezinfeksiya odatda o'tkazilmaydi, tadbirlar faqat yuqish omili sifatida aniqlangan ob'ektlarga yo'naltiriladi, ya'ni ishlov hajmi sezilarli qisqaradi va faqat zarur joylarni qamrab oladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchining xususiyati",
+   "content": [
+    "Qo'zg'atuvchining chidamliligi vosita va rejimni belgilaydi. Tashqi muhitga chidamli sporali bakteriyalar uchun qattiqroq rejim talab etiladi, shu sababli kuydirgi o'choqlarida sarf me'yori boshqacha: yuzalarga ikkinchi ishlovda 2 l/m², ichki kiyimga 5 l/kg, tuproq yuzasiga 2 l/m² vosita ishlatiladi, sil o'chog'ida ham ichki kiyim uchun 5 l/kg olinadi [1].",
+    "Xalqaro tajribada ham mikroorganizmlar kimyoviy vositalarga turlicha chidamli: eng yuqori chidamlilik bakterial sporalarda, undan keyin koksidiyalar, mikobakteriyalar, kichik viruslar, zamburug'lar, vegetativ bakteriyalar va lipidli viruslarda kuzatiladi. Coxiella burnetii dezinfeksiya vositalariga chidamli ekani aniqlangan, shuning uchun vosita tanlashda qo'zg'atuvchi turi va uning chidamliligi alohida hisobga olinadi [4]."
+   ]
+  },
+  {
+   "heading": "Ob'ekt va buyum turi",
+   "content": [
+    "Ob'ektning turi hisobga olinadi: turar joy yuzasi, ichki kiyim, idish-tovoq, tuproq yuzasi, suvli ajralmalar, ovqat qoldiqlari alohida me'yorga ega. Masalan, turar joy yuzasiga 1 m² uchun 0,5 l, ichki kiyimga 1 kg uchun 4 l, idishlar to'plamiga 2 l, tuproq yuzasiga 2 l sarflanadi, suvli ajralma va ovqat qoldig'iga 0,2 kg xlorli preparat ishlatiladi [1].",
+    "Yumshoq buyumlar, ya'ni choyshab, yotoq kiyimi, gilam, poyondoz va ustki kiyim dezinfeksiya kamerasiga yig'iladi, jihoz va devorlar 2 m balandlikkacha dezinfeksiyalovchi eritma bilan ishlanadi. Shuningdek bemorni olib kelgan transport, oshxona, hammom, hojatxona va yo'lak ham ob'ektga kiradi, shaxta quduqlari bo'lsa, ularning qopqoqlari zararsizlantirilib, suvi xlorlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Material va kamerali usul",
+   "content": [
+    "Kamerali dezinfeksiya talab etiladigan buyumlar ro'yxati keng: ustki kiyim va poyabzal, ko'rpa-to'shak, matras, yostiq, sochiq, kitob, gilam, yumshoq o'yinchoq, mebel, yumshoq yig'ishtirish anjomlari, transportdagi o'rindiq g'ilofi, bog'lash materiallari, teri, mo'yna va jun buyumlar, bemorlarning shaxsiy buyumlari. Ularni yuklashdan oldin tarkibiy material hisobga olinib saralanadi [1].",
+    "Material bug'li usul (kiyim va ko'rpa-to'shak, 100-110 °C bug'), issiq havoli (80 dan 180 °C gacha), bug'-formalinli (poyabzal, rezina, charm, ipak, mo'yna, duxoba, kapron, kleyonka, yostiq) yoki gazli (qog'oz mahsulotlari) usulni belgilaydi. Katta hajmli jihozlar uchun statsionar, epidemik o'choqlarda esa avtotirkamali ko'chma kameralar qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Hajm va ketma-ketlik",
+   "content": [
+    "Yuqumli kasalliklar o'choqlarida infeksiya turiga qarab dezinfeksiya qilinadigan joy hajmi aniq belgilab olinadi, ya'ni har bir kasallik uchun o'z ko'lami bo'ladi. Tadbirlar bemor joylashgan joyning kirish eshigidan boshlanadi: avval kirish joyidan boshlab polga dezinfeksiyalovchi eritma purkaladi, keyin ajralmalar, idishlar va yumshoq buyumlar bosqichma-bosqich ishlanadi, kirish joyi esa oxirida qayta ishlanadi [1].",
+    "Ishlar o'choqdan chiqishdan oldin polni qayta dezinfeksiya qilish bilan tugaydi, zarur hollarda yakuniy dezinfeksiya bilan bir vaqtda dezinseksiya ham o'tkaziladi. Shuningdek bemorni kasalxonaga olib kelgan transport yakuniy dezinfeksiya qilinadi. Belgilangan ketma-ketlikka rioya etish ifloslanishning sof joylarga tarqalishini oldini oladi va ishlov to'liqligini ta'minlaydi, shuning uchun uni buzish mumkin emas [1]."
+   ]
+  },
+  {
+   "heading": "Muddat va qamrov",
+   "content": [
+    "Yakuniy dezinfeksiya o'z vaqtida o'tkazilishi shart: u bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan alohidalangan paytdan boshlab 24 soat ichida bajariladi. Muddatning buzilishi qo'zg'atuvchining atrofga tarqalishiga imkon beradi, shu sababli epidemik o'choqda bu belgi dezinfeksiya sifatining asosiy ko'rsatkichlaridan biri hisoblanadi va qamrov ko'rsatkichi bilan birga alohida nazorat qilinadi [1].",
+    "Qamrov ham muhim: o'choqli dezinfeksiya yuqumli kasalliklar o'chog'ida kamida 95 foiz qamrov bilan o'tkaziladi, kamerali dezinfeksiya ham talab qilingan hajmda, ya'ni kamida 95 foizni qamrab olgan holda bajariladi. Qamrov to'liq bo'lmasa, ishlov berilmagan buyumlar o'choqda qayta zararlanish manbaiga aylanishi mumkin, shuning uchun ro'yxat bo'yicha tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Vosita xavf sinfi va sarf me'yori",
+   "content": [
+    "Vositani tanlashda uning xavf sinfi hisobga olinadi: inson va atrof-muhitga zarar yetkazmaslik uchun III-IV xavf sinfiga kiruvchi vositalardan foydalanish lozim, ta'lim tashkilotlarida esa faqat IV sinf vositalardan. Vositadan foydalanishda uni qo'llash bo'yicha ko'rsatmaga albatta rioya qilish zarur bo'ladi, aks holda ishlov samarasiz bo'lishi mumkin [1].",
+    "Bitta o'choq uchun qorin tifi, paratif va dizenteriyada 0,5 foizli natriy gipoxlorit eritmasidan 1 l yoki 600 g kalsiy gipoxlorid, silda 3 foizli eritmadan 1 l va 600 g, kuydirgida 3 foizli eritmadan 1 l va 800 g, zamburug' kasalliklarida 5 foizli eritmadan 1 l va 1000 g sarflanadi [1]."
+   ]
+  },
+  {
+   "heading": "Tashqi omillarning ta'siri",
+   "content": [
+    "Dezinfeksiya samaradorligi mikroorganizmlar soni va joylashuviga, vositaning konsentratsiyasi va kuchiga, haroratga, pH ga, namlikka, suv qattiqligiga, organik moddalarga va ta'sir muddatiga bog'liq. Organik modda, ya'ni zardob, qon, yiring, najas dezinfeksiyalovchi vosita bilan reaksiyaga kirishib uni kuchsizlantiradi, ayniqsa xlor va yod bunday ta'sirga moyil bo'ladi, organik modda esa mikroblarni to'siq kabi himoya qiladi [4].",
+    "Shu sababli yakuniy dezinfeksiyada ajralmalar va ifloslangan yuzalar avval tozalanadi, eritma yetarli ta'sir muddati davomida qoldiriladi: kuydirgida yuzalar 30 daqiqa oraliqda ikki marta ishlanib, 2 soat saqlanadi. Eng chidamli mikroorganizm dezinfeksiya vaqtini belgilaydi, shuning uchun ta'sir muddatini qisqartirib bo'lmaydi, aks holda dezinfeksiya to'liq bo'lmaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Sifat mezonlari",
+   "content": [
+    "Yakuniy dezinfeksiya sifati uch belgi bo'yicha baholanadi: musbat natijali surtmalarda patogen bo'lmagan mikroflora miqdori 5 foizdan oshmasligi, vosita qoldig'i bo'yicha ekspress test natijasi 5 foizdan oshmasligi, dezinfeksiyalovchi eritmalarning qoniqarsiz tahlillari umumiy namunalarning 5 foizidan ko'p bo'lmasligi lozim. Bu mezonlar ishlov natijasini ob'ektiv baholashga imkon beradi [1].",
+    "Sifat baholashda qoniqarsiz natijalar olinsa, avval o'tkazilgan yakuniy dezinfeksiya to'liq qaytadan o'tkaziladi. Ish tugagach, ya'ni dezinfeksiyadan keyin kasallik o'choqlari aniqlangan binolarda shamollatish va nam tozalash o'tkaziladi, bajarilgan ishlar haqidagi ma'lumotlar F.323/U shaklida qayd etiladi, shu ma'lumotlar keyingi nazorat va tahlil uchun asos bo'lib xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xodim himoyasi",
+   "content": [
+    "O'ta xavfli yuqumli kasalliklarga gumon qilingan yoki tasdiqlangan holatlarda dezinfeksiya o'tkazuvchi mutaxassislar maxsus himoya kiyimlari bilan ta'minlanadi. Ishlar tugagach shaxsiy himoya vositalari iflos va toza zonalar orasidagi bufer xonada qoldiriladi, ishlatilgan maxsus kiyimlar dezinfeksiya qilinadi, qatnashganlar esa sanitar ishlovdan o'tadi, bu ishlov xodim xavfsizligini ta'minlaydi [1].",
+    "Shifoxona patologoanatomik xonalarida yakuniy dezinfeksiya ham muntazam bo'ladi: yuqumli kasallikdan vafot etgan shaxslar aniqlangan har bir holatda hamda har oyda barcha xonalar yakuniy dezinfeksiya qilinadi. Shu xonalarda kemiruvchilarni qirish bo'yicha ishlar ham olib boriladi, bu xonalar uchun alohida talab qo'yilgan, shu sababli xodimlarning himoya vositalarini doimiy ishlatish talab etiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro tajribada buyumlar infeksiya xavfi darajasiga qarab tasniflanadi: kritik buyumlar steril bo'lishi, yarimkritik buyumlar kamida yuqori darajali dezinfeksiya, kritik bo'lmagan buyumlar esa past darajali dezinfeksiya talab qiladi. Bu tasnif yaqqol va mantiqiy bo'lgani uchun dezinfeksiya va sterilizatsiyani rejalashtirishda uzoq yillar davomida saqlanib qolgan va takomillashtirilgan [5].",
+    "Tashqi muhit yuzalari, masalan karavot panjarasi, tumba va pol, kritik buyumlarga nisbatan kam xavf tug'diradi, ammo qo'l tez-tez tegadigan yuzalar ikkilamchi yuqishga hissa qo'shishi mumkin. Tozalash lattalarini muntazam yuvish va eritmani har uch-to'rt xonadan keyin, 60 daqiqadan kechiktirmay almashtirish ifloslanishning butun muassasaga tarqalishini oldini oladi [5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yakuniy dezinfeksiyada hisobga olinadigan belgilar manba bartaraf etilgani, kasallik turi, qo'zg'atuvchi chidamliligi, ob'ekt va buyum materiali, hajm, 24 soatlik muddat, kamida 95 foiz qamrov, vositaning xavf sinfi va sarf me'yori, sifat mezonlari va xodim himoyasidan iborat. Bu belgilar bir tizimda ko'rilsa, dezinfeksiya samarali bo'ladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "Pokrovskiy V.I. (muharrir). Yuqumli kasalliklar epidemiologiyasi bo'yicha qo'llanma, 1-tom. Umumiy epidemiologiya masalalari (Dezinfeksiya va sterilizatsiyaning zamonaviy muammolari; Ichak infeksiyalarida va tashqi qoplamalar infeksiyalarida dezinfeksiya tadbirlari). Moskva: Meditsina, 1993. xayrullokomilov.uz/kutubxona, material ID 2340.",
+  "Centers for Disease Control and Prevention. Factors affecting the efficacy of disinfection and sterilization. In: Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008. Atlanta: CDC, 2024. https://tools.cdc.gov/api/v2/resources/media/315963/content.html",
+  "Centers for Disease Control and Prevention. A rational approach to disinfection and sterilization. In: Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008. Atlanta: CDC, 2024. https://tools.cdc.gov/api/v2/resources/media/315970/content.html"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "number": 84,
+ "title": "84. Quturishning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Quturish markaziy asab tizimini zararlaydigan, bemorda klinik belgilar paydo bo'lgandan keyin deyarli har doim o'limga olib keladigan virusli zoonoz kasallikdir. Odamlar uchun xavf manbai asosan kasal hayvonlar bo'lib, qo'zg'atuvchi so'lak orqali tishlash, tirnash va so'laklanish natijasida yuqadi, shu sababli yuqish mexanizmiga oid qarshi tadbirlar hayvon va odam bilan aloqani to'xtatishga qaratiladi [1, 2, 3].",
+    "Ushbu mavzuda qo'zg'atuvchining xossalari, infeksiya manbai, yuqish mexanizmi va yo'llari, yashirin davr, tishlanish toifalari, jarohatga birinchi yordam, emlash, dispanser kuzatuvi, epidemiologik surishtiruv, hayvonlarda qayd etilgan o'choqdagi tadbirlar va dezinfeksiya masalalari ketma-ket ko'rib chiqiladi. Xalqaro tamoyillar ham hisobga olinib, tadbirlar yagona tizimda ko'riladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi",
+   "content": [
+    "Qo'zg'atuvchi Rhabdoviridae oilasining Lyssavirus avlodiga mansub, RNK saqlovchi neyrotrop virus bo'lib, o'qsimon shaklga ega, o'lchami 80-160 nm. Tabiatda aylanadigan ko'cha virusi hayvonlar va odam uchun o'ta patogen, so'lak bilan ajraladi. Laboratoriyada olingan fiksirlangan virus esa patogenligi kam, so'lak bilan ajralmaydi va vaksina tayyorlash uchun asos bo'lgan [2].",
+    "Virus tashqi muhitga va dezinfeksiya vositalariga chidamsiz: qaynatilganda, xloraminning 2-3 foizli, lizolning 1-2 foizli va formalinning 1-5 foizli eritmalari ta'sirida bir zumda halok bo'ladi. Gliserindagi miya to'qimasida bir necha hafta, muzlatkichda esa bir necha yilgacha tirik qoladi. Shu sababli zararsizlantirish oddiy vositalar bilan amalga oshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Quturishning ikki turi farqlanadi: tabiiy turda manba bo'ri, chiyabo'ri, tulki, enotsimon it, bo'rsiq, mangusta va ko'rshapalaklar bo'lsa, antropurgik, ya'ni shahar turida it, mushuk va ayrim qishloq xo'jalik hayvonlari manba hisoblanadi. Tabiiy o'choqlar taxminan 30 foiz, antropurgik o'choqlar esa taxminan 70 foiz holatni beradi, shu sababli itlar nazorati hal qiluvchi ahamiyatga ega [2].",
+    "Respublikada odam uchun manbaning 90 foizdan ortig'i itlardir. Xalqaro tajribada ham odamlardagi quturishning 99 foizigacha it chaqishi bilan bog'liq, bolalar ko'pincha jabrlanadi, Amerikada esa qon so'ruvchi ko'rshapalaklar asosiy manbaga aylangan. Kemiruvchilar chaqishi quturishni yuqtirishi ma'lum emas, ya'ni ular tishlaganda odatda emlash talab etilmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Yuqish mexanizmi aloqa bo'lib, virus teri va shilliq qavat orqali kiradi. Odamga kasallik quturgan hayvonning tishlashi (taxminan 90 foiz) va so'laklashi (10 foiz) natijasida, juda kam hollarda tirnash orqali yuqadi. Virus bilan zararlangan so'lak kasallikning asosiy va yetakchi omilidir, hayvon virusni inkubatsiyaning oxirgi 10 kunida ham ajratadi [2].",
+    "Kam hollarda zararlangan hayvon terisi bilan aloqa yoki ko'rshapalaklar yashaydigan g'orlarda aspiratsion yo'l orqali yuqish mumkin. Odamdan odamga yuqish isbotlanmagan, xalqaro tasnifda ham tishlash yoki so'lak orqali yuqish nazariy mumkin, ammo hech qachon tasdiqlanmagan. Xom go'sht yoki sut iste'mol qilish va organ transplantatsiyasi orqali yuqish juda kam uchraydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zararlanish xavfi va xavf guruhlari",
+   "content": [
+    "Kasallik rivojlanishi virusning tanaga kirgan joyiga bog'liq: quturgan hayvon yuzdan tishlaganda 90 foiz, qo'l panjalaridan tishlaganda 63 foiz, oyoq-qo'lning boshqa qismlaridan tishlaganda 23 foiz holatda kasallik paydo bo'ladi. Shu sababli bosh, yuz va qo'l jarohatlari eng shoshilinch deb hisoblanadi, emlash bu holatlarda hech kechiktirilmaydi [2].",
+    "Kasallanganlarning asosiy qismi 20-29 yoshli kishilar (50 foiz) va 4-14 yoshli bolalar (25 foiz), 4 yoshgacha bolalar deyarli kasallanmaydi, 75 foizga yaqini qishloqdagi erkaklar, chunki ular it va yovvoyi hayvonlar bilan ko'proq aloqada bo'ladi. Kasallikda sezilarli mavsumiylik kuzatilmaydi, ko'rsatkich hayvonlardagi epizootik holat va tishlanishlar soniga bog'liq [2]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik ko'rinish",
+   "content": [
+    "Yashirin davr bir haftadan bir yilgacha, undan ham uzoq bo'lishi mumkin, odatda ikki-uch oy davom etadi. Jarohat bosh va yuzda bo'lsa yoki bolalarda davr qisqaradi. Dastlabki belgilar isitma, tishlangan joydagi og'riq va qichish, bezovtalik bo'lib, bir-uch kun davom etadi, keyin qo'zg'alish, gidrofobiya va aerofobiya rivojlanadi [2, 3].",
+    "Kasallik ikki shaklda kechadi: qo'zg'aluvchan shaklda giperfaollik, bezovtalik, gallyutsinatsiya, koordinatsiya buzilishi, gidrofobiya va aerofobiya kuzatiladi, bir necha kundan keyin yurak-nafas to'xtashidan o'lim yuz beradi. Paralitik shakl taxminan 20 foizni tashkil etadi, mushaklar asta falajlanadi, koma rivojlanadi va ko'pincha noto'g'ri tashxis qo'yiladi, shu sababli kasallik hisobi kam ko'rsatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Tishlanish toifalari",
+   "content": [
+    "Tadbirlar hajmini aniqlash uchun jarohat yetkazgan hayvon quyidagi toifalarga ajratiladi: A toifada laboratoriya usulida quturish tasdiqlangan hayvon, B toifada klinik belgilari paydo bo'lgan hayvon, S toifada qarovsiz qolgan hayvonlar va yovvoyi hayvonlar, D toifada egasi ma'lum hayvonlar. Toifa shoshilinch xabarnomada albatta ko'rsatilishi shart, shu asosida emlash kursi to'g'ri tanlanadi [1].",
+    "Jarohat turlari ham farqlanadi: yagona, ko'p joydan, yuzaki, chuqur va katta hajmli, ya'ni jarohat o'lchami 5 sm dan ortiq tishlanish. Uch va undan ortiq kishi ma'lum vaqt ichida tishlansa, guruhli tishlanish deyiladi. Shartsiz, ya'ni to'liq emlash kursi A, B, S toifada, shartli kurs esa ko'rinishdan sog'lom D toifadagi hayvon tishlaganda belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Jarohatga birinchi yordam",
+   "content": [
+    "Birinchi tibbiy yordam zudlik bilan boshlanadi: jarohat 20 foizli sovunli eritma bilan ishlanadi. Eritma 20 g maydalangan xo'jalik sovuniga 80 ml distillangan yoki qaynatilgan sovutilgan suv qo'shib tayyorlanadi va xona haroratida bir oygacha saqlanadi. Jarohat avval oqar suvda yuviladi, so'ng 50 ml shpritsdan eritma bilan 2-3 daqiqa yuviladi [1].",
+    "Yuvilgandan keyin sovun qoldig'i oqar suv bilan chayiladi, jarohat quritiladi, atrofiga 70 foizli spirt surtiladi va steril bog'lam qo'yiladi. Hayvon yetkazgan jarohatni uch kun kesish va tikish mumkin emas, katta jarohat, yuzdagi jarohat yoki qon ketishida cho'zilgan tikuv qo'yiladi. Xalqaro tasnifda ham jarohatni sovun va suv bilan yuvish asosiy qadam hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "Antirabik yordam tartibi jarohatga ishlov berish, antirabik immunoglobulin va vaksina kiritishdan iborat, shundan keyin qoqsholga qarshi emlash o'tkaziladi. Emlash har qanday tishlash, tirnash, quturgan yoki gumon hayvon so'laklashi, hayvon miyasi bilan jarohatlanish, yuz va bosh jarohati, shuningdek tishlagandan keyin 10 kun ichida hayvon kasal bo'lsa, o'lsa yoki yo'qolsa belgilanadi [1].",
+    "Qalin matodan kiyim ustidan tishlash, parranda, sudralib yuruvchi chaqishi, tishlagan hayvon 10 kundan keyin tirik bo'lishi, sog'lom odam tishlashi va hayvon sut yoki go'shtini tasodifan iste'mol qilish emlash uchun asos emas. Xalqaro yondashuvda ham jarohatni yuvish, vaksina va kerak bo'lsa immunoglobulin kompleks tarzda qo'llanadi, kemiruvchi chaqishi uchun odatda talab etilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Dispanser kuzatuvi va xabar berish",
+   "content": [
+    "Shartsiz emlash kursini olganlar poliklinikada bir yil davomida dispanser nazoratida turadi, kurs boshlanganidan keyin 3, 6 va 12-oylarda tibbiy ko'rikdan o'tkaziladi. Emlash davrida va undan keyin 6 oy spirtli ichimlik iste'mol qilish qat'iyan man etiladi, to'liq kurs olganlar 2 oygacha boshqa emlashdan ozod etiladi [1].",
+    "Tishlanish aniqlanganda dastlab telefon orqali, so'ng 12 soat ichida 058/h shaklidagi shoshilinch xabarnoma hududiy markazga yuboriladi, veterinariya bo'limiga tishlagan hayvon haqida xabar beriladi. Emlash kursini to'xtatgan yoki rad etganlar hamda asorat kuzatilganlar haqida ham ma'lumot beriladi, antirabik emlash xonasi umumiy muolaja xonasidan alohida bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik surishtiruv",
+   "content": [
+    "Har bir hayvon tishlashi, guruhli tishlanish va odamlar yoki hayvonlarda qayd etilgan quturish holatida epidemiologik surishtiruv o'tkaziladi. Uning maqsadi o'choqdagi boshqa jabrlanganlarni aniqlash, jarohat olish holatlarini o'rganish va hududdagi epizootik vaziyatni aniqlashtirishdir. Surishtiruv jabrlanganning o'zidan, so'ng oila, qo'shni va ish yoki o'qish joyidan boshlanadi [1].",
+    "Quturishga gumon qilingan it haqida veterinariya shifokoriga zudlik bilan bildirilib, it ajratiladi, uyma-uy yurish va maktab o'quvchilari orqali boshqa jabrlanganlar aniqlanadi. Har bir hayvondagi yoki odamdagi holatda zoonoz kasalliklari o'chog'ida epizootologik-epidemiologik tekshirish kartasi, ya'ni 391/h shakli to'ldiriladi, o'lgan odam miyasidan olingan material glitserinli eritmada laboratoriyaga yuboriladi [1]."
+   ]
+  },
+  {
+   "heading": "Hayvonlarda quturish qayd etilgan o'choqdagi tadbirlar",
+   "content": [
+    "Hayvonda quturish gumon qilinsa yoki veterinariya laboratoriyasida tasdiqlansa, hududiy markaz va veterinariya mutaxassislari o'choqda epizootologik-epidemiologik tekshiruvni boshlaydi, hudud noxush deb ro'yxatga olinadi va hokimlik qarori bilan sog'lomlashtirish rejasi tasdiqlanadi. Ishlarni muvofiqlashtirish uchun epizootiya va epidemiyaga qarshi kurash shtabi tashkil etiladi, u har kuni xizmatlardan ma'lumot yig'ib, tahlil qiladi [1].",
+    "O'choqda hayvonlar soni aniqlanadi, ular quturishga qarshi emlanadi, qarovsiz itlar tutiladi, o'lgan hayvonlar yoqiladi va ko'miladi, hayvon egalari bilan ishlanadi, aholi o'rtasida targ'ibot kuchaytiriladi. Har ikki tibbiyot xodimiga 25-30 xonadon biriktirilib, uyma-uy yurish natijalari kunlik jurnalda yuritiladi. Karantin davrida epizootik holatlar takrorlanmasa, o'choqdagi ishlar tugatilgan hisoblanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va jasadlar bilan ishlash",
+   "content": [
+    "Quturish yakuniy dezinfeksiya o'tkaziladigan kasalliklar ro'yxatiga kiritilmagan, chunki virus tashqi muhitda chidamsiz va asosiy xavf jarohat orqali aloqadan keladi. Zararsizlantirish zarur bo'lganda xloramin, lizol va formalin eritmalaridan foydalaniladi, chunki virus ularga bir zumda nobud bo'ladi, ya'ni murakkab zararsizlantirish tartibi talab etilmaydi, asosiy e'tibor jarohatga ishlov berishga qaratiladi [2, 4].",
+    "O'lgan quturgan hayvonlar jasadi yoqiladi yoki ko'miladi, o'lgan kemiruvchilar va daydi hayvonlar jasadlari atrof-muhitni ifloslantirmasligi hamda utilizatsiya jarayonida odam va hayvonlarga yuqishi mumkin bo'lgan infeksiyalar xavfini hisobga olib yo'q qilinadi. Quturishdan o'lgan odam jasadini yorish jarayonida jarohat olgan yoki shilliq qavatiga zararlangan material tushgan shaxslarga ham darhol antirabik yordam ko'rsatiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro tajribada quturishning oldini olishning eng samarali yo'li itlarni ommaviy emlashdir, bu virusni manbaning o'zida to'xtatadi, erkin yurgan itlarni qirib tashlash esa samarasiz hisoblanadi. Maxsus kasbdagi shaxslarga ekspozitsiyadan oldin emlash tavsiya etiladi, jarohat olganlarga ekspozitsiyadan keyingi profilaktika zudlik bilan o'tkaziladi, aholi esa it xulqi va tishlanishning oldini olish bo'yicha o'qitiladi [3].",
+    "Jarohatni sovun va suv bilan yuvish, vaksina va zarur bo'lganda immunoglobulin kiritish virusning markaziy asab tizimiga yetib borishini to'xtatadi. Milliy tartibda jarohat 20 foizli sovunli eritma bilan 2-3 daqiqa yuviladi, xalqaro tasnifda yuvish davomiyligi uzoqroq belgilangan, ammo raqamli talablar uchun amaldagi milliy tartib qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Quturish yuqish mexanizmi aloqa bo'lgan, asosan it tishlashi orqali yuqadigan zoonoz bo'lib, klinik belgilar paydo bo'lgach davolanmaydi. Samarali tadbirlar jarohatni darhol sovunli eritma bilan yuvish, toifaga mos emlash, hayvonni kuzatish, dispanser nazorati, itlarni emlash, qarovsiz hayvonlarni tutish, o'choqda epidemiologik surishtiruv va aholini o'qitishdan iborat [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2015-yil 23-yanvardagi 37-son buyrug'i. Respublikada aholi o'rtasida o'ta xavfli zooantropoz yuqumli kasalliklarga qarshi olib borilayotgan chora-tadbirlarni takomillashtirish to'g'risida (1-ilova. Aholi o'rtasida quturish kasalligining oldini olish chora-tadbirlarini tashkil etish va o'tkazish to'g'risidagi yo'riqnoma). Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 536.",
+  "Saparov H.B. O'ta xavfli yuqumli kasalliklar (Quturish bobi). Toshkent: Toshkent vrachlar malakasini oshirish instituti, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+  "World Health Organization. Rabies (fact sheet). Geneva: WHO, 2026. https://www.who.int/en/news-room/fact-sheets/detail/rabies",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660."
+ ]
+}

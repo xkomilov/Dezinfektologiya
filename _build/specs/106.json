@@ -1,0 +1,112 @@
+{
+  "number": 106,
+  "title": "106. Infeksiya o'chog'ida amalga oshiriladigan joriy va yakuniy dezinfeksiya.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Infeksiya o'chog'ida joriy va yakuniy dezinfeksiya qo'zg'atuvchining bemordan tashqi muhitga chiqqan yo'llarini ketma-ket yopadigan tadbirlar tizimidir. Joriy tadbir bemor o'choqda bo'lgan davrda, yakuniy tadbir infeksiya manbasi chiqarilgandan keyin o'tkaziladi. Ularning farqini bilish ishlov hajmini, muddatini va ijrochini to'g'ri tanlash imkonini beradi. Ikki tadbir bir-birini almashtirmaydi, aksincha ketma-ket bajariladi [1, 2].",
+        "Ushbu mavzuda ikki tadbirning tushunchasi, o'tkazilish vaqti, uy-joy va muassasalardagi o'rni, ijrochilari, ajralmalar, idish, kir va yumshoq buyumlarni ishlash tartibi, vosita sarfi, himoya vositalari hamda sifat nazorati ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan, xalqaro yondashuv esa ularni to'ldiradi. Har bir bo'lim yuqish zanjirining aniq bo'g'inini uzishga qaratilgan amaliy tadbirlarni yoritadi [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Tushuncha va farq",
+      "content": [
+        "Joriy dezinfeksiya epidemiologik ahamiyatga ega tashkilot va muassasalarda yuqumli va parazitar kasalliklar tarqalishining oldini olish uchun muntazam yoki doimiy o'tkaziladigan tadbirlar majmuidir. U bemor o'choqda bo'lgan butun davrda bajariladi va yuqish zanjirining bo'g'inlarini uzib turadi. Tadbir sanitariya-gigiyena choralari bilan birga olib boriladi, shu tariqa yangi kasallanish holatlarining oldi olinadi va o'choq kengaymaydi [1, 3].",
+        "O'choqli yoki yakuniy dezinfeksiya infeksiya manbai bartaraf etilgandan keyin, ya'ni bemor shifoxonaga joylashtirilgach, vafot etgach, ambulator davolanish tugagach yoki salbiy test olingach, patogenlarni to'liq yo'qotish uchun bajariladi. Shu sababli joriy tadbir uzluksiz, yakuniy tadbir esa bir martalik va kengroq hajmda o'tkaziladi. Dezinfeksiya qilinadigan joy hajmi infeksiya turiga qarab aniq belgilab olinadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Joriy dezinfeksiya: vaqti va ijrochilari",
+      "content": [
+        "Joriy dezinfeksiya bemor aniqlangan paytdan boshlanadi va kasallik davom etgan butun davrda yuritiladi. Virusli gepatit o'chog'ida u shifoxonaga yotqizishdan oldin ham, keyin ham bajariladi. Shifoxonada tadbir bemor davolanayotgan barcha davrda o'tkaziladi va har bir bo'limda bo'lim mudiri nazorati ostida olib boriladi. Bunday tartib bemor atrofidagi xavfni har kuni kamaytiradi [2, 3].",
+        "Uy-joydagi virusli gepatit o'chog'ida dezinfeksiyani oilaviy shifokor yoki uchastka shifokori tashkil etadi, uni o'choqda yashovchilar bajaradi, tibbiyot xodimlari esa usulni ko'rsatadi. Vabo statsionarida ishni kichik tibbiyot xodimlari katta hamshira rahbarligida o'tkazadi, ona eritmalarni esa statsionar dezinfektorlari markazlashtirilgan holda tayyorlaydi. Vositalar Sog'liqni saqlash vazirligida ro'yxatdan o'tgan bo'lishi shart [3, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Joriy dezinfeksiya: uy-joy va jamoalarda",
+      "content": [
+        "Ko'p kvartirali va yakka tartibdagi uy-joylarda bemor boshqa oila a'zolaridan alohida saqlanadi, xona har kuni shamollatiladi va quyosh nuri kirishi ta'minlanadi. Bemorning sochiq, gilam va yuvish vositalari kabi shaxsiy gigiyena buyumlari boshqalarning buyumlaridan ajratiladi, bemor yotgan xonadagi qo'l tegadigan yuzalar dezinfeksiya qilinadi. Shu tariqa infeksiya oila ichida tarqalmaydi [1].",
+        "Dezinfeksiyadan oldin barcha yuzalar tozalanadi. Infeksion, sil va teri-venerologik bo'limlarda joriy tozalash kuniga uch marta bajariladi, shundan bir marta dezinfeksiya vositasi bilan. Maktabgacha ta'lim muassasalari va maktablarda joriy dezinfeksiya sifati yiliga kamida 4 marta laboratoriya usullari bilan nazorat qilinadi. Natijalar muntazam tahlil qilinadi va kamchiliklar o'z vaqtida tuzatiladi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Joriy dezinfeksiya: ajralmalar, idish va kir",
+      "content": [
+        "Qorin tifi, paratif va o'tkir ichak infeksiyalarida ajralmalarga quruq xlorli ohak 200 g/kg miqdorda sepiladi va 60 daqiqa saqlanadi. Vaboda ajralmalarga xlor saqlovchi quruq preparat 1:5 nisbatda sepilib, 1 soat saqlab turiladi. Virusli gepatitda ajralmalar 200 g/kg preparat bilan ishlanib, 30 daqiqadan keyin kanalizatsiyaga to'kiladi Quyuq najasga avval suv qo'shiladi [1, 2, 3].",
+        "Bemorning choy va ovqat idishlari oziq-ovqat qoldig'idan tozalanib, 2 foizli soda eritmasida qaynash boshlangandan 15 daqiqa qaynatiladi. Ajralma bilan ifloslanmagan kir 15 daqiqa qaynatiladi, ifloslangani esa qaynatiladi yoki 1 foizli xloramin eritmasida 120 daqiqa ivitiladi. Ko'rpa, matras, yostiq va ustki kiyim esa xlor saqlovchi eritma sepilgan qoplarga solinib, dezinfeksiya kamerasiga yuboriladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Yakuniy dezinfeksiya: vaqti va muddati",
+      "content": [
+        "Yakuniy dezinfeksiya bemor o'choqdan evakuatsiya qilingandan, vafot etganidan yoki muassasa yoxud shifoxonaning boshqa bo'limiga ko'chirilganidan keyin o'tkaziladi. Virusli gepatit o'chog'ida u bemor yotqizilgach, sog'aygach, vafot etgach yoki dispanserizatsiya muddati tugagach bajariladi. Shu bilan yakuniy tadbir joriy tadbirdan vaqti jihatidan farqlanadi: u manba chiqib ketgach boshlanadi va o'choqni to'liq xavfsiz holatga keltiradi [1, 3].",
+        "Tadbir bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan ajratilgan paytdan boshlab 24 soat ichida o'tkazilishi kerak. Virusli gepatitda buyurtma hududiy markazga yoki dezinfeksiya stansiyasiga ham shu muddatda beriladi. Vabo o'chog'i oxirgi bemor yoki vibrion tashuvchi yotqizilganidan 10 kun o'tgach tugatilgan hisoblanadi. Muddat o'tsa, o'choqda qo'zg'atuvchi ko'payishi mumkin [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Yakuniy dezinfeksiya: kasalliklar va o'tkazilish joyi",
+      "content": [
+        "Yakuniy dezinfeksiya vabo, o'lat, qaytalanuvchi va epidemik toshmali tif, kuydirgi, yuqori darajada yuqumli virusli gemorragik isitmalar, qorin tifi, paratif, salmonellyoz, moxov, difteriya, qichima va zamburug' kasalliklari o'choqlarida bajariladi. A va E gepatitlar, poliomielit, dizenteriya va o'tkir ichak infeksiyalari o'choqlari ham shu qatorga kiradi. Ro'yxat sanitariya qoidalarida to'liq berilgan va o'zboshimchalik bilan kengaytirilmaydi [1].",
+        "Kasallik uy-joyda aniqlansa, tadbir bemor yashagan joyda o'tkaziladi. Ish yoki o'qish joyida aniqlansa, bemor bo'lgan xona, ish joyi hamda bufet, dush va sanitariya uzellari kabi umumiy foydalanish joylari ishlanadi. Shifoxonada tadbir bemorlar bir vaqtda chiqarilib, palata bo'shagach, bo'lim ta'mirdan oldin va bo'lim profili o'zgarganda bajariladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Yakuniy dezinfeksiya ketma-ketligi",
+      "content": [
+        "Yakuniy dezinfeksiya bemor joylashgan joyning kirish eshigidan boshlanadi. Avval polga eritma purkaladi, bemorning oziq-ovqat qoldiqlari va ajralmalari zararsizlantiriladi, barcha idishlar qopqoqli idishga yig'ilib ishlanadi. Yumshoq buyumlar, ya'ni choyshab, gilam va ustki kiyim, dezinfeksiya kamerasiga yuborish uchun alohida qoplarga yig'iladi. Bu tartib ifloslangan yuzalarni qayta ifloslantirmaslik imkonini beradi [1].",
+        "Jihozlar va devorlar 2 m balandlikkacha dezinfeksiyali eritma bilan ishlanadi, so'ng bemor va aloqada bo'lganlar xonalari, oshxona, hammom, hojatxona va yo'lak zararsizlantiriladi. O'choqdan chiqishdan oldin pol qayta ishlanadi, quduq qopqoqlari zararsizlantirilib, undagi suv xlorlanadi, bemorni olib kelgan transport ham dezinfeksiya qilinadi. Zarur bo'lsa, shu bilan bir vaqtda dezinseksiya ham o'tkaziladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Kamerali dezinfeksiya",
+      "content": [
+        "Kamerali dezinfeksiya o'ta xavfli infeksiyalar, qorin tifi, paratiflar, sil, moxov, difteriya, zamburug' kasalliklari, qichima va virusli gepatit o'choqlarida, shuningdek parazit hasharotlar va gelmint tuxumlarini yo'qotish uchun o'tkaziladi. Katta gabaritli statsionar kameralar yirik buyumlar uchun, ko'chma kameralar esa epidemik o'choqlarda qo'llanadi. Shu bilan hajmdan qat'i nazar buyumlar to'liq ishlanadi [1].",
+        "Kamera usullari bug'li, issiq havoli, bug'-formalinli va gazli bo'lib, buyum materialiga qarab tanlanadi: bug' 100-110 °C, issiq havo 80-180 °C. Kamerada ustki kiyim, poyabzal, ko'rpa-to'shak, matras, yostiq, gilam va bemorning shaxsiy buyumlari ishlanadi. Kamerali ishlov kamida 95 foiz qamrov bilan o'tkaziladi. Buyumlar kameraga joylashtirilishidan oldin materialiga qarab saralanadi [1]."
+      ]
+    },
+    {
+      "heading": "Dezinfeksiya vositalari sarfi",
+      "content": [
+        "Turar joy yuzasini ishlashga 1 m2 ga 0,5 litr, ichki kiyimga 1 kg ga 4 litr, idishlar to'plamiga 2 litr eritma sarflanadi. Suvli ajralmalarga 1 litr yoki 1 kg uchun 0,2 kg xlorli preparat, ovqat qoldig'iga ham 0,2 kg preparat to'g'ri keladi. Kuydirgi va silda ichki kiyim uchun sarf 5 litrgacha oshadi [1].",
+        "Bitta o'choq uchun qorin tifi, paratif va dizenteriyada 1 litr 0,5 foizli natriy gipoxlorid yoki 1 litr 2 foizli septodez yoki 600 g kalsiy gipoxlorid sarflanadi. Silda 1 litr 3 foizli eritma va 600 g, kuydirgida 800 g, zamburug' kasalliklarida 1000 g kalsiy gipoxlorid kerak bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Himoya vositalari va qayd yuritish",
+      "content": [
+        "O'ta xavfli infeksiyalarda dezinfeksiya xodimlari to'rt turdagi maxsus kiyimdan birini kiyadi. Ikkinchi tur kombinezon, o'latga qarshi xalat, respirator, etik va qo'lqopdan iborat bo'lib, o'choqda dezinfeksiya va dezinseksiya o'tkazishda qo'llanadi. Ishdan keyin himoya vositalari «iflos» va «toza» zonalar orasidagi bufer xonada qoldiriladi. Shu bilan toza zona ifloslanmaydi [1].",
+        "Foydalanilgan maxsus kiyim, ya'ni poyabzal, qo'lqop, fartuk va yenglik, dezinfeksiya qilinadi, tadbirda qatnashganlar esa sanitar ishlovdan o'tadi. Bajarilgan ishlar haqidagi ma'lumotlar F.323/U shaklida qayd etiladi, so'ngra xonalar shamollatiladi va nam usulda tozalanadi, shu bilan dezinfeksiya vositasining qoldig'i kamayadi va xonadan keyingi foydalanish xavfsiz bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Sifat nazorati",
+      "content": [
+        "Yakuniy dezinfeksiya sifati uch ko'rsatkich bilan baholanadi: ijobiy surtmalarda patogen bo'lmagan mikroflora, manfiy ekspress-testda vosita qoldig'i va dezinfeksiyali eritmalarning qoniqarsiz tahlillari 5 foizdan oshmasligi kerak. Qoniqarsiz natija olinsa, ishlov qaytadan o'tkaziladi, shu sababli natijalar muntazam qayd etiladi va tahlil qilinadi, tadbir sifati esa doimiy nazoratda turadi [1].",
+        "Virusli gepatit o'chog'ida joriy va yakuniy dezinfeksiya sifati o'z vaqtida, ish tugagandan 30-40 daqiqa o'tgach nazorat qilinadi. Ishchi eritmali idishlarda vosita nomi, konsentratsiyasi, tayyorlangan sana va yaroqlilik muddati yoziladi. Ishchi zona havosida xlorli ishchi eritma 5,2 mg/m3 dan oshmasligi kerak, bu talab xodimlar salomatligini himoya qiladi va ish sharoitini xavfsiz saqlaydi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "Vabo qo'zg'atuvchisi bilan ifloslangan oziq-ovqat yoki suv iste'mol qilinsa, kasallik yuqadi. Kasallangan odamlarning ko'pchiligida belgilar bo'lmaydi, ammo ular najas bilan bakteriyalarni 1-10 kun tarqatadi. Shu sababli o'choqda najasni xavfsiz yo'qotish, sovun bilan qo'l yuvish va xavfsiz suv hamda oziq-ovqat o'choqdagi dezinfeksiyani to'ldiradi. Bunday yondashuv o'choq qayta paydo bo'lishining oldini oladi [6].",
+        "Qo'l gigiyenasi bo'yicha xalqaro yondashuv dalillarga tayangan tadbirlarni belgilaydi: u tibbiy yordam ko'rsatiladigan har qanday joyda, muassasada ham, uyda ham qo'llanadi va patogenlarning bemorlar hamda xodimlarga o'tishini kamaytiradi. Bu choralar dezinfeksiyani to'ldiradi, lekin uning o'rnini bosmaydi. Shu sababli ular birgalikda, rejali va nazorat ostida amalga oshiriladi [6, 7]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Joriy dezinfeksiya bemor aniqlangan paytdan kasallik tugaguncha uzluksiz, yakuniy dezinfeksiya esa manba chiqarilgandan keyin 24 soat ichida va kamida 95 foiz qamrov bilan o'tkaziladi. Ijrochi uy-joyda o'choq aholisi va dezinfeksiya xizmati, muassasada tibbiyot xodimlari bo'ladi, sifat esa 5 foiz chegarasi bilan baholanadi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2018-yil 27-avgustdagi 542-son buyrug'i. O'zbekiston Respublikasida virusli gepatitlarning tashxisoti, davosi va profilaktikasi bo'yicha chora-tadbirlarni yanada takomillashtirish to'g'risida. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2012-yildagi 25-son buyrug'i. O'zbekiston Respublikasida vabo kasalligi ustidan epidemiologik nazoratni yanada takomillashtirish to'g'risida. Toshkent, 2012. xayrullokomilov.uz/kutubxona, material ID 528.",
+    "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2021-yil 5-fevraldagi 20-son buyrug'iga 36-ilova. O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining o'choqli dezinfeksiya bo'limi to'g'risida nizom. Toshkent, 2021. xayrullokomilov.uz/kutubxona, material ID 275.",
+    "World Health Organization. Cholera (fact sheet). Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/cholera",
+    "World Health Organization. WHO guidelines on hand hygiene in health care. Geneva: WHO, 2009. https://www.who.int/publications/i/item/9789241597906"
+  ]
+}

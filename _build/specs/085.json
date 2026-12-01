@@ -1,0 +1,117 @@
+{
+ "number": 85,
+ "title": "85. KU-isitmasi yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ku isitmasi, ya'ni koksiellyoz Coxiella burnetii qo'zg'atadigan, hayvonlar va odam uchun umumiy tabiiy o'choqli infeksiya bo'lib, surunkali shaklga o'tish imkoniyati bor. Kasallik isitma, bronxit, atipik pnevmoniya va markaziy asab tizimining zararlanishi bilan namoyon bo'ladi, shu sababli epidemik qarshi tadbirlar yuqish mexanizmining havo-chang, alimentar va kontakt yo'llariga yo'naltiriladi [1, 3].",
+    "Ushbu mavzuda qo'zg'atuvchining xossalari va tashqi muhitdagi chidamliligi, infeksiya manbai, yuqish mexanizmi va yo'llari, kasbiy xavf, yashirin davr, epidemiologik nazorat, o'choqdagi surishtiruv, aloqadorlarni kuzatish, chorvachilik xo'jaliklaridagi cheklovlar, dezinfeksiya, dezinseksiya va deratizatsiya hamda xalqaro yondashuv ketma-ket ko'rib chiqiladi. Tadbirlar yuqish zanjirining aniq bo'g'iniga qaratiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi",
+   "content": [
+    "Qo'zg'atuvchi Coxiella burnetii gammaproteobakteriyalar sinfining Legionellales tartibi, Coxiellaceae oilasi, Coxiella avlodiga kiradi va ikkinchi patogenlik guruhiga mansub. U gramm-manfiy, majburiy hujayra ichi bakteriyasi bo'lib, juda ko'p uy, ov va yovvoyi sutemizuvchilar, qushlar va odamlarda kasallik chaqiradi, shuning uchun u bilan laboratoriya ishlari qat'iy tartibda olib boriladi [1].",
+    "Koksiellalar yuqori invazivlikka ega: butun shilliq qavat va teri mikrojarohatlari orqali ham kiradi, ayniqsa tug'ruq yordami, veterinariya yordami, hayvonlarni so'yish va laboratoriyada kultivatsiya vaqtida. Yuqumli doza ayrim hollarda 10 ta hujayradan kam bo'lishi mumkin, shu sababli juda kam miqdordagi aerozol ham xavfli hisoblanadi, bu laboratoriya xodimlari uchun ham dolzarb [1, 4]."
+   ]
+  },
+  {
+   "heading": "Tashqi muhitdagi chidamliligi",
+   "content": [
+    "Qo'zg'atuvchi sporasiz bakteriyalar uchun xos bo'lgan umumiy chidamlilikka ega va turli substratlarda uzoq saqlanadi, ayniqsa past haroratda, quritilgan va nam muhitda. Nam muhitda 80-90 °C da taxminan 30 daqiqa tirik qoladi, qaynatilganda besh daqiqada o'ladi, minus 5-8 °C da bir necha oy saqlanadi, jun, paxta tolasi, qum va tuproqda eng uzoq yashaydi [1].",
+    "Dezinfeksiya vositalariga kam sezgir: 1 foizli fenol eritmasida bir sutkagacha, 0,5 foizli formalinda to'rt sutkagacha saqlanadi, efir, xloroform, toluol va oshqozon shirasiga chidamli. Xom sutda muzlatkichda 25 kungacha, sariyog', uy pishlog'i va brinzada bir necha oy, go'shtda 30 kun, qo'y junida 2-6 oygacha tirik qoladi, muzlatilgan mahsulotlarda butun saqlash muddati davomida yashaydi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Odam uchun asosiy manba qo'y, echki va qoramollardir; ba'zan it, ot, tuya, yak, mushuk, mo'ynali hayvonlar, parrandalar va dekorativ qushlar ham manba bo'lishi mumkin. Tabiiy o'choqlarda qo'zg'atuvchini iksod va argas kanalari hamda yovvoyi mayda sutemizuvchilar saqlaydi. Qishloq xo'jalik hayvonlarida kasallik enzootik, ko'pincha belgisiz kechadi [1].",
+    "Abort va tug'ruq paytida zararlangan hayvon qo'zg'atuvchini abort qilingan homila, homila suvlari, yo'ldosh va jinsiy yo'l ajralmalari bilan ko'p va uzoq ajratadi, siydik va sut orqali ham bir necha oydan bir yildan ortiqqacha ajraladi. Xalqaro tajribada ham qoramol, qo'y va echkilar siydik, najas, sut va tug'ruq mahsulotlarida ajratadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish omillari",
+   "content": [
+    "Hayvondan odamga yuqish omillari hayvon xom ashyosi, ya'ni jun, par va teri, go'sht va sut mahsulotlari, parvarish buyumlari, ekskrementlar va zararlangan boshqa ob'ektlardir. Hayvon terisi va juni zararlangan, shuningdek stoyla, to'shama, yem qoldiqlari, yaylov va suv ichadigan joylar ham ifloslanadi, bu ularda xavfli muhit yaratadi [1].",
+    "Odamning o'zi koksiella yuqtirishda epidemiologik ahamiyatga ega emas, shu sababli tadbirlar bemorga emas, manba hayvonlarga va yuqish omillariga qaratiladi. Kamdan-kam hollarda qon quyish, homiladorlikda onadan homilaga yoki jinsiy yo'l bilan yuqishi qayd etilgan, ammo bu yo'llar tadbirlarning asosiy yo'nalishini belgilamaydi, tadbirlar hayvonlar va xom ashyoga qaratiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Yuqish mexanizmi ko'p yo'nalishli: havo-chang, ovqat va kontakt yo'llari ajratiladi, kasbiy zararlanish esa alohida ahamiyatga ega. Odamlar odatda hayvonlarning najasi, siydigi, suti va tug'ruq mahsulotlari bilan ifloslangan changni nafas olganda zararlanadi. Kasallanish uchun hayvon bilan to'g'ridan-to'g'ri aloqa shart emas, ya'ni yaqin atrofda chang bo'lishining o'zi yetarli [1, 4].",
+    "Alimentar yo'l pasterizatsiya qilinmagan sut mahsulotlari, ayniqsa echki sutidan tayyorlangan, pishib yetilmagan sho'r pishloqlarni iste'mol qilganda amalga oshadi, shu sababli oziq-ovqat nazorati zarur. Kontakt yo'l tug'ayotgan hayvonga yordam berish, abort qilingan homilani olish va xom ashyo bilan ishlashda shilliq qavat va teri orqali yuzaga keladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Kasbiy xavf va xavf omillari",
+   "content": [
+    "Kasbiy zararlanish xavfi veterinarlar, go'sht qayta ishlash korxonalari xodimlari, sut sohasi ishchilari, chorvadorlar hamda qo'y va echki saqlanadigan muassasalardagi tadqiqotchilarda yuqori. Chorvachilikda band shaxslar orasida kasallik kasbiy xarakterga ega bo'lib, kasbiy kasallik aniqlansa, uni alohida tekshirish va tegishli dalolatnoma tuzish talab etiladi, shu bois ish joyi tekshiriladi [1, 4].",
+    "Gollandiyada sut fermalaridagi tadqiqotda seroprevalentlik umuman 72,1 foiz, fermerlarda 87,2 foiz, turmush o'rtoqlarida 54,5 foiz, bolalarda 44,2 foiz aniqlangan. Xavf omillari podaning kattaligi, fermada ishlash, molxonada qushlar bo'lishi, cho'chqalar bilan aloqa, sichqon va kalamushlar bilan bilvosita aloqa, himoya omili esa tug'ish paytida qo'lqopdan to'liq foydalanish edi [3]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik ko'rinish",
+   "content": [
+    "Yashirin davr 3 kundan 32 kungacha, o'rtacha 1-2 hafta davom etadi, shu sababli kuzatuv muddati uzoq bo'ladi. Odamda koksiellyoz polimorf klinik ko'rinish, ko'pincha o'tkir osti va surunkali kechish bilan tavsiflanadi. Kasallik belgisiz shakldan o'tkir isitmali holatgacha, bronxit va atipik pnevmoniyadan surunkali shakl, jumladan endokarditgacha keng ko'rinishda uchraydi [1].",
+    "Ehtimoliy holat deb hayvon abort qilgani bilan aloqa yoki qaynatilmagan sut, sho'r pishloq iste'mol qilish anamnezidagi istalgan yuqumli kasallik belgilari, tasdiqlangan o'choqdagi holat, hayvonlarga xizmat qiluvchilarda atipik pnevmoniya, bronxit yoki surunkali kechishda endokardit hisoblanadi. Tashxis laboratoriya usullari bilan tasdiqlanadi, serologik tahlil 10-12 kun oralig'ida juft zardoblarda o'tkaziladi, titr to'rt baravar oshishi o'tkir kasallikni bildiradi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va xabar berish",
+   "content": [
+    "Epidemiologik nazorat odamlar orasida kasallanish monitoringini hududlar, mavsumiylik, epidemik va epizootik jarayon sikllari bilan hisobga olgan holda, qo'zg'atuvchi aylanishini kuzatishni, emlash ustidan nazoratni, tadbirlar samaradorligini baholashni va epidemiologik holatni bashorat qilishni qamrab oladi. Nazoratni Davlat sanitariya-epidemiologik nazorat organlari amalga oshiradi, ular tadbirlar rejasini ham belgilaydi [1].",
+    "Har bir holat va gumon haqida shifokorlar 12 soat ichida shoshilinch xabarnoma yuboradi. Tashxisni o'zgartirgan yoki aniqlashtirgan muassasa ham 12 soat ichida yangi xabarnoma beradi. Kasbiy kasallikka gumon qilinsa, xabarnoma 12 soat ichida yuboriladi va epidemiolog 24 soat ichida alohida tekshiruv o'tkazadi, akt tuziladi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqdagi surishtiruv va nazorat",
+   "content": [
+    "Yakka yoki guruhli kasallanish bo'lgan o'choqda epidemiologik surishtiruv va sanitariya-epidemiyaga qarshi tadbirlar shoshilinch xabarnoma kelgan zahoti, ya'ni kechiktirmasdan boshlanadi va nazorat organlari tomonidan olib boriladi. Yakka holatda surishtiruv kartasi, guruhli holatda esa epidemiologik tashxis va o'choq paydo bo'lishining sabab-oqibat bog'liqligini aks ettiruvchi rasmiy dalolatnoma tuziladi [1].",
+    "O'choqda xavf ostidagi shaxslar aniqlanadi, bemorlar so'rov, ko'rik va uyma-uy yurish orqali faol qidiriladi, namunalar bemorlar va gumon qilinganlardan hamda tashqi muhit ob'ektlaridan, ya'ni tuproq, o't, em-xashak, suv va boshqalardan olinadi. Tekshiriladigan shaxslar soni va tahlil hajmi epidemiologik surishtiruvni tashkil etgan mutaxassis tomonidan belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Aloqadorlarni kuzatish va davolash",
+   "content": [
+    "Bemor bilan bir xil xavf sharoitida bo'lgan shaxslar ustidan 30 kun davomida tibbiy kuzatuv olib boriladi, bu muddat yashirin davrga mos keladi. Isitmalagan va yuqumli kasallik belgisi bo'lgan shaxslar majburiy laboratoriya tekshiruvidan o'tadi, serologik tekshiruv bilvosita immunoflyuoressensiya, immunofermentli tahlil va komplementni bog'lash reaksiyasi bilan amalga oshiriladi [1].",
+    "Bemorlar klinik ko'rsatmaga qarab yuqumli kasalliklar shifoxonasiga yoki alohida terapevtik palataga yotqiziladi, klinik belgilar yo'qolgandan keyin chiqariladi, ya'ni to'liq klinik tuzalish talab etiladi. Chiqarilgandan keyin infeksionist 2 yil davomida yiliga ikki marta dispanser kuzatuvini olib boradi. Qo'zg'atuvchini ajratish ishlari faqat tegishli ruxsatnomali laboratoriyalarda o'tkaziladi, shtammlar esa milliy kolleksiyaga topshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Chorvachilik xo'jaliklaridagi tadbirlar",
+   "content": [
+    "Hayvonlarda koksiellyoz aniqlansa, veterinariya boshqarmasi rahbariyati buni sanitariya-epidemiologik nazorat organlariga bildiradi, hokimiyatga odamlarni himoya qilish bo'yicha taklif kiritiladi. Xo'jalik rahbari xodimlarning navbatdan tashqari tibbiy ko'rigini, serologik tekshiruvini tashkil etadi va kasal hamda ijobiy reaksiya bergan podaga qaraydigan ishchilarni buyruq bilan alohida biriktirib qo'yadi, buni nazorat organlari tekshiradi [1].",
+    "18 yoshga to'lmaganlar, homilador va emizikli ayollar, mavsumiy ishchilar, o'tkir va surunkali kasalligi zo'rayganlar, serologik reaksiyasi ijobiy bo'lganlar, instruktaj o'tmaganlar ishga qo'yilmaydi. Hayvonchilik mahsulotlarini ishlatish taqiqlanadi, ish to'xtatiladi, odamlarning korxona hududida bo'lishi cheklanadi, nazoratsiz yakka tartibdagi egalarga esa yiliga bir marta serologik tekshiruv belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya, dezinseksiya va deratizatsiya",
+   "content": [
+    "Koksiellyoz o'choqlarida dezinfeksiya, dezinseksiya va deratizatsiya tadbirlarini dezinfeksiya faoliyatiga litsenziyaga ega tashkilotlar o'tkazadi. Qo'zg'atuvchi dezinfeksiyalovchi vositalarga kam sezgir bo'lgani uchun vosita qo'llash yo'riqnomasiga qat'iy rioya etiladi, inson va atrof-muhitga zarar yetkazmaslik uchun III-IV xavf sinfiga kiruvchi vositalar tanlanadi, ishlov esa samaradorlikni tekshirish bilan olib boriladi [1, 2, 5].",
+    "Ku isitmasi (o'pka shakli) o'choqlarida o'choqli (yakuniy) dezinfeksiya amalga oshiriladi, bemor evakuatsiya qilingach, vafotidan keyin yoki boshqa bo'limga o'tkazilgach, 24 soat ichida va kamida 95 foiz qamrov bilan bajariladi. Yumshoq buyumlar, kiyim, to'shak kamerali dezinfeksiyaga yuboriladi, ishlardan so'ng shaxsiy himoya vositalari bufer zonada qoldiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro tajribada Ku isitmasi ifloslangan changni nafas olish orqali yuqadi, hayvon bilan to'g'ridan-to'g'ri aloqa shart emas, pasterizatsiya qilinmagan sut mahsulotlari ham xavfli. Qo'zg'atuvchi issiqlik, quritish va ko'p tarqalgan dezinfeksiya vositalariga o'ta chidamli, uni yuqtirish uchun 10 dan kam bakteriya ham yetarli bo'lgan holatlar qayd etilgan [4, 5].",
+    "Chorvadorlar uchun umumiy biologik xavfsizlikni kuchaytirish, ya'ni etik, kiyim va qo'lqopdan izchil foydalanish, molxonada qushlar va kemiruvchilarni cheklash tavsiya etiladi. Gollandiyada majburiy hayvon emlash, homilador echki va qo'ylarni qirish bilan o'tkir holatlar sezilarli kamaygan, shunday bo'lsa-da surunkali holatlar hanuz uchraydi, shu sababli kuzatuv davom ettiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ku isitmasi chorva hayvonlaridan, ularning tug'ruq mahsulotlari, siydigi, najasi va sutidan havo-chang, alimentar va kontakt yo'llari bilan yuqadi, odamdan odamga yuqishning epidemiologik ahamiyati yo'q. Samarali tadbirlar xavfli ishchilarni cheklash, aloqadorlarni 30 kun kuzatish, xom ashyo va sut mahsulotlarini cheklash, dezinfeksiya va 24 soat ichida yakuniy ishlovdan iborat [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2012-yil 5-yanvardagi 6-son buyrug'i. Rikketsioz kasalliklari va pedikulyozga qarshi kurash chora-tadbirlarini takomillashtirish to'g'risida (6-ilova. Koksiellyoz (Ku isitmasi) klinikasi, diagnostikasi, davolash va profilaktikasi bo'yicha yo'riqnoma). Toshkent, 2012. xayrullokomilov.uz/kutubxona, material ID 517.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Schimmer B., Schotten N., van Engelen E., Hautvast J.L.A., Schneeberger P.M., van Duynhoven Y.T.H.P. Coxiella burnetii seroprevalence and risk for humans on dairy cattle farms, the Netherlands, 2010-2011. Emerging Infectious Diseases, 2014, 20(3). DOI: 10.3201/eid2003.131111. https://wwwnc.cdc.gov/eid/article/20/3/13-1111_article",
+  "Centers for Disease Control and Prevention. Transmission of the bacteria which cause Q fever (arxivlangan sahifa). Atlanta: CDC, 2019. https://web.archive.org/web/20230928181514/https://www.cdc.gov/qfever/transmission/index.html",
+  "Centers for Disease Control and Prevention. Factors affecting the efficacy of disinfection and sterilization. In: Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008. Atlanta: CDC, 2024. https://tools.cdc.gov/api/v2/resources/media/315963/content.html"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "number": 101,
+  "title": "101. Profilaktika va epidemiyaga qarshi tadbirlar.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Profilaktika va epidemiyaga qarshi tadbirlar yuqumli kasalliklarning paydo bo'lishi va tarqalishining oldini olishga qaratilgan chora-tadbirlar tizimidir. Ularning mohiyati epidemik jarayonning tarkibiy qismlariga ta'sir qilish orqali kasallanishni kamaytirish, o'choqlarni o'z vaqtida bartaraf etishdir. Bu tizim tibbiy, sanitariya-gigiyena, veterinariya va tashkiliy choralarni o'z ichiga oladi [1, 2].",
+        "Ushbu mavzuda profilaktik va epidemiyaga qarshi tadbirlar tushunchasi, epidemik jarayon bo'g'inlari, infeksiya turlariga qarab tasnif, epidemiologik nazorat, dezinfeksiya, dezinseksiya va deratizatsiya, emlash, kasalxona ichi infeksiyalari profilaktikasi, o'choqdagi tadbirlar, rejalashtirish, samaradorlikni baholash hamda xalqaro yondashuv ketma-ket ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Tushuncha va farq",
+      "content": [
+        "Profilaktik tadbirlar kasalliklarning oldini olish uchun, epidemiyaga qarshi tadbirlar esa epidemik o'choq paydo bo'lgan sharoitda o'tkaziladi. Ikkalasi ham amaldagi davolash-profilaktika xizmati tomonidan bajariladi. Har ikki guruh ham epidemik jarayonning ichki tuzilishini, ya'ni infeksiya manbalari, yuqish mexanizmi va aholining mayilligini hisobga olgan holda amalga oshiriladi [2].",
+        "Sanitariya qoidalarida ham tadbirlar shu mantiq bilan ajratiladi. Profilaktik dezinfeksiya epidemiya holatidan qat'i nazar doimiy bajariladigan tadbirlar majmuidir, joriy dezinfeksiya epidemiologik ahamiyatga ega muassasalarda muntazam o'tkaziladi, o'choqli yoki yakuniy dezinfeksiya esa infeksiya manbai bartaraf etilgandan keyin patogenlarni to'liq yo'qotadi. Shu sababli ularning har biri o'z vaqtida qo'llanadi [1]."
+      ]
+    },
+    {
+      "heading": "Epidemik jarayon bo'g'inlari",
+      "content": [
+        "Epidemik jarayonning tuzilishi ketma-ket keladigan uchta o'zaro bog'liq qismdan iborat: infeksiya manbai, yuqish mexanizmi va mayil aholi. Bu uchta bo'g'indan birortasini zararsizlantirish epidemik jarayonning rivojlanishi va mavjudligini to'xtatishga olib keladi. Shu sababli tadbirlar har bir bo'g'inga yo'naltirilgan holda tuziladi. Bunday yondashuv tadbirlarni aniq yo'naltirish imkonini beradi [2].",
+        "Ba'zan samarali kurash vositalari yetarli bo'lmasa, uchala yo'nalishda ham ish olib boriladi, bu har bir yo'nalish samaradorligini baholash imkonini beradi. Agar bitta yoki ikkita yo'nalishda kuchlarni jalb qilish imkoni bo'lsa, shu tamoyildan foydalanish lozim. Bunda kurash strategiyasi va taktikasi profilaktika hamda epidemiyaga qarshi ishda farq qilishi mumkin [2]."
+      ]
+    },
+    {
+      "heading": "Infeksiya turiga qarab tasnif",
+      "content": [
+        "Tadbirlar antroponoz, zoonoz va sapronozlar bo'yicha farqlanadi. Antroponozlarda infeksiya manbaiga nisbatan bemorlarni faol aniqlash, alohidalash va kasalxonaga yotqizish, bakteriya tashuvchilarni aniqlash, observatsion va karantin tadbirlari qo'llanadi. Yuqish yo'llariga nisbatan umumsanitariya choralari, joriy va yakuniy dezinfeksiya, sanitariya ishlovi o'tkaziladi. Har bir yo'nalishning ahamiyati kasallik turiga qarab o'zgaradi [2].",
+        "Zoonozlarda xo'jalik jihatidan qimmatli hayvonlar ajratilib davolanadi, qimmatli bo'lmagan kasal hayvonlar qirib tashlanadi, deratizatsiya o'tkaziladi. Sapronozlarda shifoxonalar atrofini kemiruvchilar va mikroblar bilan zararlanishdan mikrobiologik nazorat qilish hamda sterilizatsiya, aseptika va antiseptika tartibini kuchaytirish muhim bo'ladi. Mayil jamoaga nisbatan emlash va shoshilinch profilaktika qo'llanadi. Tanlov epidemiologik tahlilga asoslanadi [2]."
+      ]
+    },
+    {
+      "heading": "Epidemiologik nazorat asosi",
+      "content": [
+        "Profilaktika va epidemiyaga qarshi ish epidemiologik nazorat ma'lumotlari asosida olib boriladi, ya'ni diagnostik faoliyat natijasida aniq sabab-oqibat aloqalari aniqlangandan keyin. Nazorat tezkor va retrospektiv epidemiologik tahlilni, o'choqlarni tekshirishni, xavfli guruhlar, hududlar va vaqtni aniqlashni, sabablarni baholashni hamda prognozni o'z ichiga oladi. Bu ma'lumotlar tadbirlarni asoslash uchun zarur [2].",
+        "Epidemiologik tahlil asosida tadbirlar rejalashtiriladi va ularning rejasiga o'zgartirishlar kiritish bo'yicha takliflar beriladi. Tadbirlar samaradorligini baholash ham nazoratning ajralmas qismi bo'lib, kasallanish va bakteriya tashuvchilikning dinamikasi bilan solishtiriladi. Shu tariqa kasallik xavfi yuqori guruh va hududlarga resurslar yo'naltiriladi. Tahlil natijalari keyingi mavsum rejasiga ham kiritiladi [2]."
+      ]
+    },
+    {
+      "heading": "Profilaktik dezinfeksiya",
+      "content": [
+        "Profilaktik dezinfeksiya jamoat binolari va joylashtirish vositalarida, oqova suvlarni tozalash inshootlari va qabristonlar hududida, bojxona terminallarida, transport infratuzilmasi obyektlarida, davlat chegarasi punktlarida hamda vokzal, avtovokzal, aeroport va metropolitenda o'tkaziladi. Tadbir oyda bir marta bajariladi, epidemik kasalliklar mavsumida esa davriylik ko'paytiriladi. Shu bilan jamoa joylarida infeksiya zanjiri oldindan uziladi [1].",
+        "Xodimlar dezinfeksiya haqida bir kun oldin ogohlantiriladi, tadbirdan keyin yuzalar nam mato bilan artiladi, xonalar shamollatiladi. Sifat bakteriologik surtmalar bilan tekshiriladi: E. coli tuman markazida 5 foizgacha, olis hududlarda 3 foizgacha aniqlansa, tadbir sifatli hisoblanadi. Turar joylarning zinapoya, lift va chiqindi kameralarida ham dezinfeksiya o'tkaziladi [1]."
+      ]
+    },
+    {
+      "heading": "Dezinseksiya va deratizatsiya",
+      "content": [
+        "Dezinseksiya hasharotlarni yo'q qilish va paydo bo'lishining oldini olishga, deratizatsiya esa kemiruvchilar va ularning ektoparazitlarini yo'qotishga yo'naltirilgan. Jamoat binolari va joylashtirish vositalarida dezinseksiya oyda bir marta, boshqa sanoat obyektlarida har 3 oyda bir marta bajariladi. Mavsumiy ishlov bahor, yoz va kuz oylarida o'tkaziladi. Bu ishlar mavsumga qarab rejalashtiriladi [1].",
+        "Qattiq maishiy chiqindi idishlarida deratizatsiya oyda bir marta, kemiruvchilar aniqlansa zudlik bilan bajariladi. Transmissiv kasalliklar bo'yicha noxush mintaqalarga uchadigan havo kemalarida dezinseksiya o'tkaziladi. Havo kemasida kemiruvchilar topilsa, deratizatsiya darhol amalga oshiriladi. Bunday choralar vektor orqali yuqadigan infeksiyalar tarqalishining oldini oladi. Natija entomologik tekshiruv bilan baholanadi [1]."
+      ]
+    },
+    {
+      "heading": "Immunoprofilaktika",
+      "content": [
+        "Emlash mayil jamoaga nisbatan qaratilgan eng samarali profilaktik tadbirlardan biridir. Sil, qizamiq, epidemik parotit, qizilcha, virusli gepatit B, poliomielit, difteriya, ko'kyo'tal, qoqshol, gemofil infeksiya va rotavirus infeksiyalariga qarshi bolalar va o'smirlarni profilaktik emlash kalendariga muvofiq kamida 95 foiz qamrab olish maqsad qilingan. Shu maqsadga erishish uchun emlash hisobi muntazam yuritiladi [3].",
+        "Emlash qulay, majburiy va bepul bo'lishi lozim, chaqaloqlarga emlash pasporti beriladi. Emlashni xavfsiz tashkil etish, vaksinalarni talablar asosida saqlash va tashish hamda aholi guruhlarining kamida 95 foizini qamrab olish uchun davolash-profilaktika muassasasi rahbari shaxsan javobgar. Epidemik ko'rsatma bo'yicha emlash va shoshilinch profilaktika o'choqlarda qo'llanadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Kasalxona ichi infeksiyalari profilaktikasi",
+      "content": [
+        "Tibbiyot muassasalarida profilaktika dezinfeksiya, sterilizatsiya, aseptika va antiseptika tartibiga rioya qilishdan iborat. Dezinfeksiya va sterilizatsiya tadbirlari bemor va xodimlar o'rtasida kasalxona ichi infeksiyalarining oldini olishga yo'naltirilgan. Infeksiyaga gumon qilingan bemorlar izolyatorga joylashtiriladi, bunda sanitariya uzeli, rakovina va dush bor palata tanlanadi. Shu bilan infeksiya palatadan boshqa bemorlarga o'tmaydi [4].",
+        "Kasalxona ichi infeksiyalari tibbiy yordam ko'rsatishdagi eng ko'p uchraydigan nojo'ya hodisalardan biri: bir vaqtning o'zida rivojlangan mamlakatlarda bemorlarning 7 foizigacha, rivojlanayotgan mamlakatlarda 10 foizigacha kamida bitta shunday infeksiyani oladi. Ularning katta qismini samarali infeksiyalarni nazorat qilish choralari bilan oldini olish mumkin. Shu sababli profilaktika dasturlari doimiy yuritilishi kerak [4, 5]."
+      ]
+    },
+    {
+      "heading": "O'choqdagi epidemiyaga qarshi tadbirlar",
+      "content": [
+        "O'choqda tadbirlar bemorni aniqlash, izolyatsiya, davolash, aloqadorlarni kuzatish, joriy va yakuniy dezinfeksiyadan iborat. Yakuniy dezinfeksiya bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan ajratilgan paytdan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi. Sifat patogen bo'lmagan mikroflora, vosita qoldig'i va qoniqarsiz tahlillar 5 foizdan oshmasligi bilan baholanadi [1].",
+        "Kuydirgi, vabo, o'lat, tif va A hamda E gepatit o'choqlarida yakuniy dezinfeksiya majburiy, kamerali ishlov esa o'ta xavfli infeksiyalar, qorin tifi, sil, difteriya va virusli gepatitda o'tkaziladi. Bajarilgan ishlar F.323/U shaklida yoziladi, qoniqarsiz natija olinsa ishlov qaytadan o'tkaziladi, shu sababli sifat nazorati majburiy hisoblanadi [1]."
+      ]
+    },
+    {
+      "heading": "Rejalashtirish va xodimlar",
+      "content": [
+        "Profilaktika va epidemiyaga qarshi ish rejalashtirilishi shart, chunki oldindan o'ylangan faoliyat barcha zarur va ehtimol tutilgan umumiy hamda xususiy tadbirlarni qamrab oladi. Masala turli xizmatlar va idoralar, shuningdek mahalliy hokimiyat organlari ishtirokida hal etiladigan hollarda epidemiologlar mavzuli yoki muammoli maqsadli rejalar tashabbuskori bo'ladi. Bu yondashuv resurslarni birlashtiradi [2].",
+        "Dezinfeksiya bilan shug'ullanuvchi tashkilot xodimlari tibbiy ko'rikdan o'tadi, birinchi tibbiy yordam dori qutisi va shaxsiy himoya vositalari bilan ta'minlanadi. Vositalarning kelishi va sarfi jurnalda yuritiladi, shu tariqa nazorat soddalashadi va har bir ishlov uchun sarflangan miqdor hisobga olinadi. Natijada xodimlar xavfsizligi va tadbir sifati ta'minlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "Xalqaro yondashuvda infeksiyalarni nazorat qilish dasturining sakkizta asosiy tarkibiy qismi ajratiladi: dastur va ko'rsatmalar, ta'lim va tayyorgarlik, kasalxona ichi infeksiyalari kuzatuvi, ko'p tomonlama joriy etish strategiyalari, monitoring va qayta aloqa, ishchi yuklama va o'rinlar bandligi, hamda qurilgan muhit, materiallar va uskunalar. Bu tarkibiy qismlar bir-birini to'ldiradi [5].",
+        "Yuqish yo'llariga qarab ehtiyot choralari ikki guruhga bo'linadi: standart choralar qon orqali yuqadigan infeksiyalar va yuqish xavfi past bo'lgan holatlarda, yuqish yo'liga asoslangan choralar esa tomchi, kontakt yoki havo orqali odamdan odamga yuqishiga kuchli dalil bo'lganda qo'llanadi. Bunday yondashuv milliy tartibni to'ldiradi. Tanlov bemorning holatiga bog'liq [5, 6]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Profilaktik tadbirlar kasallikning oldini olish, epidemiyaga qarshi tadbirlar esa o'choqni bartaraf etish uchun o'tkaziladi, ikkalasi infeksiya manbai, yuqish mexanizmi va mayil aholiga yo'naltiriladi. Epidemiologik nazorat, dezinfeksiya, dezinseksiya, deratizatsiya, kamida 95 foiz qamrovli emlash va kasalxona ichi infeksiyalari profilaktikasi birgalikda samara beradi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanQvaM № 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi. Toshkent, 2015 (15.03.2015). xayrullokomilov.uz/kutubxona, material ID 814.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "World Health Organization. Guidelines on core components of infection prevention and control programmes at the national and acute health care facility level. Geneva: WHO, 2016. ISBN 9789241549929. https://www.who.int/publications/i/item/9789241549929",
+    "Siegel J.D., Rhinehart E., Jackson M., Chiarello L., HICPAC. Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007), Appendix A. Atlanta: CDC, 2007. https://tools.cdc.gov/api/v2/resources/media/316048/content.html"
+  ]
+}

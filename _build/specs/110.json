@@ -1,0 +1,102 @@
+{
+  "number": 110,
+  "title": "110. Gelmintozlarning epidemiologik tasnifi",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Gelmintozlar gelmintlar, ya'ni parazit chuvalchanglar qo'zg'atadigan va aholi salomatligiga sezilarli ta'sir ko'rsatadigan keng parazitar kasalliklar guruhidir. O'zbekistonda ular eng ko'p tarqalgan parazitozlar bo'lib, barcha parazitar kasalliklarning 90 foizini tashkil etadi. Epidemiologik tasnif qo'zg'atuvchining rivojlanish tsiklini va yuqish yo'lini hisobga olib, tadbirlarni to'g'ri tanlashga imkon beradi [1, 3, 4].",
+        "Ushbu mavzuda gelmintozlarning kontakt, geogelmintoz, biogelmintoz va gelmintozoonoz guruhlari, ularning infeksiya manbai, yuqish omillari, o'choq turlari, laboratoriya usullari, epidemiologik nazorat, sanitariya choralari hamda xalqaro yondashuv ketma-ket ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi milliy uslubiy ko'rsatmalardan olingan, xalqaro yondashuv ularni to'ldiradi. Shu tariqa har bir guruh uchun amaliy tadbirlar yoritiladi [1, 2, 4]."
+      ]
+    },
+    {
+      "heading": "Asosiy gelmintozlar va ularning tarqalishi",
+      "content": [
+        "O'zbekistonda asosan ichak gelmintozlari qayd etiladi: enterobioz, gimenolepidoz, askaridoz, trixosefalyoz, teniarinxoz, shuningdek exinokokkoz va boshqalar. Ularning ko'pchiligi tashqi muhit va oziq-ovqat orqali yuqadi, shuning uchun gelmintozlar sanitariya muammosi bilan chambarchas bog'liq hisoblanadi, tadbirlar esa sanitariya-epidemiologik xizmat va tibbiyot muassasalari hamkorligida amalga oshiriladi. Shu bois sanitariya nazorati birinchi o'rinda turadi [1].",
+        "Jahon miqyosida tuproq orqali yuqadigan gelmint infeksiyalari eng ko'p tarqalgan infeksiyalar qatoriga kiradi: ular bilan taxminan 1,5 milliard odam, ya'ni dunyo aholisining 24 foizi zararlangan. Ular asosan kambag'al, suv va sanitariya ta'minoti yomon bo'lgan tropik va subtropik mintaqalarda uchraydi. Shu sababli sanitariya holati gelmintozlar nazoratining asosi bo'lib qoladi [4]."
+      ]
+    },
+    {
+      "heading": "Tasnif asoslari",
+      "content": [
+        "Gelmintozlar yuqish omillariga va gelmintning rivojlanishiga qarab guruhlarga bo'linadi. Geogelmintlarning tuxumi yoki lichinkasi kasal odam najasi bilan tashqi muhitga chiqib, tuproqda yetiladi va invazion bo'ladi. Biogelmintlar rivojlanishi uchun oxirgi xo'jayindan tashqari oraliq, ba'zan qo'shimcha xo'jayin ham zarur, ularning organizmida lichinka bosqichlari parazitlik qiladi. Bu bo'linish yuqish zanjirini uzish nuqtalarini ko'rsatadi [3].",
+        "Milliy amaliyotda yana kontakt orqali yuqadigan gelmintozlar, ya'ni enterobioz va gimenolepidoz ajratiladi. Odam ham, hayvon ham parazitlik qiladigan gelmintozlar gelmintozoonozlar deb ataladi. Bunday tasnif epidemiologik nazoratni infeksiya manbai, yuqish mexanizmi va xavf guruhlariga qarab rejalashtirish imkonini beradi, shu bois har bir guruh uchun alohida tadbirlar belgilanadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Kontakt gelmintozlar",
+      "content": [
+        "Enterobioz va gimenolepidozda yuqishning asosiy omili ifloslangan qo'l, shaxsiy buyum, idish va uy jihozlaridir, shu sababli tadbirlar yuqish mexanizmini uzishga qaratiladi. Gimenolepidozda mitti tasmasimon chuvalchang uchun oxirgi ham, oraliq ham xo'jayin odamdir: yetuk gelmintlar ichak bo'shlig'ida, lichinkalar esa vorsinkalarda yashaydi. Shuning uchun shaxsiy gigiyena bu guruhda asosiy himoya hisoblanadi [1, 3].",
+        "Bolalar jamoasida bir marta tekshiruvda 15 foiz va undan yuqori zararlanish aniqlansa, jamoaning 100 foizi davolanadi, samaradorlik laboratoriya orqali qayta tekshiriladi. Gimenolepidoz bilan kasallanganlar 6 oy dispanser nazoratida bo'ladi, davodan keyin 1, 3 va 6 oyda qayta tekshiriladi. Xlorli eritmalar gelmint tuxumlariga ta'sir qilmaydi, shuning uchun sovun-soda eritmasi ishlatiladi [1]."
+      ]
+    },
+    {
+      "heading": "Geogelmintozlar",
+      "content": [
+        "Geogelmintozlarga askaridoz va trixosefalyoz kiradi, xalqaro tasnifda ularga ankilostomidozlar va strongiloidoz ham qo'shiladi. Infeksiya manbai zararlangan odamdir. Aholiga yuqish mavsumi yoz-kuz davriga to'g'ri keladi, asosiy omillar yuvilmagan sabzavot, meva va ko'katlar, tuproq, suv va ifloslangan qo'llardir. Shu sababli mavsum boshlanishidan oldin sanitariya-tushuntirish ishlari kuchaytiriladi va aholi gigiyena qoidalariga o'rgatiladi [1, 3].",
+        "Tuproq orqali yuqadigan gelmintlarning tuxumlari najas bilan tashqi muhitga tushadi va tuproqda yetilishi uchun taxminan 3 hafta kerak. Shu sababli yangi najasdan yoki odamdan odamga bevosita yuqish bo'lmaydi. Askaridoz, trixosefalyoz va ankilostomidoz qo'zg'atuvchilari odam organizmida ko'paymaydi, qayta zararlanish faqat tashqi muhitdagi invazion bosqichlar bilan aloqadan kelib chiqadi [4]."
+      ]
+    },
+    {
+      "heading": "Geogelmintoz o'choqlari",
+      "content": [
+        "Geogelmintozlarning haqiqiy o'chog'i qo'zg'atuvchi tashqi muhitda aylanishi va aholini yuqtirish sharoiti bo'lgan joydir, yolg'on o'choqda esa manba bor, ammo yuqtirish omillari va aylanish sharoiti yo'q. Askaridozda zararlanish 30 foiz va undan yuqori bo'lsa o'choq intensiv, 15-29 foiz bo'lsa o'rta intensiv, 15 foizgacha bo'lsa sust intensiv hisoblanadi [1].",
+        "Intensiv o'choqlarda aholiga yilda ikki marta ommaviy degelmintizatsiya o'tkaziladi, o'rta intensiv o'choqlarda faqat mikro-o'choqlarda. Birinchi degelmintizatsiya bahor oxiri yoki yoz boshida bajariladi. Har o'choqdagi 200-300 doimiy aholi guruhi oxirgi degelmintizatsiyadan 3 oy o'tgach qayta tekshiriladi, 2 yil davomida invaziya bo'lmasa, o'choq hisobdan chiqariladi. Natijalar sanitariya-parazitologik tahlil bilan tasdiqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Biogelmintozlar",
+      "content": [
+        "Teniarinxoz va tenioz biogelmintozlar bo'lib, xom yoki yaxshi pishirilmagan, finna bilan zararlangan go'sht, ya'ni kabob, chuchvara, somsa va manti orqali yuqadi. Infeksiya manbai odam, ya'ni oxirgi xo'jayin; oraliq xo'jayinlar qora mol va cho'chqa. Oshpazlar, qassoblar va chorvadorlar yilda bir marta so'rov va laboratoriya usullari bilan tekshiriladi [1].",
+        "Teniarinxoz va tenioz holati kasalxona va qishloq vrachlik punktlarida aniqlansa, shoshilinch xabarnoma yuboriladi, hududiy veterinariya bo'limi esa xabardor qilinadi. Hech bir dori bir kursda 100 foiz gijjadan tozalamaydi, chunki qoldiq qo'zg'atuvchilar 1-3 oy, ba'zan 4 oydan keyin ham regeneratsiya bo'lishi mumkin. Shu sababli nazorat tahlillari majburiy [1]."
+      ]
+    },
+    {
+      "heading": "Gelmintozoonozlar",
+      "content": [
+        "Inson va hayvonlarda parazitlik qiladigan gelmintozlar gelmintozoonozlar deyiladi: trixinellyoz, exinokokkoz, alveokokkoz, opistorxoz, klonorxoz, fassiolyoz kabi. Exinokokkozni bir kamerali Echinococcus granulosus, alveokokkozni ko'p kamerali Alveococcus multilocularis qo'zg'atadi. Infeksiya manbai it bo'lib, tuxum bilan ifloslangan tashqi muhit, tuproq, sabzavot va suv yuqish omilidir. Shu sababli tibbiyot va veterinariya xizmati hamkorlikda ishlaydi [1, 3].",
+        "Exinokokkoz o'choqlarida sanitariya-gelmintologik tekshiruv o'tkaziladi: har bir obyektdan 25 ta surtma, 4 ta tuproq, 4 ta sabzavot, 4 ta ko'kat va 4 ta suv olinadi, namunalar 24 soat ichida tekshiriladi. Fassiolyozda oxirgi xo'jayin yirik va mayda shoxli hayvonlar, oraliq xo'jayin chuchuk suv mollyuskalaridir, yuqish nam meva, sabzavot va suv orqali bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya usullari",
+      "content": [
+        "Gelmintozlarga laboratoriya tekshiruvida keng qo'llanadigan flotatsiya, formalin-efir, sirka-efir, Kato-Katts va sedimentatsiya usullari ishlatiladi. Bu usullar ichak gelmintozlari tuxumini najasdan aniqlash imkonini beradi. Profilaktik tekshiruv namunalari tayyorlangan tibbiyot xodimlari tomonidan yig'ilib, davolash-profilaktika muassasalari va sanitariya-epidemiologik markaz laboratoriyalarida tahlil qilinadi. Shu tariqa yaqin atrofdagi zararlangan joylarni ham aniqlash va sog'lomlashtirish mumkin bo'ladi [1].",
+        "Enterobioz va gimenolepidozga maktabgacha ta'lim muassasasi bolalari, 1-4 sinf o'quvchilari va xodimlar tekshiriladi. Rejali profilaktik tekshiruv yiliga bir marta, tanlab tekshiruvga kamida 5 foiz jamoa qamrab olinadi. Ichki muhitdan olinadigan surtmalar paxtali yoki kapron tamponlar bilan, 1 foizli natriy ishqori yoki 20 foizli glitserin eritmasiga ho'llab olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Epidemiologik nazorat va xabar berish",
+      "content": [
+        "Har bir exinokokkoz, teniarinxoz, tenioz va fassiolyoz holati bo'yicha shoshilinch xabarnoma (shakl 058/U) to'ldirilib, sanitariya-epidemiologik markazga yuboriladi, epidemiologik tekshiruv natijalari epidemik kartada (shakl 357/U) yoziladi. Exinokokkoz holati 060/U jurnalida qayd etiladi, aniqlangan bemorlar dispanser hisobiga olinadi. Hududiy parazitologlar tekshiruvni veterinariya xodimlari bilan birga o'tkazadi [1].",
+        "Trixinellyoz bilan kasallanganlar terapiya bo'limiga yotqiziladi va 6 oy, asorat bo'lsa 1 yil dispanser nazoratida turadi. Fassiolyozda tibbiyot va veterinariya xizmati 24 soat ichida birgalikda o'choqni tekshiradi. Sanitariya-gigiyena tartibi qo'pol buzilganda, masalan namunada gelmint tuxumi aniqlansa, muassasa uchun kompleks sog'lomlashtirish choralari belgilanadi. Bu tartib kasallikning takror holatlarini kamaytiradi [1]."
+      ]
+    },
+    {
+      "heading": "Sanitariya va profilaktika choralari",
+      "content": [
+        "Enterobioz va gimenolepidoz o'choqlarida bolalarga shaxsiy gigiyena o'rgatiladi, tuvaklar alohida saqlanib zararsizlantiriladi, idish-tovoq qaynoq suv bilan ishlanadi, alohida sochiqlar beriladi. Ichki kiyim va choyshablar dazmollanadi, yumshoq o'yinchoqlar changyutgich bilan yoki ultrabinafsha nuri bilan tozalanadi. Xonalar kuniga ikki marta sovun-soda eritmasi bilan nam usulda yig'ishtiriladi [1].",
+        "Biogelmintozlarni oldini olish uchun finna bilan zararlangan go'sht muzlatish, qizdirish yoki tuzlash orqali zararsizlantiriladi, chorvadorlar va oshpazlar nazoratda bo'ladi. Kamerali dezinfeksiya gelmint tuxumlarini yo'qotish uchun ham qo'llanadi, bug'li usulda harorat 100-110 °C, issiq havoli usulda 80-180 °C bo'ladi, qamrov esa kamida 95 foiz [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "Tuproq orqali yuqadigan gelmintozlarni nazorat qilish strategiyasi xavf guruhlarini, ya'ni maktabgacha va maktab yoshidagi bolalarni, reproduktiv yoshdagi ayollarni va ayrim kasb egalarini oldindan individual tashxissiz davriy davolashga asoslanadi. Albendazol 400 mg yoki mebendazol 500 mg samarali, arzon va tibbiyot xodimi bo'lmagan shaxslar tomonidan ham berilishi mumkin [4].",
+        "Dasturning samarasi 5-6 yildan keyin, davolash qamrovi kamida 75 foiz bo'lganda baholanadi. Gigiyena bo'yicha ta'lim yuqish va qayta zararlanishni kamaytiradi, yetarli sanitariya sharoiti ham zarur. 2021-yilda endemik mamlakatlarda 500 milliondan ortiq bola davolangan, bu xavf ostidagi bolalarning 62 foizini tashkil etgan. Bunday dasturlar birlamchi tibbiy yordam tizimiga kiritiladi [4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Gelmintozlar epidemiologik jihatdan kontakt, geogelmintoz, biogelmintoz va gelmintozoonoz guruhlariga bo'linadi, har birida infeksiya manbai, yuqish omili va tadbirlar farq qiladi. Kontakt guruhida shaxsiy gigiyena va jamoani davolash, geogelmintozlarda sanitariya va ommaviy degelmintizatsiya, biogelmintozlarda go'shtni zararsizlantirish va veterinariya nazorati hal qiluvchi. Xalqaro yondashuv bu tadbirlarni davriy davolash bilan to'ldiradi [1, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 4-ilova. Aholi o'rtasida gelmintoz kasalliklarining oldini olish va epidemiyaga qarshi chora-tadbirlar to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1525.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "Pavlovich S.A., Andreev V.P. Meditsinskaya parazitologiya s entomologiey. Uchebnoe posobie. Minsk: Vysheyshaya shkola, 2012. xayrullokomilov.uz/kutubxona, material ID 2736.",
+    "World Health Organization. Soil-transmitted helminth infections (fact sheet). Geneva: WHO, 2023. https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"
+  ]
+}

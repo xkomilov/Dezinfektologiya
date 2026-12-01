@@ -1,0 +1,102 @@
+{
+  "number": 97,
+  "title": "97. Tibbiy asboblardan qon qoldiqlarini aniqlash uchun eng sezgir test qaysi?",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Sterilizatsiyadan oldingi tozalash sifatini baholashning asosiy vazifasi tibbiy buyumlarda qon va boshqa biologik substratlar qoldig'ini aniqlashdan iborat, chunki qoldiq mavjud bo'lsa, dezinfeksiya va sterilizatsiya samarasiz bo'lishi mumkin. Amaliyotda qon qoldig'i uchun azopiram va amidopirin sinamalari, ishqoriy qoldiq uchun fenolftalein sinamasi qo'llanadi, natija esa rang o'zgarishi bilan baholanadi [1, 2, 3].",
+        "Ushbu mavzuda qon qoldig'ini aniqlash sinamalarining tarkibi, o'tkazish tartibi, natijalarni baholash, sezgirlik va tanlash masalasi, nazorat chastotasi, endoskoplar uchun xususiyatlar hamda xalqaro amaliyotdagi tekshirish usullari ketma-ket bayon etiladi. Sezgirlik bo'yicha taqqoslash uchun amaldagi qoidalarda raqamli ko'rsatkich berilmagani alohida ko'rsatiladi va bu cheklov natijalarni sharhlashda hisobga olinadi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Qon qoldig'ini aniqlashning ahamiyati",
+      "content": [
+        "Tozalash tibbiy buyumlarni qayta ishlashning eng murakkab va muhim bosqichi hisoblanadi, chunki toza bo'lmagan buyum dezinfeksiya yoki sterilizatsiya qilinmaydi. Qon, yiring va zardob organik qoldiq sifatida mikroorganizmlarni himoya qiladi hamda dezinfeksiyalovchi vositalarning ta'sirini susaytiradi, shuning uchun qoldiqni aniqlash ishning mantiqiy yakuni hisoblanadi va natijasi qayd etiladi [2, 3].",
+        "Qo'lda va mexanik tozalash jarayonida mikroorganizmlar soni taxminan 4 log10 ga kamayadi, avtomatlashtirilgan usul esa oqsil, uglevod va gemoglobin kabi ifloslik ko'rsatkichlarini 99 foizdan ortiq kamaytirishi mumkin. Shunga qaramay, qayta ishlangan asboblarda hali ham yuzlab mikrogramm oqsil qolishi aniqlangan, shu sababli har bir partiyada tekshiruv zarur bo'ladi [3]."
+      ]
+    },
+    {
+      "heading": "Azopiram sinamasi tarkibi va tayyorlanishi",
+      "content": [
+        "Azopiram tarkibida 10 foiz amidopirin, 0,10–0,15 foiz anilinning xlorid kislotali tuzi va etil spirti bo'ladi. Tayyor reaktiv zich yopilgan idishda, qorong'i joyda, muzlatgichda 2 oy, xona haroratida, ya'ni 18–23 °C da bir oydan ko'p bo'lmagan muddat saqlanadi, ozgina sarg'ayishi esa uning ish xossalarini kamaytirmaydi [1].",
+        "Ishchi eritma sinashdan oldin darhol tayyorlanadi: azopiram bilan 3 foizli vodorod peroksidi teng hajmda aralashtiriladi. Tayyor eritma 1–2 soat ichida ishlatiladi, yorqin yorug'lik va yuqori harorat ta'siriga qoldirilmaydi. Reaktiv yaroqliligi qon dog'iga tomizib tekshiriladi: 1 daqiqa ichida binafsha, so'ng iliq rangga o'tuvchi tus paydo bo'lsa, ishlatsa bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Azopiram sinamasini o'tkazish va baholash",
+      "content": [
+        "Nazorat qilinadigan buyum reaktiv bilan namlangan doka salfetka bilan artiladi yoki unga pipetka yordamida 2–3 tomchi tomiziladi. Qon izlari bo'lsa, reaktiv bilan aloqadan 1 daqiqa ichida avval binafsha, so'ngra bir necha soniyada pushti-siren rang paydo bo'ladi, shuning uchun natija darhol baholanadi, chunki rang tezda o'zgaradi [1].",
+        "Reaktiv bilan aloqadan 1 daqiqadan keyin paydo bo'lgan rang hisobga olinmaydi, tekshiriladigan buyumlar xona haroratida bo'lishi kerak va issiq buyum tekshirilmaydi. Tekshiruvdan keyin natijadan qat'i nazar azopiram qoldig'i suv yoki spirtli tampon bilan artib olinadi va buyumlar tozalashdan qayta o'tkaziladi, shu bilan keyingi bosqichga reaktiv qoldig'i o'tmaydi [1]."
+      ]
+    },
+    {
+      "heading": "Azopiram natijasining xususiyatlari",
+      "content": [
+        "Azopiram gemoglobindan tashqari o'simlik kelib chiqishli peroksidazalar, ya'ni o'simlik qoldiqlarini ham aniqlaydi. Xloramin, xlorli ohak va oqartiruvchisi bor kir yuvish kukuni kabi oksidlovchilar, idish uchun xrom aralashmasi, zang, temir oksidlari va tuzlari, kislotalar ham soxta natija beradi, shuning uchun bunday sirtlarda natija alohida sharhlanadi va ehtiyotkorlik bilan baholanadi [1].",
+        "Zang yoki oksidlovchi mavjud bo'lsa, reaktiv jigarrang tusga kiradi, boshqa hollarda esa pushti-siren rang hosil bo'ladi. Shu sababli musbat natija faqat qon borligini bildiruvchi aniq belgi emas, balki tozalash sifatiga shubha qilish uchun asos bo'lib, tozalash xlorli vositalardan yaxshilab yuvilgandan so'ng takrorlanadi hamda natijalar o'zaro solishtiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Amidopirin sinamasi",
+      "content": [
+        "Amidopirin sinamasi uchun 97 foizli etil spirtida 5 foizli amidopirin eritmasi tayyorlanadi, uni jips tiqinli flakonda muzlatgichda 1 oy saqlash mumkin. Distillangan suvda 30 foizli sirka kislotasi va 3 foizli vodorod peroksidi eritmalari ham tayyorlanadi, ularning uchchalasi teng miqdorda sinashdan oldin aralashtiriladi, reaktiv esa tayyorlangandan keyin darhol ishlatiladi [1].",
+        "Musbat natija reaktivning qon bilan aloqasidan keyin darhol yoki 1 daqiqadan kechikmay turli intensivlikdagi ko'k-binafsha rang paydo bo'lishi bilan tasdiqlanadi. Amidopirin va azopiram sinamasida 1 daqiqadan keyin hosil bo'lgan rang hisobga olinmaydi, shuning uchun reaktiv tayyorlanishi va natijani o'qish vaqti qat'iy nazorat qilinadi, aks holda rang noto'g'ri baholanadi [1]."
+      ]
+    },
+    {
+      "heading": "Fenolftalein sinamasi",
+      "content": [
+        "Fenolftalein sinamasi qon qoldig'ini emas, balki yuvish vositasining ishqoriy tarkibiy qismlari qoldig'ini aniqlaydi. U uchun 97 foizli etil spirtida 1 foizli fenolftalein eritmasi tayyorlanadi, uni jips tiqinli flakonda muzlatgichda 1 oy davomida saqlash mumkin. Bu sinama ishqoriy eritmalardan chayish sifatini baholash uchun qo'yiladi, shuning uchun u har bir partiyada o'tkaziladi [1].",
+        "Reaktiv bilan buyum yuzasi artilganda pushti rang paydo bo'lsa, ishqoriy qoldiq mavjud deb baholanadi. Musbat natijada buyumlar guruhi qayta chayiladi, chunki ishqor qoldig'i keyingi dezinfeksiya va sterilizatsiya bosqichlariga halal beradi; shu sababli qayta chayish natija manfiy bo'lguncha davom ettiriladi va nazorat yana takrorlanadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Sezgirlik masalasi",
+      "content": [
+        "Qon qoldig'ini aniqlash uchun azopiram sinamasi asosiy sinama sifatida ishlatiladi, amidopirin sinamasi esa unga muqobil. Tekshiruvlarni taqqoslash uchun zarur bo'lgan sezgirlik chegaralari, ya'ni qon suyultirish nisbati yoki mikrogramm miqdorida aniqlash chegarasi amaldagi qoidalarda keltirilmagan, shu sababli ikki sinamadan qaysi biri sezgirroq ekanini aniq aytib bo'lmaydi [1].",
+        "Shuning uchun amaliyotda sezgirlik emas, balki reaktivning yaroqliligi hal qiluvchi bo'ladi: ishlatishdan oldin u qon dog'ida tekshiriladi va 1 daqiqa ichida aniq rang bermasa, qo'llanmaydi. Sezgir natija olish uchun yangi tayyorlangan ishchi eritma, xona harorati va vaqtida o'qish zarur, ularning birortasi buzilsa, natija ishonchsiz [1]."
+      ]
+    },
+    {
+      "heading": "Nazorat chastotasi",
+      "content": [
+        "Markazlashtirilgan sterilizatsiya bo'limida o'z-o'zini nazorat har kuni o'tkaziladi. Qon qoldig'iga azopiram yoki amidopirin sinamasi har bir nomdagi buyumning bir smenada qayta ishlangan sonidan 10 foizida, ammo kamida 3–4 namunada qo'yiladi, shu sababli kam sonli buyumlar ham alohida ko'riladi, sinov esa har bir ish smenasida alohida o'tkaziladi [1].",
+        "Ishqor qoldig'ini aniqlovchi fenolftalein sinamasi distillangan suvda chayilgan har bir partiyadan kamida 3–4 namunada o'tkaziladi. Qon yoki ishqor uchun musbat natija olinsa, namuna olingan butun buyumlar guruhi manfiy natija olinmaguncha takroriy tozalashdan o'tkaziladi, natijalar esa maxsus jurnalda 366/U shaklida qayd etiladi va nazorat sanasi hamda natijalari yoziladi [1]."
+      ]
+    },
+    {
+      "heading": "Endoskoplar uchun xususiyatlar",
+      "content": [
+        "Endoskopni yakuniy tozalash sifati azopiram va fenolftalein sinamalari yordamida tekshiriladi, endoskoplarni qayta ishlash jurnalida esa tozalash sifati nazorati natijalari qayd etiladi. Endoskop uchun asboblarning tozalash sifati ham azopiram sinamasi bilan nazorat qilinadi, ishqoriy eritmalardan chayilganini baholash uchun fenolftalein sinamasi qo'yiladi, endoskop kanallari esa maxsus moslamalar bilan chayiladi [1].",
+        "Endoskop kanallari tor va uzun bo'lgani sababli ular to'liq qamrab olinishi qiyin, shu bois qoldiq tekshiruvi muhimroq. Xalqaro amaliyotda endoskoplarni qayta ishlash samarasini baholash uchun adenozin trifosfatni aniqlash kabi usullar sinalgan, biroq bu usul endoskop qayta ishlash natijasini baholashning standart usuliga aylanmagan, shu sababli milliy qoidalardagi sinamalar saqlanadi [3]."
+      ]
+    },
+    {
+      "heading": "Xalqaro tekshirish usullari",
+      "content": [
+        "Tozalash sifatini tekshirishning eng keng tarqalgan usuli ko'zdan kechirishdir: qadoqlashdan oldin barcha tibbiy asboblar tekshiriladi. Washer-dezinfektor samaradorligi quritilgan qonni taqlid qiluvchi tayyor mahsulot bilan sinaladi, bunda sinov o'tmasa, qurilma yoki vosita dozalash noto'g'ri ishlayotganini bildiradi, o'tgan sinov esa asboblar toza ekanini isbotlamaydi va ko'zdan kechirish bilan birga ishlatiladi [4].",
+        "Miqdoriy usullar tekshirishda qoldiq oqsil, uglevod va gemoglobin ko'rsatkichlarini o'lchaydi: besh to'plamdagi qayta ishlangan asboblarda bitta asbobga o'rtacha 163 dan 756 mkg gacha oqsil qoldig'i aniqlangan, boshqa tekshiruvda esa 8 dan 91 mkg gacha. Shunga qaramay, bunday tekshiruvlar milliy sinamalarga muqobil emas, balki ularni to'ldiradi [3]."
+      ]
+    },
+    {
+      "heading": "Xatolarning oldini olish",
+      "content": [
+        "Qon qoldig'i sinamasida xatolik ko'pincha reaktiv noto'g'ri tayyorlanishidan yoki saqlanishidan kelib chiqadi. Reaktiv yorug'likda, issiq joyda saqlansa yoki ishchi eritma 1–2 soatdan ortiq ishlatilsa, rang reaksiyasi buziladi, shuning uchun har bir sinashdan oldin yangi eritma tayyorlanadi va reaktiv nazorat dog'ida tekshiriladi, shuningdek sinash vaqti soat bilan nazorat qilinadi [1].",
+        "Tozalash sifatiga ta'sir qiluvchi omillar orasida suv sifati, yuvish vositasi konsentratsiyasi, qo'lda ishqalash va ta'sir vaqti ham bor. Buyum tozalashdan oldin yuvish vositasi ta'sir qilishi uchun yetarli vaqt ushlanishi lozim, shu sababli sinamada musbat natija chiqqanda faqat reaktivni emas, butun tozalash jarayonini tekshirish kerak [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Tibbiy asboblardan qon qoldig'ini aniqlash uchun milliy qoidalarda azopiram va amidopirin sinamalari, ishqoriy qoldiq uchun fenolftalein sinamasi qo'llanadi; azopiram asosiy sinama hisoblanadi, ammo sezgirlik bo'yicha taqqoslash ko'rsatkichlari mavjud emas. Natija reaktiv yaroqliligi, vaqt va haroratga bog'liq, nazorat esa har smenada kamida 10 foiz yoki 3–4 namunada o'tkaziladi [1, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (sterilizatsiyadan oldingi tozalash sifatini nazorat qilish va sinamalar reaktivlarini tayyorlash ilovasi). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "SanPiN № 0278-09. Davolash-profilaktika muassasalarida dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish sanitariya qoidalari va normativlari. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+  ]
+}

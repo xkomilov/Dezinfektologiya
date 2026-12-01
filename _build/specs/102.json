@@ -1,0 +1,114 @@
+{
+  "number": 102,
+  "title": "102. Infeksiya manbasiga nisbatan ko'rilgan choralar.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Infeksiya manbasiga nisbatan ko'rilgan choralar epidemik jarayonning birinchi bo'g'inini, ya'ni qo'zg'atuvchini ajratib turuvchi bemor, tashuvchi, kasal hayvon yoki zararlangan muhit obyektini bartaraf etishga qaratilgan. Bu choralar kasallikning keyingi tarqalishini to'xtatadi, shu sababli ularning o'z vaqtida va to'liq bajarilishi epidemiyaga qarshi tadbirlarning asosiy shartidir [1, 2].",
+        "Ushbu mavzuda infeksiya manbai turlari, bemor va tashuvchilarni aniqlash, xabar berish, izolyatsiya va gospitalizatsiya, davolash, aloqadorlarni kuzatish, dispanser nazorati, ishdan chetlatish, zoonozlarda manbaga qarshi kurash hamda xalqaro yondashuv ketma-ket ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi milliy sanitariya qoidalari va buyruqlaridan olingan. Shu bilan manbaga qarshi ishning tizimli xarakteri yoritiladi [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Infeksiya manbai turlari",
+      "content": [
+        "Antroponozlarda infeksiya manbai kasal yoki parazit tashuvchi odamdir. Zoonozlarda manba uy yoki yovvoyi hayvonlar, jumladan kemiruvchilar, sapronozlarda esa tashqi muhit obyektlari hisoblanadi. Manba turiga qarab choralar farqlanadi: antroponozlarda bemor ajratiladi va davolanadi, zoonozlarda kasal hayvon boshqariladi, sapronozlarda muhit zararsizlantiriladi. Shu bois manba turini aniqlash birinchi qadamdir [2, 5].",
+        "Tashuvchi yoki yashirin kechayotgan holat ham xavfli manba hisoblanadi. Bezgakda qonida yetilgan gametotsitlar bo'lgan odam, kasallik belgisi bo'lmasa ham, parazit butunlay yo'qotilmaguncha chivin uchun manba bo'lib qoladi, shuning uchun faqat bemorni emas, tashuvchini ham aniqlash va davolash zarur. Bunday tashuvchilar tashxis qo'yilmaguncha ham zanjirni davom ettiradi [3]."
+      ]
+    },
+    {
+      "heading": "Bemor va tashuvchilarni faol aniqlash",
+      "content": [
+        "Aniq klinik shakllari bo'lgan bemorlar va bakteriya tashuvchilar suhbat, klinik ko'rik, mikrobiologik va boshqa laboratoriya tekshiruvlari orqali faol aniqlanadi. Aniqlash xavf guruhlarida doimiy kuzatuv bilan birga olib boriladi, ishga qabul qilishda ayrim kasb egalari bakteriya tashuvchilikka tekshiriladi, kasallikni boshdan o'tkazganlar dispanser kuzatuviga olinadi. Bu ish muntazam rejalashtiriladi [2].",
+        "Bezgakda har bir bemordan kamida ikkita qon surtmasi olinadi, tana harorati 37,5 °C dan yuqori bo'lsa isitma hisoblanadi. Faol aniqlash odatda xonadonma-xonadon yurib, ikki haftada bir marta o'tkaziladi. Isitma 4 kun va undan uzoq davom etsa yoki bemor tropik hududdan qaytgan bo'lsa, qon bezgakka tekshiriladi [3]."
+      ]
+    },
+    {
+      "heading": "Xabar berish va hisobga olish",
+      "content": [
+        "Gumon qilingan har bir bezgak holati haqida hududiy markazga shoshilinch xabar beriladi, musbat surtmalar 24 soat ichida respublika markaziga nazorat uchun yuboriladi. Gelmintozlarda har bir teniarinxoz, tenioz, exinokokkoz holati bo'yicha shoshilinch xabarnoma 058/U shaklida to'ldirilib, sanitariya-epidemiologik markazga yuboriladi. Bu tartib manbani o'z vaqtida cheklashga imkon beradi [3, 4].",
+        "Har bir holatning epidemiologik tekshiruvi natijalari epidemik kartaga 357/U shaklida kiritiladi, exinokokkoz holati esa 060/U jurnalida yoziladi. Hududiy markaz parazitologi va entomologi bemor yoki parazit tashuvchi haqida xabar kelgan kuni o'choqda tekshiruv o'tkazadi, holatni olib kelingan, mahalliy yoki qaytalangan deb tasniflaydi. Natijalar tahlil qilinib, tadbirlar rejasiga kiritiladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Birlamchi izolyatsiya va gospitalizatsiya",
+      "content": [
+        "O'lat holati qayd etilganda bemorlar aniqlangan joyda birlamchi izolyatsiya qilinadi, tashxis qo'yilib, maxsus shifoxonaga yotqiziladi va davolanadi, gumon qilinganlar provizor bo'limga joylashtiriladi. O'pka shaklida bemor kasallikning uchinchi kunidan boshlab atrofdagilar uchun xavfli bo'ladi, yo'talganda bakteriyalarni 2 metr masofagacha tarqatadi, shuning uchun zudlik bilan alohidalash zarur [5].",
+        "Turar joyda bemor boshqa oila a'zolaridan alohida saqlanadi, xona har kuni shamollatiladi, shaxsiy gigiyena buyumlari ajratiladi. Bezgakda asoratsiz uch kunlik shakl tibbiy nazorat ostida uyda davolanishi mumkin, tropik bezgak bilan og'riganlar esa yuqumli kasalliklar kasalxonasiga yotqiziladi. Bu tartib xavfi turli shakllarda farqlanishini hisobga oladi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Shifoxonada manbani cheklash",
+      "content": [
+        "Infeksion kasallikka gumon qilingan bemor aniqlanganda u izolyatorga joylashtiriladi, bunda sanitariya uzeli, rakovina va dush bor palata tanlanadi. Infeksion stasionarga o'tkazilgandan keyin izolyator va palata yakuniy dezinfeksiya qilinadi. Zudlik bilan operatsiya kerak bo'lgan, infeksiyasi bor bemorlar uchun yuqish yo'liga qarab izolyatsiya tizimi qo'llanadi. Bu tartib kasalxona ichi tarqalishini cheklaydi [6].",
+        "Bunday bemorga xizmat ko'rsatuvchi xodimlar shaxsiy himoya vositalarida ishlaydi. Toza va yiringli bo'limlarga bir xil xodim xizmat ko'rsatmasligi, bitta maxsus kiyim ishlatilmasligi kerak. Bitta bo'lim bo'lsa, avval toza patologiyali, keyin yiringli-septik bemorlarga qaraladi, shu tariqa infeksiya bemorlar orasida tarqalmaydi. Natijada xodimlar orqali ikkilamchi tarqalish xavfi kamayadi [6]."
+      ]
+    },
+    {
+      "heading": "Davolash va sog'lomlashtirish",
+      "content": [
+        "Bezgakda bemorlar milliy davolash tartibiga asosan davolanadi, kasallik qaytalanishining oldini olish uchun epidemik mavsum boshlanishidan oldin davo o'tkaziladi. Faol va qoldiq faol o'choqlarda mavsumiy kimyoviy profilaktika aholining yoshiga qarab ko'rsatma bo'yicha bajariladi, mavsumlararo profilaktika primaxin bilan 14 kun davom etadi. Shu tariqa qaytalanish va yangi o'choq xavfi kamayadi [3].",
+        "Bolalar jamoasida enterobiozga bir marta tekshirilganda zararlanish 15 foiz va undan yuqori bo'lsa, jamoa 100 foiz davolanadi va sog'lomlashtirish samaradorligi laboratoriya orqali qayta tekshiriladi. Teniarinxoz va teniozda hech bir dori bir kursda 100 foiz gijjadan tozalamaydi, shuning uchun nazorat tahlillari 1-3 oy, ba'zan 4 oydan keyin ham o'tkaziladi [4]."
+      ]
+    },
+    {
+      "heading": "Aloqadorlarni aniqlash va kuzatuv",
+      "content": [
+        "Bezgakda aloqadorlar to'liq ro'yxatga olinadi, bezgakka tekshiriladi va 21 kun tibbiy kuzatuvda bo'ladi: tana harorati, teri rangi, taloq va jigar holati yoziladi. Tadbirlar mikro-o'choq hududidan 3 km atrofda va bemor aniqlanishidan oldin vaqtincha bo'lgan joylarda bajariladi. O'choq pasportiga natijalar kiritiladi. Bu muddat yashirin davr davomida kuzatuv imkonini beradi [3].",
+        "O'latda bemorlar bilan muloqotda bo'lganlar aniqlanadi, izolyatsiya qilinadi va profilaktik davolanadi. Endemik nohush hududlardan kelgan fuqarolar kelgan paytdan 6 kun tibbiy kuzatuvga olinadi. Xalqaro yondashuvda yaqin kontaktlar 7 kunlik kimyoprofilaktika oladi, bubon shaklidagi bemorning oila a'zolariga ham kimyoprofilaktika beriladi. Shu bilan manba aloqadorlar orasida erta aniqlanadi [5, 7]."
+      ]
+    },
+    {
+      "heading": "Dispanser kuzatuvi",
+      "content": [
+        "Uch kunlik bezgak bilan og'riganlar 3 yil, tropik bezgak bilan og'riganlar 1 yil davomida infeksionist va umumiy amaliyot shifokori hisobida dispanser nazoratida turadi. Gimenolepidoz bilan kasallanganlar 6 oy dispanser kuzatuvida bo'ladi va davodan keyin 1, 3 va 6 oyda qayta tekshiriladi. Bu muddat qayta zararlanishni nazorat qilishga imkon beradi [3, 4].",
+        "Trixinellyoz bilan kasallanganlar terapiya bo'limiga yotqiziladi va 6 oy, asorat qolsa 1 yil dispanser kuzatuvida bo'ladi. Exinokokkoz bemorlari barchasi dispanser hisobiga olinadi, jarroh xonasida operatsiyadan keyingi holati bilan kuzatiladi, alveokokkoz bilan kasallanganlar umr bo'yi dispanser hisobida turadi. Shu sababli manba uzoq muddat nazoratda qoladi [4]."
+      ]
+    },
+    {
+      "heading": "Ishdan chetlatish va jamoa choralari",
+      "content": [
+        "Enterobioz va gimenolepidoz bilan zararlanganlar tarqalish manbai hisoblanadi. Ular davolanish va nazorat tekshiruvi davrida atrofga yuqtirish xavfi bo'lmagan boshqa ishga o'tkaziladi, imkon bo'lmasa Bosh davlat sanitariya vrachi qaroriga muvofiq vaqtincha ishdan chetlatiladi. Kasbi bo'yicha dekret va unga yaqin kasbdagi kattalar davolanish davrida ishdan chetlatilmaydi [4].",
+        "Ostritsa bilan zararlangan bolalar davolanish va qayta tekshiruv davrida maktabgacha ta'lim muassasasi va maktabga qatnashdan vaqtincha chetlatiladi. Rejali tekshiruvda zararlanish 15 foiz va undan yuqori topilsa, bolalar chetlatilmaydi, muassasadagi barcha bolalar va xodimlar 1-2 kurs degelmintizatsiya qilinadi. Davolanishdan keyin bola 4 kun tuxum ajratadi, shu sababli davo dam olish kunlari o'tkaziladi [4]."
+      ]
+    },
+    {
+      "heading": "Zoonozlarda manbaga qarshi choralar",
+      "content": [
+        "Zoonozlarda xo'jalik jihatidan qimmatli hayvonlar ajratiladi va davolanadi, ba'zan yo'qotiladi, qimmatli bo'lmagan kasal hayvonlar qirib tashlanadi, deratizatsiya o'tkaziladi. Teniidozlarda finna bilan zararlangan go'sht muzlatish yoki qizdirish orqali zararsizlantiriladi, exinokokkozda daydi va egasiz itlarni yo'q qilish doimiy nazoratda turadi. Bu choralar ham hayvonlar, ham odamlar orasidagi kasallanishni kamaytiradi [2, 4].",
+        "O'lat bo'yicha epizootik xavfli hududlarda dala kalamushlari va burgalarni qirish, ya'ni deratizatsiya va dezinseksiya, maxsus xizmat tomonidan olib boriladi. Xalqaro yondashuvda burgalarga qarshi nazorat kemiruvchilarga qarshi kurashdan oldin o'tkaziladi, aks holda burgalar yangi egalarga o'tadi. Hayvon jasadlari infeksiya xavfini hisobga olib yo'q qilinadi [5, 7]."
+      ]
+    },
+    {
+      "heading": "Dezinfeksiya manbaga nisbatan",
+      "content": [
+        "Joriy dezinfeksiya bemor o'choqda bo'lgan butun davrda bajariladi va bemor ajralmalari, idish, kir hamda xona yuzalarini ishlaydi. Yakuniy dezinfeksiya manba bartaraf etilgandan keyin, ya'ni bemor shifoxonaga joylashtirilgan, vafot etgan yoki ambulator davolanish tugagan paytdan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi [1].",
+        "Epidemik o'choqlarda dezinfeksiya bemorni o'choqdan evakuatsiya qilgandan keyin, vafot etganidan keyin yoki muassasaning boshqa bo'limiga ko'chirilganidan keyin o'tkaziladi. Bajarilgan ish F.323/U shaklida yoziladi. Xodimlar ish tugagach sanitar ishlovdan o'tadi, ishlatilgan maxsus kiyim ham dezinfeksiya qilinadi, shu tariqa manba xodimlar orqali tarqalmaydi. Bu choralar manbaning qolgan izlarini yo'qotadi [1]."
+      ]
+    },
+    {
+      "heading": "Xalqaro yondashuv",
+      "content": [
+        "O'pka shaklidagi o'lat bemorlari boshqalarga yuqtirmasligi uchun izolyatsiya qilinadi, niqob berish tarqalishni kamaytiradi. O'pka shaklidagi bemorlar bilan to'g'ridan-to'g'ri aloqada bo'lgan xodimlar umumiy himoya vositalarini kiyadi va 7 kun yoki aloqa davom etgancha antibiotik kimyoprofilaktika oladi. Yaqin kontaktlar aniqlanib, kuzatuvga olinadi. Shu tariqa o'pka shaklining odamdan odamga tarqalishi cheklanadi [7].",
+        "Yuqish yo'liga qarab ehtiyot choralari tanlanadi: yuqish yo'liga asoslangan choralar tomchi, kontakt yoki havo orqali odamdan odamga yuqishga kuchli dalil bo'lganda, standart choralar esa qon orqali yuqadigan va yuqish xavfi past infeksiyalarda belgilanadi. Bezgakda barcha gumon holatlar mikroskopiya yoki tezkor test bilan tasdiqlanadi [7, 8, 9]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Infeksiya manbasiga nisbatan choralar bemor va tashuvchini faol aniqlash, xabar berish, izolyatsiya va davolash, aloqadorlarni kuzatish, dispanser nazorati, ishdan chetlatish hamda zoonozlarda hayvonlar va ektoparazitlarga qarshi kurashdan iborat. Yakuniy dezinfeksiya 24 soat ichida va kamida 95 foiz qamrov bilan o'tkazilishi manbani to'liq bartaraf etadi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 1-ilova. Aholi o'rtasida bezgak kasalligining profilaktikasi va chetdan kirib kelishini oldini olish chora-tadbirlari to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1523.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 4-ilova. Aholi o'rtasida gelmintoz kasalliklarining oldini olish va epidemiyaga qarshi chora-tadbirlar to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1525.",
+    "Saparov H.B. O'ta xavfli yuqumli kasalliklar. Toshkent: O'zbekiston Respublikasi Sog'liqni saqlash vazirligi, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+    "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+    "World Health Organization. Plague (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/plague",
+    "Siegel J.D., Rhinehart E., Jackson M., Chiarello L., HICPAC. Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007), Appendix A. Atlanta: CDC, 2007. https://tools.cdc.gov/api/v2/resources/media/316048/content.html",
+    "World Health Organization. Malaria (fact sheet). Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/malaria"
+  ]
+}

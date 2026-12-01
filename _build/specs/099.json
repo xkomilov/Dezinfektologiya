@@ -1,0 +1,104 @@
+{
+  "number": 99,
+  "title": "99. Birinchi darajali dezinfeksiya bo'limini tashkil qilish uchun qancha odam kerak?",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Dezinfeksiya bo'limi yuqumli va parazitar kasalliklar tarqalishining oldini olish uchun profilaktik dezinfeksiya, dezinseksiya va deratizatsiyani tashkil etadigan hamda o'choqlarni bartaraf etishda qatnashadigan tuzilmadir. Bo'limning xodimlar soni uning vazifalari hajmiga, hududining kattaligiga va ish yukiga bog'liq bo'lib, shu sababli tarkibni aniqlashda amaldagi nizomlar va sanitariya qoidalari hisobga olinadi [1, 2, 3].",
+        "Ushbu mavzuda bo'limlar tuzilmasi, rahbar va mutaxassislarning vazifalari, o'choqda ishlaydigan guruh tarkibi, xodimlar malakasi, ish xonalari, jihozlar, xavfsizlik va ish yukiga ta'sir qiluvchi omillar ketma-ket ko'rib chiqiladi. Xodimlarning aniq soni uchun amaldagi qoidalarda raqam keltirilmagani ilmiy izoh sifatida ko'rsatiladi, xalqaro amaliyot esa malaka tamoyillarini to'ldiradi [1, 2, 5, 6]."
+      ]
+    },
+    {
+      "heading": "Bo'limlar tuzilmasi",
+      "content": [
+        "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatida dezinfeksiya bo'limlari bir necha darajada ishlaydi: markaziy apparatdagi o'choqli dezinfeksiya bo'limi, Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalarining dezinfeksiya bo'limlari hamda tuman (shahar) bo'limlarining dezinfeksiya bo'limlari. Har bir daraja uchun alohida namunaviy nizom tasdiqlangan va ularning vazifalari bir-biriga bog'langan [2, 3].",
+        "Markaziy o'choqli dezinfeksiya bo'limi viloyat va shahar boshqarmalaridagi bo'limlarning faoliyatini muvofiqlashtiradi, ularga amaliy-uslubiy yordam ko'rsatadi, yuqumli kasalliklarning mamlakatga kirib kelishi va hududlarda tarqalishining oldini olish bo'yicha epidemiyaga qarshi tadbirlar o'tkazilishini muvofiqlashtiradi. Tuman va shahar bo'limlari esa to'g'ridan-to'g'ri o'choqlarda ishlaydi, shu sababli ularning xodimlari ko'proq dala ishlariga jalb qilinadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Rahbar va mutaxassislar",
+      "content": [
+        "Boshqarmaning dezinfeksiya bo'limiga bo'lim boshlig'i, ya'ni vrach-epidemiolog boshchilik qiladi, uni boshqarma boshlig'i lavozimga tayinlaydi va ozod qiladi. Bo'lim xodimlari lavozim yo'riqnomalari asosida ishlaydi, boshliq esa bo'lim faoliyatiga rahbarlik qiladi, uni rejalashtiradi va vazifalarning bajarilishi uchun shaxsan javob beradi, sanitariya-epidemiologiya hay'ati qarorlari ijrosini esa nazorat qiladi [2].",
+        "Bo'lim boshlig'i ish joyida bo'lmaganda uning vazifalari mutaxassislardan biriga yuklanadi, mutaxassis bo'lmaganda esa bo'limdagi boshqa mutaxassisga yoki, agar bo'lim bitta mutaxassis va boshliqdan iborat bo'lsa, boshliqning o'ziga vaqtincha topshiriladi. Demak, bo'limning eng kichik tarkibi boshliq va kamida bitta mutaxassisdan iborat bo'lishi mumkin, qolgan tarkib esa vazifalar hajmiga qarab kengayadi [2]."
+      ]
+    },
+    {
+      "heading": "Bo'limning vazifalari",
+      "content": [
+        "Bo'limning asosiy vazifasi yuqumli va parazitar kasalliklar yuzaga kelishi va tarqalishining oldini olishga qaratilgan profilaktik dezinfeksiya, dezinseksiya va deratizatsiya tadbirlari o'tkazilishini tashkil qilish, muvofiqlashtirish va nazorat qilishdan iborat. Bundan tashqari, bo'lim o'choqlarni bartaraf etish bo'yicha majmuaviy sanitariya-gigiyena va epidemiyaga qarshi tadbirlarni tashkil etishda qatnashadi [2, 3].",
+        "Dezinfeksiya, dezinseksiya va deratizatsiya bo'yicha qoidalar loyihalarini ishlab chiqish, tuman va shahar bo'limlari mutaxassislariga amaliy-uslubiy yordam berish hamda tibbiyot muassasalarida kasalxona ichi infeksiyalari profilaktikasi bo'yicha belgilangan tadbirlar bajarilishini monitoring va nazorat qilish ham bo'lim vazifalari qatoriga kiradi. Ularning hajmi xodimlar sonini belgilovchi omil hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Bo'limning funksiyalari",
+      "content": [
+        "Bo'lim chegaralardagi sanitariya nazorat punktlarida dezinfeksiya, dezinseksiya va deratizatsiya tadbirlarini tashkil etishga ko'maklashadi hamda jismoniy va yuridik shaxslarning sanitariya-epidemiologik osoyishtalik masalalaridagi murojaatlarini ko'rib chiqadi. Hududiy bo'limlarga dezkamera, asbob-uskuna va zararsizlantirish vositalari kabi moddiy-texnik bazani mustahkamlashda yordam beradi, shuningdek boshqarma boshlig'ini epidemiologik vaziyat va ko'rilayotgan choralar haqida xabardor qiladi [2].",
+        "Funksiyalar qatoriga dezinfeksiya, dezinseksiya va deratizatsiyada yangi vosita va usullarni joriy etish, sohaga oid normativ hujjatlar bilan ta'minlash, mutaxassislar malakasini oshirish hamda seminar va davra suhbatlarini tashkil etish kiradi. Aholiga xonadonlarda joriy va profilaktik dezinfeksiyani bajarishga o'rgatish ham bo'lim ishining bir qismi hisoblanadi va aholi o'rtasida yuqumli kasalliklar tarqalishining oldini olishga xizmat qiladi [2]."
+      ]
+    },
+    {
+      "heading": "O'choqdagi ishchi guruh tarkibi",
+      "content": [
+        "O'choqda dezinfeksiya ishlarini bajaruvchi guruh kamida uch kishidan iborat bo'lishi kerak: bitta shifokor-dezinfeksionist va ikkita dezinfektor. Vaziyatga qarab guruh tarkibi o'zgarishi mumkin, o'ta xavfli infeksiyalarda esa epidemiolog nazorati ostida kamerali-nam dezinfeksiya o'tkaziladi. Guruhda shifokor-dezinfeksionist ishni boshqaradi, ikkita dezinfektor esa ishlovni bajaradi, shu bois uch kishidan kam tarkib maqsadga muvofiq emas [4].",
+        "Bunday guruh o'lat, vabo, kontagioz virusli gemorragik isitmalar va kuydirgi o'choqlarida ishlaydi. Guruh a'zolari kasallik turiga qarab maxsus himoya kiyimi bilan ta'minlanadi, ishdan keyin sanitariya ishlovidan o'tadi va foydalanilgan kiyimlar dezinfeksiya qilinadi, shuning uchun guruhdagi har bir xodimning vazifasi oldindan taqsimlanadi va o'choqdan chiqishdan oldin takroriy tekshiriladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xodimlar malakasi",
+      "content": [
+        "Dezinfeksiya xodimlari yuqumli kasalliklar o'choqlarida ishlovni infeksiya turiga qarab tanlashi, ishchi eritmalarni tayyorlashi, dezinfeksiya kameralari va himoya vositalari bilan ishlay olishi kerak. Mutaxassislar uchun malaka oshirish, seminar va davra suhbatlari tashkil etish bo'lim funksiyalari tarkibiga kiradi, shuning uchun o'qitish rejalashtiriladi va ish yuki hisobiga qo'shiladi [1, 2].",
+        "Bo'lim rahbari vrach-epidemiolog bo'ladi, mutaxassislar malakasi esa lavozimga mos bo'lib, uni doimiy oshirib turish zarur. Xalqaro amaliyotda ham har bir xodim aniq ish ta'rifi bo'yicha vazifani bajara olishi, malaka darajalari belgilanishi va davriy baholanishi kerak, bu ayniqsa o'ta xavfli infeksiyalar o'choqlarida ishlaydigan xodimlar uchun muhim [2, 6]."
+      ]
+    },
+    {
+      "heading": "Ish xonalariga qo'yiladigan talablar",
+      "content": [
+        "Dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni jamoat binolarida joylashtirishga yo'l qo'yilmaydi. Tashkilotda mutaxassislar xonasi bo'lishi shart, bunda bitta ish joyiga 6 m² maydon ajratiladi, xonaning umumiy maydoni esa 12 m² dan kam bo'lmasligi kerak, shu sababli xodimlar soni xona maydonini belgilaydi, chunki har bir yangi ish joyi uchun yana 6 m² talab qilinadi [1].",
+        "Deratizatsiya tadbirlarini o'tkazish uchun qadoqlash, ishchi eritmalar, emulsiyalar va xo'raklar tayyorlash xonasi kamida 12 m² bo'lishi kerak. Bundan tashqari xodimlarning shaxsiy kiyimlarini saqlash uchun shaxsiy shkafli kiyinish xonasi, markaziy issiq va sovuq suvga ulangan qo'l yuvish moslamasi hamda sanitar ishlov uchun yuvinish vannasi ajratiladi [1]."
+      ]
+    },
+    {
+      "heading": "Jihozlar va omborxona",
+      "content": [
+        "Tashkilot xonalarida zaharlanishda birinchi yordam uchun mebel va dori qutisi, ventilyatsiya, yoritish tizimi, qo'l gigiyenasi vositalari to'plami, seyf yoki metall shkaf, xo'rak tayyorlash vositalari, o'lchov idishlari va tarozi bo'lishi shart. Bu jihozlar xodimlarning ish joyini to'liq ta'minlaydi va tashkilotning xavfsiz ishlashi uchun zarur hisoblanadi [1].",
+        "Dezinfeksiya, dezinseksiya va deratizatsiya vositalari hamda boshqa kuchli ta'sir qiluvchi zaharli moddalar alohida saqlanadi: omborxona quruq va yorug', devorlari silliq, poli sementlangan yoki asfaltlangan, tabiiy shamollatish tizimi, metall stellaj, qo'riqlash signalizatsiyasi, metall eshik va derazada panjara bilan jihozlanadi, vositalar esa quyosh nuridan himoyalangan holda saqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Xodimlar xavfsizligi",
+      "content": [
+        "Xodimlar vosita va jihozlar bilan ishlashda xavfsizlik qoidalariga rioya etadi, birinchi tibbiy yordam dori qutisi va shaxsiy himoya vositalari bilan ta'minlanadi. Ular ma'lum tartibda tibbiy ko'rikdan o'tkaziladi, dezinfeksiya vositalari bilan zaharlanishda esa maxsus ilovada belgilangan tadbirlar amalga oshiriladi, ularni bajarishga tayyor birinchi yordam vositalari ham bo'lishi lozim [1].",
+        "Himoya kiyimi infeksiya xavfiga qarab to'rt turga bo'linadi, o'choqda dezinfeksiya va dezinseksiyada ikkinchi tur qo'llanadi. Ish tugagach shaxsiy himoya vositalari bufer zonada qoldiriladi, foydalanilgan kiyim dezinfeksiya qilinadi va qatnashchilar sanitariya ishlovidan o'tadi, shuning uchun bu jarayonga ham vaqt va xodim ajratiladi, ya'ni ish yuki hisobida tozalash ishlari ham hisobga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Xalqaro amaliyot",
+      "content": [
+        "Xalqaro amaliyotda dezinfeksiya va qayta ishlash xizmatida har bir bosqich xodimi aniq ish ta'rifiga muvofiq vazifani bajara olishi kerak, shuning uchun kuchli ta'lim dasturi zarur. Xodimlar malakasi darajalarga bo'linadi, muntazam yangilanadi va davriy baholanadi, o'qitish hamda malaka oshirish qayd etib boriladi, tasdiqlangan kurslar bo'lsa, ularga yuboriladi [6].",
+        "Kasalxona sharoitida dezinfeksiya, sterilizatsiya va tozalash ishlarining ko'pi markaziy bo'limda bajarilishi ma'qul hisoblanadi, chunki shunda sifat nazorati osonlashadi. Xodimlar ishga qabul qilinganda va yiliga bir marta malaka sinovidan o'tadi, dezinfeksiyalovchi vositalar ta'siridan himoya vositalarini tanlash va ulardan foydalanishga o'rgatiladi, ish natijalari esa muntazam nazorat qilinib, zaharlanish holatlari qayd etiladi [5]."
+      ]
+    },
+    {
+      "heading": "Ish yukiga ta'sir qiluvchi omillar",
+      "content": [
+        "Xodimlar soni ishning hajmiga bog'liq: bo'lim hududida profilaktik dezinfeksiya oyda bir marta o'tkaziladigan obyektlar soni, o'choqli dezinfeksiya 24 soat ichida kamida 95 foiz qamrov bilan bajarilishi, kamerali dezinfeksiya hajmi hamda dezinseksiya va deratizatsiya muddatlari ish yukini belgilaydi, bundan tashqari bo'lim rejalari ham chorak va yil bo'yicha tuziladi [1, 2].",
+        "Ish yuki epidemik mavsum, aholi zichligi, transport va chegara obyektlari soni bilan ham o'zgaradi. Shu sababli birinchi darajali bo'limda ham xodimlar soni nizomdagi eng kichik tarkib, ya'ni boshliq va kamida bitta mutaxassis asosida, qolgan lavozimlar esa ish hajmini baholash asosida belgilanadi va yuk oshganda qayta ko'rib chiqiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Dezinfeksiya bo'limi vrach-epidemiolog boshchiligida va kamida bitta mutaxassisdan iborat tarkibda ishlay oladi, o'choqdagi guruh esa kamida uch kishidan tuzilishi kerak. Xodimlarning aniq soni ish yuki, xona maydoni, jihozlar va malakaga bog'liq, birinchi darajali bo'lim uchun yagona raqam amaldagi qoidalarda belgilanmagan va uni hududiy ish hajmi asosida aniqlash lozim [1, 2, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 23-dekabrdagi 79-son buyrug'iga 17 va 17-a ilovalar. Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalarining hamda tuman (shahar) bo'limlarining dezinfeksiya bo'limlari to'g'risida namunaviy nizom. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 310.",
+    "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2021-yil 5-fevraldagi 20-son buyrug'iga 36-ilova. O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining o'choqli dezinfeksiya bo'limi to'g'risida nizom. Toshkent, 2021. xayrullokomilov.uz/kutubxona, material ID 275.",
+    "Saparov H.B. O'ta xavfli yuqumli kasalliklar. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 2352.",
+    "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+    "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+  ]
+}
