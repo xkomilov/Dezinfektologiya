@@ -1,0 +1,106 @@
+{
+ "number": 66,
+ "title": "66. Qizilchaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qizilcha havo-tomchi yo'li bilan yuqadigan yuqumli virusli kasallik bo'lib, odatda bolalar va yosh kattalarda yengil kechadi. Uning asosiy xavfi homiladorlikda yuzaga keladi: virus homilaga o'tib, tug'ma qizilcha sindromiga olib keladi, shu sababli epidemiyaga qarshi tadbirlar yuqish yo'llarini uzish va sezgir ayollarni, ayniqsa homiladorlikning birinchi trimestrida, himoyalashga qaratiladi [5, 6].",
+    "Ushbu mavzuda klinik ko'rinish, yuqish mexanizmi, infeksiya manbai, vertikal yuqish, epidemiologik nazorat va laboratoriya tasdig'i, rejali va o'choqdagi emlash, aloqadagilarni kuzatish, tibbiyot muassasalaridagi tartib hamda dezinfeksiya ketma-ket ko'rib chiqiladi. Milliy sanitariya qoidalari va xalqaro tamoyillar birgalikda yoritiladi, har bir bo'limda amaliy qiymatga ega tadbirlar ajratib ko'rsatiladi [2, 3, 6]."
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish va epidemik ahamiyati",
+   "content": [
+    "Bolalarda qizilcha odatda yengil kechadi: toshma, past darajali isitma, ko'ngil aynishi va yengil konyunktivit kuzatiladi. Toshma 50-80 foiz holatda chiqadi, 1-3 kun davom etadi, yuz va bo'yindan boshlanib bir kun ichida butun badanga tarqaladi, quloq orqasi va bo'yin limfa tugunlarining kattalashishi eng xarakterli belgi hisoblanadi, toshma qoldiq dog' qoldirmay yo'qoladi [6].",
+    "Kattalarda, ko'proq ayollarda bo'g'imlar yallig'lanishi va og'riq 3-10 kun davom etishi mumkin. Taxminan 30 foiz holatda kasallik toshmasiz kechadi, ammo limfadenit doimo kuzatiladi, shu sababli klinik belgilarga tayanib epidemiologik nazoratni to'liq olib borish qiyin va laboratoriya tasdig'i zarur bo'ladi, gumon holatlar esa serologik tekshiruv bilan tasdiqlanadi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Qizilcha havo-tomchi mexanizmi bilan yuqadi: bemor yo'talganda yoki aksirganda virus tomchilar bilan ajraladi, odam bu tomchilarni nafas orqali qabul qiladi. Infeksiya bolalar jamoalarida, ayniqsa uyushgan guruhlarda tez tarqaladi, ammo yuqumliligi qizamiq va suvchechakka nisbatan past bo'ladi, ya'ni qo'zg'atuvchi bevosita nafas yo'llari ajralmalari bilan o'tadi [5, 6].",
+    "Bolalar bo'limlarida, asosan bemor bilan bir palatada yoki xonada bo'lgan bolalar kasallanadi, shuning uchun yaqin aloqa belgilovchi omil hisoblanadi. Virus yuqori nafas yo'llari shilliq qavatidan kirib, orqa va ensa limfa tugunlarida ko'payadi va qonga o'tgandan keyin kasallik belgilarini keltirib chiqaradi, shu sababli bemorni alohida palatada saqlash muhim [5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumlilik davri",
+   "content": [
+    "Infeksiya manbai qizilcha bilan kasallangan odamlar va tug'ma qizilcha sindromi bilan tug'ilgan chaqaloqlardir, ular organizmida virus 1,5-2 yoshgacha saqlanadi. Bunday go'daklar virusni bir yil va undan ko'proq ajratishi mumkin, shu sababli ular atrofidagi sezgir odamlar, ayniqsa homilador ayollar, xavf ostida bo'ladi, ular atrofdagilarga uzoq vaqt xavf tug'diradi [5, 6].",
+    "Bemor toshma chiqishidan 7 kun oldin boshlab toshmadan keyin 7 kungacha virus ajratishi mumkin, eng yuqumli davr toshma chiqayotgan paytga to'g'ri keladi. Shuning uchun bemor aniqlanganda atrofidagilar allaqachon virusga duch kelgan bo'ladi va ajratishning samarasi cheklangan bo'ladi, shuning uchun ajratish bilan birga emlash ham zarur [5, 7]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va belgisiz shakllar",
+   "content": [
+    "Yashirin davr o'rtacha 17 kun, 12 kundan 23 kungacha davom etadi. Belgilar odatda ta'sirlanishdan 2-3 hafta keyin paydo bo'ladi, virus esa organizmda 5-7 kun ichida tarqaladi, shu sababli aloqadagilarni kuzatish muddati yashirin davrning oxirgi kunigacha uzaytiriladi, bu davrning ikkinchi yarmida bemor epidemik jihatdan xavfli bo'ladi [6, 7].",
+    "Qizilchaning yaqqol va belgisiz shakllari nisbati bolalarda 1:1, kattalarda 1:2 dan 1:8 gacha. Belgisiz shaklli bemorlar ham virusni ajratadi, shu bois bemorlarni bolalar muassasasidan ajratish yagona chora sifatida yetarli samara bermaydi, yagona ishonchli himoya emlashdir, ularni aniqlash uchun laboratoriya tekshiruvi va serologik monitoring o'tkaziladi [5]."
+   ]
+  },
+  {
+   "heading": "Vertikal yuqish va tug'ma qizilcha sindromi",
+   "content": [
+    "Homilador ayol qizilcha bilan kasallansa, virus yo'ldoshga o'tib ko'payadi va homilaga yuqadi. Homiladorlikning boshida infeksiyalangan ayolda virusni homilaga o'tkazish ehtimoli 90 foizga yetadi, eng og'ir shikastlanish homiladorlikning boshida, ayniqsa birinchi trimestrda kuzatiladi. Homiladorlikdagi qizilcha tushish, o'lik tug'ilish yoki tug'ma nuqsonli bola tug'ilishiga olib kelishi mumkin [6].",
+    "Tug'ma qizilcha sindromi eshitish buzilishi, ko'z kataraktasi, tug'ma yurak nuqsonlari va rivojlanishdan orqada qolishga olib keladi, mintaqada emlanmagan ayollar ko'p bo'lsa xavf eng yuqori bo'ladi. Emlashgacha har 1000 tirik tug'ilgan chaqaloqdan 4 tasigacha shu sindrom bilan tug'ilgan, yiliga esa taxminan 100 000 chaqaloq bunday nuqson bilan dunyoga keladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va laboratoriya tasdig'i",
+   "content": [
+    "Qizilchaga gumon qilingan holat sifatida dog'li-papulyoz toshma, yuqori isitma hamda bo'yin va quloq oldi limfa tugunlarining kattalashishi yoki artrit bor har bir bemor laboratoriya tekshiruviga yuboriladi. Tug'ma qizilchaga yurak yoki ko'z nuqsonlari, eshitish buzilishi bor 11 oylikkacha chaqaloqlar hamda qizilchali onadan tug'ilgan bolalar gumon qilinadi [4].",
+    "Qon namunasi serologik tahlil uchun, siydik va burun-halqum surtmasi esa virusologik tekshiruv uchun olinadi, zardob sovutgichda +4-8 darajada saqlanadi. Qizilcha o'chog'idagi homilador ayollar tibbiy kuzatuvga olinadi, ulardan qon birinchi bemordan qon olish bilan bir vaqtda olinadi va natijaga qarab keyingi qarorlar qabul qilinadi, natijalar jurnalga yoziladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Rejali emlash",
+   "content": [
+    "Milliy emlash kalendarida qizamiq, qizilcha va epidemik parotitga qarshi uch valentli tirik vaksina (KPK) 12 oylikda va 6 yoshda yuboriladi. Qizilcha vaksinasi o'z ichiga tirik susaytirilgan shtammni oladi, bitta dozadan keyin 95 foizdan ortiq uzoq muddatli himoya shakllanadi, reaksiyalar yengil: inyeksiya joyida og'riq va qizarish, past isitma [3, 6].",
+    "Eng samarali yondashuv yosh bolalarni ikki marta emlash, o'smir qizlar va tug'ish yoshidagi ayollarni qayta emlashdan iborat, emlash qamrovi kamida 95 foiz bo'lishi kerak. Homiladorlik KPK uchun qarshi ko'rsatma hisoblanadi, qon yoki immunoglobulin yuborilgandan keyin emlash 3-6 oydan so'ng o'tkaziladi, boshqa tirik vaksinalar bilan oraliq kamida bir oy bo'ladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "O'choqda emlash va himoyasiz ayollar",
+   "content": [
+    "Qizilcha o'chog'ida muloqotda bo'lgan, avval emlanmagan va kasallanmagan shaxslar 6 oylikdan boshlab emlanadi. Epidemiologik o'choqda aloqada bo'lgan 6 oylikdan 30 yoshgacha shaxslarni emlash hamda ularni serologik tekshirish ham o'tkaziladi, shu orqali o'choqdagi himoyasiz odamlar aniqlanadi, keyingi dozalar kalendar bo'yicha davom ettiriladi, qamrov kamida 95 foiz bo'ladi [3].",
+    "Qizilcha o'chog'idagi homilador ayolda klinik belgilar bo'lmasa, qaror immunoferment tahlil natijasiga qarab qabul qilinadi: birinchi tekshiruvda qo'zg'atuvchiga qarshi antitelalar 25 XB/ml va undan yuqori bo'lsa, keyingi tibbiy kuzatuv o'tkazilmaydi. Immunoglobulin bilan shoshilinch profilaktika samarasi pastligi sababli asosiy chora hisoblanmaydi, bu holat shifokor tomonidan baholanadi [5]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va aloqadagilarni kuzatish",
+   "content": [
+    "Toshma chiqqandan keyingi 7 kun yuqumli davr hisoblanadi, shu muddatda bemor jamoadan ajratiladi va uyda alohida xonaga joylashtiriladi. Xona har kuni shamollatiladi, sochiq, idish-tovoq va gigiyena vositalari alohida saqlanadi, qo'l tegadigan yuzalar joriy dezinfeksiya qilinadi, bundan oldin yuzalar tozalanadi, bu davr tugaguncha bola jamoaga qatnamaydi [1, 7].",
+    "Tibbiyot xodimlari uchun ta'sirlanishdan keyingi 7-kundan oxirgi aloqadan keyingi 23-kungacha kunlik kuzatuv o'tkaziladi. Qizilchaga qarshi himoyasi yo'q xodim shu davrda ishdan chetlatiladi, kasallangan yoki gumon qilingan xodim toshma paydo bo'lgandan keyin 7 kun ishlamaydi, homilador xodimlar alohida e'tibor oladi, bu choralar bemorlarga yuqishning oldini olishga qaratiladi [8]."
+   ]
+  },
+  {
+   "heading": "Tibbiyot muassasalarida epidemiyaga qarshi tartib",
+   "content": [
+    "Infeksion shifoxonalarda gumon qilingan va tasdiqlangan bemorlar profil bo'yicha alohida bo'limlarda yotadi, bo'limlar bir-biridan qat'iy ajratiladi, qabul bo'limida bemorlar yakka tartibda qabul qilinadi. Xodimlar og'iz va burunni to'liq yopadigan niqobda ishlaydi, niqob 4 soatdan ortiq ishlatilmaydi, niqoblarni almashtirish uchun bo'lim katta hamshirasi javobgar bo'ladi [2].",
+    "Qizilcha bemorining kiyim-kechagi yuqish omili bo'lmagani uchun kamerali dezinfeksiyasiz qarindoshlarga topshirilishi mumkin. Isitma yoki yo'tal bilan kelgan xodim ishga qo'yilmaydi, bo'limlar orasida o'tganda xalat, qalpoq va niqob almashtiriladi, chunki kasalxonadagi homilador ayollar uchun infeksiya xavfi ayniqsa jiddiy, xodim ovqatni palata va yo'laklarda iste'mol qilmaydi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va shamollatish",
+   "content": [
+    "Qizilcha o'chog'ida bemor boshqa oila a'zolaridan alohida saqlanadi, xona har kuni shamollatiladi va quyosh nuri kirishiga sharoit yaratiladi, bemor ishlatadigan qo'l tegadigan yuzalar joriy dezinfeksiya qilinadi. Majburiy yakuniy dezinfeksiya ro'yxatida qizilcha yo'q, shu sababli asosiy ishlov bemor yotgan paytdagi joriy dezinfeksiyadir, ishlov kuni sarflangan vositalar jurnalda yoziladi [1].",
+    "Profilaktik dezinfeksiya jamoat binolari va joylashtirish vositalarida oyda bir marta o'tkaziladi, epidemik mavsumda uning davriyligi oshiriladi, ishlovdan keyin yuzalar nam mato bilan artiladi, xonalar shamollatiladi. Ta'lim tashkilotlarida faqat IV xavf sinfidagi vositalar ishlatiladi, xodimlar ishlovdan bir kun oldin ogohlantiriladi, sifat bakteriologik surtma bilan tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qizilcha havo-tomchi yo'li bilan yuqadi, bemor toshmadan 7 kun oldin va 7 kun keyin virus ajratadi, belgisiz shakllar ham ko'p uchraydi. Shu sababli ikki dozali emlash, o'smir qizlar va ayollarning immunitetini ta'minlash, o'choqdagi emlash, laboratoriya tasdig'i, homiladorlarni kuzatish va joriy dezinfeksiya birgalikda qo'llanadi, kuzatuv esa laboratoriya tasdig'iga asoslanadi [1, 3, 4, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanQvaM № 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi. Toshkent, 2017 (25.07.2017). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining buyrug'iga 6-ilova. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1892.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Rubella. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/rubella",
+  "Centers for Disease Control and Prevention. Clinical overview of rubella. Atlanta: CDC, 2025. http://origin.cdc.gov/rubella/hcp/clinical-overview/",
+  "Centers for Disease Control and Prevention. Infection control: rubella. Healthcare personnel epidemiology and control. Atlanta: CDC, 2026. https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/rubella.html"
+ ]
+}

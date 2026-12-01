@@ -1,0 +1,109 @@
+{
+ "number": 79,
+ "title": "79. Kuydirgining yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kuydirgi (sibir yarasi) Bacillus anthracis qo'zg'atadigan, o'ta xavfli yuqumli kasalliklar guruhiga kiruvchi zooantroponoz infeksiyadir. U og'ir intoksikatsiya, isitma, septitsemiya va terida o'ziga xos yara paydo bo'lishi bilan kechadi, kamdan-kam ichak va o'pka shakllarida namoyon bo'ladi. Qo'zg'atuvchi sporalari tuproqda o'nlab yillar saqlangani sababli epidemiyaga qarshi tadbirlar hayvonlar va odamlar uchun birgalikda o'tkaziladi [1, 3].",
+    "Ushbu mavzuda qo'zg'atuvchining chidamliligi, tuproq rezervuari, infeksiya manbai, yuqish mexanizmi va yo'llari, kasbiy hamda maishiy o'choqlar, epidemiologik nazorat, o'choqdagi tadbirlar, veterinariya-sanitariya choralari va dezinfeksiya ketma-ket ko'rib chiqiladi. Tadbirlar amaldagi sanitariya-epidemiologik tartib asosida yoritiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga yo'naltiriladi, xalqaro tamoyillar ham hisobga olinadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va sporalarning chidamliligi",
+   "content": [
+    "Bacillus anthracis yirik, gramm-musbat, harakatsiz tayoqcha bo'lib, spora va kapsula hosil qiladi hamda vegetativ va sporali shaklda uchraydi. Vegetativ shakl yuqori haroratga chidamsiz: 55 °C da 40 daqiqada, 60 °C da 15 daqiqada, 75 °C da 1 daqiqada va qaynatilganda darhol nobud bo'ladi, ammo quyoshning to'g'ridan-to'g'ri nuridan 8 soatgacha tirik qoladi [1].",
+    "Sporalar tashqi muhit ta'siriga o'ta chidamli: tuproqda o'nlab yillar, ayrim hisob-kitoblarda 200 yilgacha saqlanadi, qaynatilganda 60 daqiqada, 2 atmosfera bosimli avtoklavda 2 soatda o'ladi. Tarkibida 20 foiz faol xlor bo'lgan eritma, 6 foizli vodorod peroksidi va 0,5 foizli yuvish vositasi aralashmasi, 4 foizli lizofarmin va kalsiy gipoxlorid sporaga halokatli ta'sir qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tuproq rezervuari va nohush stasionar punktlar",
+   "content": [
+    "Tabiatda qo'zg'atuvchining asosiy saqlovchisi tuproq bo'lib, hayvonlar kasallikni asosan tuproqdan yuqtiradi. Saqlanish va ko'payish uchun eng qulay sharoit o'rtacha oylik harorat +17 dan +26 °C gacha, nisbiy namlik 40–80 foiz, pH 6,5–7,5 va tuproqning o'g'itlanganligi 4–6 foiz hisoblanadi. Shu sababli kuydirgi bo'yicha nohush stasionar punktlar aniqlanadi [1, 3].",
+    "Nohush stasionar punktlar ro'yxatga olinadi, pasportlashtiriladi va xaritaga tushiriladi, unda hayvon qabristoni, kuydirgidan o'lgan hayvon joyi, majburiy so'yilgan va ko'milgan joylar belgilanadi. Ularning sanitariya holati va faollashuvi doimiy nazorat qilinadi, har yili tahlil qilinadi, ular uchun besh yillik tadbirlar rejasi tuziladi va hokimliklar tomonidan tasdiqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Odam uchun asosiy manba kasallangan yoki kuydirgidan o'lgan hayvonlar, ya'ni yirik va mayda shoxli mollar, ot, tuyalar hisoblanadi. Kasallangan hayvon butun kasallik davomida qo'zg'atuvchini siydik, najas, o'pkaning qonli ajralmasi va so'lak orqali tarqatadi, o'lgan hayvonning terisi, ichki a'zolari va suyaklari ham yuqumli bo'ladi, shuning uchun ular ham nazorat qilinadi [1].",
+    "Manbalar tarkibida yirik shoxli mollar 71,3 foiz, mayda shoxli mollar 17,9 foiz, cho'chqa 9,6 foiz va ot 1,2 foizni tashkil etgan. Cho'chqadan yuqish kam uchraydi. Kasal hayvonlardan tashqari bakteriya ajratuvchilar ham manba bo'ladi. Odamdan odamga yuqish mexanizmi yo'qligi uchun bemor odam epidemiologik manba hisoblanmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Odamga kuydirgi to'rt yo'l bilan yuqadi: kontakt, alimentar, aerogen-aerozol va transmissiv. Asosiy va yetakchi yo'l kontakt bo'lib, qo'zg'atuvchi kasal hayvonni parvarishlash, so'yish, terisini shilish, go'shtini maydalash, ichak-qorin va kalla-poyasini tozalash, hayvon mahsulotlari va tuproq bilan aloqada teri jarohati orqali kiradi, shu sababli kasb va hayvon bilan aloqa so'raladi [1, 3].",
+    "Alimentar yo'l yetarli termik ishlov berilmagan kasal hayvon go'shtini iste'mol qilganda amalga oshadi. Aerogen yo'l sporalar bilan ifloslangan chang nafas olinganda, ya'ni teri, jun va soch qayta ishlanadigan yopiq korxonalarda ro'y beradi. Teri shakli ayrim hollarda qon so'ruvchi hasharotlarning chaqishi orqali, ya'ni transmissiv yo'l bilan ham yuqadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish omillari",
+   "content": [
+    "Yuqish omillariga go'sht va go'sht mahsulotlari, kalla-poya, ichak-qorin, qon, suyak, kasal hayvon ajralmalari, teri va jun kabi tashqi qoplamalar, parvarishlash anjomlari, go'sht-suyak uni, sporalar bilan ifloslangan suv, xom ashyoni qayta ishlovchi korxonalarning oqova suvi, havosi, tuprog'i va chiqindilari kiradi, ularning barchasi epidemiologik tekshiruvda hisobga olinadi [1].",
+    "Hayvon xom ashyosi qayta ishlanganda sporalar oson aerozolga o'tadi, aerozolda ular qancha ko'p bo'lsa va yopiq korxonada uzoq muddat aylanib yursa, zararlanish ehtimoli shuncha yuqori. Tuproq orqali zararlanish 2,8 foizgacha bo'lishi mumkin. Aerogen yo'l bilan zararlanish uchun qo'zg'atuvchining yuqori dozasi talab qilinadi, shu sababli korxonalarda havo tozaligi nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Kasbiy va maishiy o'choqlar",
+   "content": [
+    "Kuydirgining uch xil o'chog'i ajratiladi: kasbiy-qishloq xo'jalik, kasbiy-industrial va maishiy. Birinchi xil o'choqlarda yoz-kuz mavsumiyligi xos, qolganlarida kasallik yil bo'yi deyarli bir xil qayd etiladi. Kasallik kasbiy xarakterga ega: qassoblar, cho'ponlar va ularning oila a'zolari, teri va jun bilan ishlovchilar hamda veterinariya xodimlari kasallanadi [3].",
+    "Maishiy o'choqlar qishloq xo'jalik va uy hayvonlarini veterinariya ruxsatisiz so'yish va sotish, o'lgan hayvonlarni zararsizlantirmasdan ko'mish, kasal hayvonlarni shaxsiy gigiyenasiz parvarishlash, ularni uyda so'yish hamda veterinariya ko'rigidan o'tmagan go'sht, teri va junni ishlatish oqibatida paydo bo'ladi. Kuzatuvlarda bemorlarning 35,2 foizi go'shtni ishlov berish va ovqat tayyorlashda zararlangan [3]."
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon",
+   "content": [
+    "Zamonaviy kuydirgi 99–99,5 foiz holatda teri shaklida, taxminan 0,5 foizgacha ichak shaklida uchraydi, o'pka shakli deyarli qayd etilmaydi. Kasallik asosan 20–40 yoshdagi kishilar orasida (44,6 foiz), erkaklarda (63 foiz) uchraydi, chunki ular qishloq xo'jaligi va chorvachilik bilan band. Kasallangan hayvonlar bilan aloqa shu guruhlarni xavf ostiga qo'yadi [3].",
+    "Qo'zg'atuvchi sepsis qayd etilgan holda ham odam organizmidan tashqi muhitga kamdan-kam ajraladi. Epidemiologik kuzatuvlar odamdan odamga yuqmasligini ko'rsatadi, shu sababli epidemik jarayon hayvonlar epizootiyasi va tuproq o'choqlari bilan bog'liq. Hududiy kadastr tuziladi va epidemik hamda epizootik holat yuzasidan mas'ul tashkilotlar bilan doimiy ma'lumot almashiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va klinik shakllar",
+   "content": [
+    "Kasallikning yashirin davri bir necha soatdan 14 kungacha, o'rtacha 2–3 kun davom etadi. Teri, o'pka, ichak va orofaringeal shakllari farqlanadi, ularga xalqaro tasnifda A22.0, A22.1, A22.2 va A22.8 kodlari beriladi. Suspekt bemor zudlik bilan yuqumli kasalliklar kasalxonasiga yotqiziladi, namunalar maxsus davo boshlanishidan oldin olinadi [1, 3].",
+    "Kuydirgi gumon qilinadigan holatlar: anamnezida tasdiqlangan kasal hayvon bilan aloqa bo'lgan bemor, hayvonlarni parvarishlovchi yoki hayvon mahsulotlarini qayta ishlovchi shaxslarda kasallikning klinik belgilari paydo bo'lishi, yoki kasallikka xos klinik belgilarning yaqqol namoyon bo'lishi. Teri shaklida qoraqo'tir tushib, yara bitgach, bemor uyiga javob beriladi, septik shaklda esa bemor klinik sog'aygach javob beriladi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va xabar berish",
+   "content": [
+    "Kuydirgi bo'yicha sanitariya-epidemiologik nazorat har bir kasallanish holatini ro'yxatga olish va monitoring qilish, qo'zg'atuvchi sirkulyatsiyasini kuzatish, xavf yuqori kasbdagilarni emlash ustidan nazorat, tadbirlar samaradorligini baholash va holatni bashorat qilishni o'z ichiga oladi. Odamlar va hayvonlarda kuydirgini nazorat qilish surveillans va dezinfeksiyani birga qamrab oladi [1, 4].",
+    "Hududiy markaz klinik gumon haqida veterinariya bo'limiga xabar beradi, yuqori tashkilotlarga navbatdan tashqari maxsus xabarnoma yuboriladi. Epidemiologik tekshiruv natijasida zoonoz o'choqlari uchun 391-u shakldagi epizootologik-epidemiologik tekshiruv kartasi to'ldiriladi. Kasb bilan bog'liq kasallik aniqlansa, kasb kasalligi dalolatnomasi tuziladi, ajratilgan shtammlar respublika laboratoriyasiga yuboriladi, natijalar yuqori tashkilotlarga yetkaziladi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqdagi epidemiyaga qarshi tadbirlar",
+   "content": [
+    "Epidemiologik surishtiruv bemor to'shagida epidemiologik anamnez yig'ishdan boshlanadi: kasallik sababi, bemorning kasbi, kasal hayvon yoki xom ashyo, tuproq, em-xashak bilan aloqasi surishtiriladi. Bemor bilan birga yashovchi aloqadorlar 8 kun davomida har kuni teri qoplamasi ko'rikdan o'tkaziladi va tana harorati kuniga ikki marta o'lchanadi, shu bois tashxis tez aniqlanadi [1].",
+    "Yuqish xavfi yuqori shaxslarga shoshilinch profilaktika uchun antibakterial vositalar va kuydirgiga qarshi globulin qo'llanadi, bunda otning oqsiliga sezuvchanlik oldindan aniqlanadi. Laboratoriya tekshiruviga bemorlardan vezikula suyuqligi, karbunkul ajralmasi, balg'am, qon, najas, shuningdek hayvon xom ashyosi, tuproq, em-xashak va suv namunalari olinadi. Mutaxassislar DSENM va veterinariya bilan birgalikda tezkor reja tuzadi [1]."
+   ]
+  },
+  {
+   "heading": "Veterinariya-sanitariya tadbirlari",
+   "content": [
+    "Hayvonlar orasida kuydirgi qayd etilsa, ma'lumot zudlik bilan hududiy markazga yetkaziladi, o'choq chegarasi aniqlanadi, kasal hayvon majburiy so'yilgan joy belgilanib, uning go'shti, terisi va boshqa xom ashyosi, o'choqdan tashqariga olib ketilganlari ham topilib yo'qotiladi. Kuydirgidan o'lgan hayvon jasadi yoqiladi, o'choqda majburiy, joriy va yakuniy dezinfeksiya o'tkaziladi [1].",
+    "Nohush hududlarda qishloq xo'jalik hayvonlari reja asosida majburiy emlanadi, hayvon ko'milgan joylar temir panjara bilan o'raladi va «Kuydirgi» yozuvli ogohlantirish tabloli o'rnatiladi. Sanitariya-himoya hududida yer haydash, qazish, qurilish va yaylov barpo etish taqiqlanadi. Kuydirgidan o'lgan odam yorilmaydi, jasad maxsus yo'riqnoma asosida ko'miladi, bu cheklov uzoq muddat saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya tadbirlari",
+   "content": [
+    "Kuydirgi o'choqlarida o'choqli (yakuniy) dezinfeksiya majburiy hisoblanadi: u bemor evakuatsiya qilingach, vafotidan keyin yoki boshqa bo'limga o'tkazilgandan so'ng, yotqizilgandan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan bajariladi. Kuydirgi va sil o'choqlarida sarf me'yori boshqacha: yuzalarga ikkinchi ishlovda 2 l/m², ichki kiyimga 5 l/kg, tuproq yuzasiga 2 l/m² ishlatiladi [2].",
+    "Kasal hayvonlardan olingan xom ashyo saqlangan xona yuzalariga 30 daqiqa oraliq bilan ikki marta 5 foizli xlorli ohak, 5 foizli formaldegid, 10 foizli ishqor yoki 6 foizli vodorod peroksidi purkaladi va 2 soat saqlanadi. Kiyim va to'shak anjomlari kameraga yuboriladi, bog'lash materiallari va tozalash matolari yoqiladi, ajralmalarga xlorli preparat 1:5 nisbatda sepiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kuydirgi asosan kontakt yo'li bilan, kasal va o'lgan hayvonlar hamda ularning xom ashyosi orqali, kamroq alimentar, aerogen va transmissiv yo'llar bilan yuqadi, odamdan odamga o'tmaydi. Samarali tadbirlar nohush punktlarni nazorat qilish, hayvonlarni emlash, o'lgan hayvon jasadini yoqish, aloqadorlarni 8 kun kuzatish, shoshilinch profilaktika va yakuniy dezinfeksiyadan iborat [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2015-yil 23-yanvardagi 37-son buyrug'i. Respublikada aholi o'rtasida o'ta xavfli zooantropoz yuqumli kasalliklarga qarshi olib borilayotgan chora-tadbirlarni takomillashtirish to'g'risida (2-ilova. Aholi o'rtasida kuydirgi kasalligining oldini olish chora-tadbirlarini tashkil etish va o'tkazish to'g'risidagi yo'riqnoma). Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 536.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Saparov H.B. Kuydirgi. Toshkent, 2008. xayrullokomilov.uz/kutubxona, material ID 2351.",
+  "World Health Organization, Food and Agriculture Organization of the United Nations, World Organisation for Animal Health. Anthrax in humans and animals. 4th ed. Geneva: WHO, 2008. https://www.who.int/publications/i/item/9789241547536"
+ ]
+}

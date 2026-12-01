@@ -1,0 +1,105 @@
+{
+ "number": 60,
+ "title": "60. Sil kasalligining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sil mikobakteriyalar qo'zg'atadigan, ko'pincha o'pkani zararlaydigan surunkali yuqumli kasallik bo'lib, qo'zg'atuvchi bemor yo'talganda, aksa urganda yoki tupurganda havo orqali tarqaladi. Yuqish mexanizmi asosan havo-tomchi bo'lgani uchun epidemiyaga qarshi tadbirlar bemorni davolash va ajratish, o'choqni tekshirish, havoni zararsizlantirish hamda dezinfeksiyaga qaratiladi, shuningdek muloqotdagilar kuzatuvga olinadi [3, 4, 5].",
+    "Ushbu mavzuda qo'zg'atuvchi, infeksiya manbai, yuqish mexanizmi va moyillik, bemorlarni ro'yxatga olish, o'choqlar tasnifi, birlamchi tekshiruv, muloqotdagilarni kuzatish, dinamik nazorat, joriy va yakuniy dezinfeksiya hamda havo muhitini boshqarish ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari va xalqaro tavsiyalar birgalikda yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va tashqi muhitdagi chidamlilik",
+   "content": [
+    "Sil qo'zg'atuvchisi kislotaga chidamli mikroblarning katta guruhini birlashtiruvchi Mycobacterium avlodi vakillaridan biri. Mikobakteriyalar kislotalar, ishqorlar va bir qator dezinfeksiya vositalariga yuqori chidamlilikka ega, quyosh nuri, qaynatish va quruq issiqlik esa ularga yaxshi ta'sir ko'rsatadi. Mikobakteriyalar 80 darajada 20 daqiqa qizdirilishiga dosh beradi, shuning uchun issiqlik bilan ishlov rejimi uzoqroq bo'lishi talab etiladi [4].",
+    "Ular quritilgan balg'amda bir necha kun va oylar davomida saqlanadi, turli obyektlardan ko'tarilgan changda tirik qolishi mumkin. Qo'zg'atuvchining epidemiologik xususiyatlariga turga xos xilma-xillik, dori vositalariga chidamlilik shakllanishi, tashqi muhit va dezinfeksiyalovchi moddalarga bardoshlilik kiradi, shu sababli dezinfeksiya rejimi aniq saqlanadi va uning buzilishiga yo'l qo'yilmaydi [4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Infeksiya manbai sil kasalligining yuqumli shakllari bilan og'rigan bemorlar bo'lib, faol o'pka sili bilan kasallanganlar asosiy o'rinda turadi. Parchalanish bosqichidagi bemorlar eng xavfli, ularning 1 ml balg'amida 50 000–100 000 gacha Kox tayoqchasi bo'lishi mumkin, qo'zg'atuvchining ko'pligi va ajralish davomiyligi bemorning epidemik xavfini belgilaydi [4].",
+    "Sil infeksiyasini yuqtirgan odamlar odatda o'zini kasal sezmaydi va yuqumli emas, faqat 5–10 foizida kasallik rivojlanadi. Ba'zi bemorlarda belgilar bo'lmasa ham ular kasallikni tarqatishi mumkin, zoonoz turdagi mikobakteriyalar esa kasal sigirning xom suti va undan tayyorlangan mahsulotlar orqali yuqadi, bunday holatlarda veterinariya xizmati ham jalb etiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va moyillik",
+   "content": [
+    "Sil asosan havo-tomchi yo'li bilan yuqadi, bu yo'l barcha zararlanishlarning 90–95 foizini tashkil qiladi. Eng katta xavf bemorning yaqinida bo'lish bilan bog'liq, ayniqsa oila va xonadon ichida, havo-chang yo'li ikkinchi darajali ahamiyatga ega, dunyo aholisining taxminan chorak qismi sil bakteriyalari bilan zararlangan deb hisoblanadi [4, 5].",
+    "Aholining umumiy moyilligi bor, xavf diabet, immun tanqisligi (OIV), to'yib ovqatlanmaslik, tamaki va spirtli ichimlikni suiiste'mol qilish bilan oshadi. Chaqaloqlar, 12–16 yoshli o'smirlar va qariyalarda moyillik yuqori, 1–2, 10–11 va 30–50 yoshlarda nisbatan past bo'ladi, shu sababli bolalar xavfli guruh hisoblanadi va ular alohida e'tiborga muhtoj [4, 5]."
+   ]
+  },
+  {
+   "heading": "Bemorlarni ro'yxatga olish",
+   "content": [
+    "Faol sil kasalligi birinchi marta aniqlangan har bir bemorga 089/u-00 shaklidagi hisob shaklini to'ldirish va xabarnomani 24 soat ichida hududiy davlat sanitariya-epidemiologiya nazorati organiga yuborish talab etiladi. Tashxisni faqat vrach-ftiziatr qo'yadi, ikki lokalizatsiya bo'lsa, ikkalasi ham ko'rsatiladi, og'irroq zararlanish birinchi o'ringa qo'yiladi, tashxisni boshqa mutaxassis qo'yishi mumkin emas [3].",
+    "Mikobakteriya ajratadigan bemorlar uchun qo'shimcha 058/u shaklidagi shoshilinch xabarnoma 24 soat ichida tuman yoki shahar markaziga va bemor yashash, ishlash yoki o'qish joyidagi sil qarshi muassasaga yuboriladi. O'choqda ikki va undan ortiq guruhli kasallanish yoki o'lim holati bo'lsa, yuqori turuvchi muassasalarga xabar beriladi, ya'ni sil qarshi dispanser va sanitariya markazi birgalikda bildiradi [3]."
+   ]
+  },
+  {
+   "heading": "O'choqlar tasnifi",
+   "content": [
+    "Sil o'chog'i bemor yashaydigan, ishlaydigan yoki o'qiydigan joy hamda u yerdagi xavf ostidagi shaxslar hisoblanadi, o'choqlar basillyar va nobasillyar bo'ladi. Ular 4 guruhga bo'linadi, tasnifda qo'zg'atuvchining dori chidamliligi, bolalar, homiladorlar va OIV bilan yashovchilar mavjudligi, turar joy sharoiti va infeksion nazorat qoidalariga rioya ko'rib chiqiladi [3].",
+    "Birinchi guruh eng xavfli: unda ko'p dorilarga chidamli bemorlar yashaydi va 6 yoshgacha bolalar, homiladorlar, OIV bilan yashovchilar yoki alohida xona yo'qligi kabi og'irlashtiruvchi omil bor. Ikkinchi guruhda faqat kattalar bilan ko'p dorilarga chidamli shakl, uchinchida dori sezgir shakl, to'rtinchida nobasillyar va o'pkadan tashqari shakllar joylashadi [3]."
+   ]
+  },
+  {
+   "heading": "Birlamchi tekshiruv va tadbirlar",
+   "content": [
+    "Bemor yashash joyidagi basillyar o'choqqa ftiziatr va epidemiolog ro'yxatga olingandan keyin 3 kundan kechiktirmay boradi, yashash manzili, kasbi, oilaviy va oilaviy bo'lmagan aloqalar aniqlanadi. Epidemiologik tekshiruv kartasi to'ldiriladi, turmush sharoiti, gigiyena ko'nikmalari baholanadi va o'choqni sog'lomlashtirish rejasi ishlab chiqiladi, bunda bemorni uyda izolyatsiya qilish imkoniyati ham hal etiladi [3].",
+    "Ish yoki o'qish joyida bemor haqida xabar olingandan keyin 7 kundan kechiktirmay tekshiruv o'tkaziladi, aloqadagilar ro'yxati tuziladi, ularda flyuorografiya va sil sinamalari o'tkaziladi. Bolalar muassasalarida bemor aniqlanishidan oldingi 6 oy ichida u bilan aloqada bo'lganlar, hatto hozir ishlamayotgan yoki qatnamayotgan bo'lsa ham, kontakt hisoblanadi [3]."
+   ]
+  },
+  {
+   "heading": "Muloqotdagilarni kuzatish va profilaktika",
+   "content": [
+    "Muloqotdagilarni birlamchi tekshirish ftiziatr ko'rigi, ko'krak qafasi flyuorografiyasi, tuberkulin va boshqa sinamalarni hamda ko'rsatma bo'yicha balg'am tekshiruvini o'z ichiga oladi. Bolalar va OIV bilan yashovchilar bakteriya ajratuvchi bemor bilan aloqada bo'lganda amaldagi ko'rsatma bo'yicha profilaktik davolanadi, boshqa kontaktlar esa kuzatuv va dinamik tekshiruvda bo'ladi [3].",
+    "Faol sil bilan og'rigan onadan tug'ilgan chaqaloqqa tug'ruqxonada BCG emi qilinadi, bola kamida 8 hafta onadan to'liq ajratiladi, uyga chiqarishdan oldin atrof-muhit tekshirilib, xonalar dezinfeksiya qilinadi. Muloqotdagilar kuzatuvi bakteriya ajralishining butun davrida va bemor hisobdan chiqarilgandan keyin yana bir yil davom etadi, bu muddatda aloqadagilarning ahvoli va tekshiruv natijalari nazoratda saqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Dinamik kuzatuv va hisobdan chiqarish",
+   "content": [
+    "O'choqlarni kuzatish soni guruhga bog'liq: birinchi guruh o'choqlariga ftiziatr va hamshira oyiga kamida bir marta, epidemiolog choragiga bir marta boradi. Ikkinchi guruhda ftiziatr choragiga, hamshira oyiga, markaz mutaxassisi yarim yilga bir marta, uchinchida ftiziatr choragiga bir marta, to'rtinchida yarim yilda bir marta borishi lozim [3].",
+    "O'choq rejasi yilda kamida bir marta yangilanadi. Bolalar, o'quv, davolash muassasalari va korxonalardagi o'choqlar bakteriya ajralishi to'xtagandan 1 yil o'tgach, rejalashtirilgan tadbirlar bajarilgan bo'lsa, hisobdan chiqariladi. Kasal hayvonlar bilan bog'liq zoonoz o'choqlar yarim yilda bir marta tekshiriladi va veterinariya xizmati bilan birga kuzatiladi, kasal hayvonlar bilan aloqadagilar xo'jalik sog'lomlashtirilguncha nazoratda bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Joriy dezinfeksiya basillyar bemor aniqlangan paytdan boshlab uning atrofida o'tkaziladi. Bemor yo'tal intizomiga rioya qiladi, balg'amni shaxsiy cho'ntak tupdoniga, ya'ni zich qopqoqli shisha yoki bir martalik plastmassa idishga tupuradi, unga alohida xona, karavot, idish va gigiyena buyumlari beriladi, karavot devordan kamida 0,5 m, boshqa karavotlardan 1,5 m uzoqlikda turadi [3].",
+    "Xona har kuni ochiq eshik va derazalarda sovunli-sodali yoki dezinfeksiyalovchi eritmali mato bilan tozalanadi, bemorning idishi dezinfeksiya qilinib, so'ng oqar suvda yuviladi. Yumshoq buyumlar ho'l choyshab orqali qoqiladi va choyshab qaynatiladi, kiyim haftada bir marta bug'lanadi, yozda esa buyumlar quyoshda uzoq tutiladi, ichki kiyim alohida baklarda zararsizlantiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "Yakuniy dezinfeksiyani dezinfeksiya stansiyasi yoki sanitariya-epidemiologiya markazining dezinfeksiya bo'limi mutaxassislari bemor kasalxonaga yotqizilgan, vafot etgan yoki chiqib ketgan holatda 24 soat ichida o'tkazadi. Ish bemor uydan uzoq muddatga ketgan har bir holatda, kamida yilda bir marta, yashash joyi o'zgarganda esa ko'chishdan oldin va keyin bajariladi [3].",
+    "Yakuniy dezinfeksiya doirasida o'rin-ko'rpa, ustki kiyim va gilamlar kamerada zararsizlantiriladi, sil bemorlari buyumlari uchun bug'-havo kamerasida 80–90 darajada 30 daqiqa ishlov beriladi. Bolalar muassasalarida, tug'ruqxonalarda va statsionarlarda faol sil aniqlangan har bir holatda yakuniy dezinfeksiya o'tkaziladi, uning sifati kamida 95 foiz qamrov bilan baholanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo muhitini boshqarish va xalqaro yondashuv",
+   "content": [
+    "Sil aerogen infeksiya bo'lgani uchun uning o'chog'ida havoni zararsizlantirishning eng keng tarqalgan usuli tabiiy va sun'iy shamollatish: eshik, deraza va fortochkalar imkon qadar uzoq ochiq qoldiriladi. Bu usul joriy va yakuniy dezinfeksiyani to'ldiradi, chunki qo'zg'atuvchi havo orqali tarqaladi va xonada to'planadi, shu sababli maksimal vaqt davomida deraza va eshiklarni ochiq qoldirish tavsiya etiladi [3, 5].",
+    "Xalqaro yondashuvda sil infeksiyasi nazorati ma'muriy choralar, atrof-muhit nazorati va nafas yo'llarini himoya qilishni o'z ichiga oladi, ma'muriy choralar eng muhim bosqich hisoblanadi. Shifoxonalarda respiratorlar va yaxshi shamollatiladigan joylar muhim, profilaktik davolash esa infeksiyaning kasallikka aylanishini oldini oladi, shu sababli xavf guruhlari skrining qilinadi va davolash to'liq o'tkaziladi [5, 6, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Silda epidemiyaga qarshi tadbirlar havo-tomchi yo'lini uzishga qaratilgan: bemorni erta aniqlash va davolash, 24 soat ichida xabar berish, o'choqni guruhga ajratib tekshirish, muloqotdagilarni bir yil kuzatish, joriy va kamerali yakuniy dezinfeksiya hamda shamollatish. Ma'muriy choralar xalqaro tavsiyada ham birinchi o'rinda turadi [1, 3, 5, 7]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (6-jadval «Kiyim-kechak va ko'rpa-to'shakni bug'-havo usulida dezinfeksiya qilish normalari va rejimlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2014-yil 24-oktyabrdagi 383-son buyrug'iga 13-ilova. Sil o'choqlarida epidemiyaga qarshi tadbirlar bo'yicha yo'riqnoma (Sil bilan kurashish tadbirlarini takomillashtirish to'g'risida). Toshkent, 2014. xayrullokomilov.uz/kutubxona, material ID 475.",
+  "Mirtazaev O.M., Zueva L.P. va boshq. Epidemiologiya (17.5. Tuberkulyoz (sil)). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Tuberculosis. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+  "World Health Organization. WHO guidelines on tuberculosis infection prevention and control, 2019 update. Geneva: WHO, 2019. https://apps.who.int/iris/handle/10665/311259",
+  "Centers for Disease Control and Prevention. TB prevention in health care settings. Atlanta: CDC, 2024. https://www.cdc.gov/tb/publications/factsheets/prevention/ichcs.htm"
+ ]
+}

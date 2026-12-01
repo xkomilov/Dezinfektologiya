@@ -1,0 +1,105 @@
+{
+ "number": 70,
+ "title": "70. VGG ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli gepatit G, xalqaro amaliyotda GBV-C nomi bilan ham ataladigan, flavivirus oilasiga mansub RNK saqlovchi virus qo'zg'atadigan infeksiyadir. U gemokontakt, ya'ni qon orqali yuqadigan viruslar guruhiga yaqin turadi va B hamda C gepatiti, OIV bilan birga uchrashi ko'p kuzatiladi, shu sababli profilaktika choralari parenteral infeksiyalar tamoyiliga tayanadi [4, 5].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyati, yuqish mexanizmi, infeksiya manbai, qo'shma infeksiyalar, sun'iy, jinsiy va vertikal yo'llar, xavf guruhlari, epidemiologik nazorat, laboratoriya aniqlash, profilaktik tadbirlar hamda tibbiyot muassasalaridagi infeksion nazorat va dezinfeksiya ketma-ket ko'rib chiqiladi. Milliy sanitariya qoidalari ham hisobga olinadi, bunda har bir tadbirning amaliy ahamiyati izohlanadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va uning xususiyatlari",
+   "content": [
+    "Qo'zg'atuvchi bir zanjirli RNK tutuvchi flavivirus bo'lib, C gepatiti virusining juda yaqin qarindoshi hisoblanadi. Uning biologik xususiyatlari hali yaxshi o'rganilmagan, shu sababli tashqi muhitdagi chidamliligi haqida aniq ma'lumot yo'q va dezinfeksiya rejimlari qon orqali yuqadigan viruslarga qo'llanadigan umumiy talablar asosida tanlanadi, shuning uchun ehtiyotkorlik tamoyili qo'llanadi [4, 5].",
+    "Virus asosan limfotrop xususiyatga ega, ya'ni limfoid hujayralarda ko'payadi, B gepatiti va C gepatiti viruslariga qaraganda bu jihatdan farq qiladi. Shuning uchun u OIV bilan zararlangan bemorlarda tez-tez topiladi va ko'p yillar davomida surunkali replikatsiya bilan davom etishi mumkin, bunda yuqish yo'llari qolgan gemokontakt infeksiyalar bilan bir xil [5]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Virusli gepatit G muloqot, ya'ni gemokontakt mexanizm bilan yuqadigan infeksiya hisoblanadi. Virus bemorlar qonida va so'lagida aniqlanadi, maxsus tadqiqotlar uni urug' suyuqligida ham topgan, shu sababli yuqish biologik suyuqliklar bilan, ayniqsa qon bilan aloqada amalga oshadi, bu xususiyat uni parenteral gepatitlar bilan umumiy guruhga birlashtiradi [4].",
+    "Virus shilliq qavatlar orqali aloqada, parenteral yo'l bilan hamda vertikal yo'l bilan, xuddi OIV, B va C gepatiti singari yuqadi. Uchala yo'l ham teri va shilliq qavatning yaxlitligi buzilishi yoki qon bilan aloqa bilan bog'liq, shuning uchun epidemiyaga qarshi tadbirlar parenteral gepatitlarga qarshi choralar bilan mos tushadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumlilik davri",
+   "content": [
+    "Infeksiya manbai o'tkir va surunkali shakldagi bemorlar hamda virus tashuvchilar bo'lib, kasallik yaqqol belgilar bilan ham, belgisiz surunkali shaklda ham kechadi. Bemorlar va tashuvchilar bir necha oydan 10 yilgacha, ba'zan undan ham uzoq vaqt davomida infeksiya manbai bo'lib qolishi mumkin, belgisiz tashuvchilar ham xuddi shunday xavf tug'diradi [4].",
+    "O'tkir shakldan surunkali shaklga o'tish o'rtacha 2-9 foiz holatda kuzatiladi, aralash infeksiyali bemorlarda bu ko'proq uchraydi. Virus replikatsiyasi o'nlab yillar davom etishi mumkin, antitelalar paydo bo'lganda esa viremiya to'xtaydi va himoya hosil bo'ladi, bu himoya har doim ham umr bo'yi saqlanmaydi, shu sababli qayta infeksiya ehtimoli saqlanadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'shma infeksiyalar",
+   "content": [
+    "Virusli gepatit G ko'proq B va C gepatiti bilan birga, ya'ni aralash infeksiya shaklida, 24-37 foiz holatda uchraydi. Shu sababli B va C gepatitiga tekshiruv o'tkazilganda, uchala infeksiya uchun yuqish yo'llari bir xil bo'lgani bois birgalikdagi xavfni hisobga olish zarur, mikst shakl alohida e'tibor talab qiladi [4, 5].",
+    "OIV bilan zararlangan bemorlarda virus ko'p aniqlanadi va ularda surunkali replikatsiya xos. OIV, HCV va ushbu virusning yuqish yo'llari bir xil, shu sababli ular ko'pincha birga topiladi va statistik tahlilda xavf omillarini ajratishda ehtiyotkorlik talab etiladi, chunki immun tanqisligi bor odamlar infeksiyaga tez chalinadi [5]."
+   ]
+  },
+  {
+   "heading": "Sun'iy yuqish yo'llari",
+   "content": [
+    "Virus sun'iy yo'l bilan, ya'ni qon bilan ifloslangan va yaxshi sterilizatsiya qilinmagan tibbiy asbob-uskuna orqali ham yuqishi mumkin. Qon quyish, gemodializ, inyeksiya va boshqa parenteral muolajalar xavf manbai bo'lib, bunday xavf B va C gepatitlaridagi kabi xavfsiz bo'lmagan muolaja amaliyoti bilan bog'liq, shu jumladan yuqori xavfli guruhlarda [4, 6, 7].",
+    "Xavfsiz bo'lmagan inyeksiyalar, ya'ni igna, shprits va barmoq teshgichlarni qayta ishlatish tibbiy muassasalarda gemokontakt infeksiyalarning avj olishiga olib keladi. Shu sababli bir martalik asboblar, sterilizatsiya rejimiga rioya qilish va muolajada qo'lqop kiyish qon orqali yuqadigan barcha virusga nisbatan bir xil ahamiyatga ega, shuning uchun nazorat doimiy [4, 6, 7]."
+   ]
+  },
+  {
+   "heading": "Jinsiy, vertikal va oilaviy yo'llar",
+   "content": [
+    "Virus jinsiy yo'l bilan yuqishi mumkin, xuddi B va C gepatitlariga o'xshab. Homilador onadan tug'ilgan chaqaloqqa vertikal yo'l bilan o'tishi ham isbotlangan, shu sababli onadan bolaga yuqish ehtimoli parenteral infeksiyalar profilaktikasida hisobga olinadi, jinsiy yo'l bilan yuqish virus RNKsi urug' suyuqligida aniqlanishi bilan mos keladi [4, 5].",
+    "Virus bemor bilan bir oilada yashovchi a'zolarga ham yuqishi mumkin, bu isbotlangan. Shuning uchun shaxsiy gigiyena buyumlari, ya'ni taroq, tish cho'tkasi va sochiq alohida ishlatiladi, tasodifiy jinsiy aloqadan saqlaniladi va mikrotravmalarning oldi olinadi, ayni choralar tabiiy yo'lni to'xtatishning umumiy usuli bo'lib, mikrotravma xavfini ham kamaytiradi [4]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va xavf omillari",
+   "content": [
+    "Yuqish xavfi yuqori bo'lganlar qatoriga gemodializ bemorlari, gemofiliya bilan kasallanganlar, jigar va buyrak ko'chirib o'tkazilgan shaxslar, tez-tez qon oluvchilar va giyohvand moddalarni vena ichiga yuboruvchilar kiradi, ularga qon va qon preparatlari tez-tez quyiladi yoki ular ko'p parenteral muolaja oladi. Virus RNKsi jinsiy yo'l bilan yuqadigan guruhlarda ham tez-tez topiladi [4].",
+    "Surunkali jigar kasalliklari, jigar sirrozi va gepatotsellulyar karsinomali bemorlarda virus RNKsi ko'proq aniqlanadi va 10 yildan ortiq saqlanishi mumkin, shu sababli ular uzoq muddat manba bo'ladi. Xavf omillari qon yoki zardobning quyilgan miqdori, gemodializlar soni, giyohvandlik muddati va jinsiy sheriklar soni bilan bog'liq, erkaklar esa ayollardan 1,5-2 marta ko'p kasallanadi [4]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Virusli gepatit G bo'yicha epidemiologik nazorat hozircha ishlab chiqilmagan. Epidemik jarayonning namoyon bo'lishi to'liq o'rganilmagan: aholini serologik va immunologik tekshirish kasallik barcha hududlarda uchrashini ko'rsatgan, kasallanish darajasi esa hududlar bo'yicha turlicha bo'lishi aniqlangan, ammo aniq ko'rsatkichlar mavjud emas, shu bois kasallanish ko'rsatkichlarini ishonchli baholash imkoni cheklangan [4].",
+    "Laboratoriya va klinik tashxis yo'lga qo'yilmaganligi sababli O'zbekistonda va boshqa ko'plab mamlakatlarda bu kasallikning rasmiy statistik hisoboti yuritilmaydi. Nazorat o'rnatish uchun avval etiologiyasi aniqlanmagan virusli gepatitli bemorlar, surunkali jigar kasalligi bor bemorlar va donorlar orasida kasallikni aniqlash yo'lga qo'yilishi kerak, shundan keyingina tizimli kuzatuv joriy etiladi [4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya aniqlash",
+   "content": [
+    "Infeksiyaning ikkita serologik belgisi bor: virus RNKsi, ya'ni viremiya, PZR bilan aniqlanadi va E2 qobiq oqsiliga antitelalar IFA bilan topiladi. Bu ikkala belgi deyarli hech qachon birga uchramaydi, viremiya tugagach antitelalar paydo bo'ladi va qo'zg'atuvchidan tozalanish ro'y beradi, shuning uchun laboratoriya aniqlash ikkala markerni birga baholashni talab qiladi [5].",
+    "Qon donorlari orasida antitelalar 10-30 foizda topiladi, rivojlangan mamlakatlarda faol replikatsiya sog'lom aholining 5 foizidan kam qismida, ba'zi rivojlanayotgan mamlakatlarda esa 20 foizgacha aniqlanadi. O'zbekistonda laboratoriya va klinik tashxis yo'lga qo'yilmagani sababli tasdiqlangan holatlar ro'yxatga olinmaydi, shuning uchun aniqlash epidemiologik maqsadda yo'lga qo'yilishi kerak [4, 5]."
+   ]
+  },
+  {
+   "heading": "Profilaktik va epidemiyaga qarshi tadbirlar",
+   "content": [
+    "Virusli gepatit G bo'yicha maxsus profilaktik va epidemiyaga qarshi tadbirlar hozircha ishlab chiqilmagan, vaksina mavjud emas. Shu sababli qon orqali yuqadigan barcha infeksiyalarga qarshi qo'llanadigan choralar, ya'ni sun'iy va tabiiy yo'llarni to'xtatish tadbirlari qo'llanadi, parenteral gepatitlar tajribasi esa uch yo'nalishga tayanadi: oiladagi gigiyena, maishiy xizmat asboblari va tibbiyot muassasalari [3, 4].",
+    "Sun'iy yo'lni to'xtatish uchun bir martalik tibbiy asboblar ishlatiladi, asboblar sifatli dezinfeksiya va sterilizatsiya qilinadi, muolajada qo'lqop kiyiladi, dezinfeksiya vositalaridan oqilona foydalaniladi, xavfsiz usullar qo'llanadi va qo'l hamda barmoq tozaligiga qat'iy rioya etiladi. Tabiiy yo'l esa shaxsiy gigiyena bilan cheklanadi, maishiy xizmat joylarida asboblar soni mijozlar soniga mos bo'lishi kerak [3, 4]."
+   ]
+  },
+  {
+   "heading": "Tibbiyot muassasalarida infeksion nazorat va dezinfeksiya",
+   "content": [
+    "Muassasalarda har bir bemor gemokontakt infeksiyalarning, jumladan B va C gepatiti hamda OIV ning potensial manbai deb qaraladi. Barcha qon namunalari xavfli hisoblanadi, ish stollari kun oxirida, qon tushganda esa darhol dezinfeksiya qilinadi, xodimning qo'llari qon bilan ifloslansa antiseptik tampon bilan, so'ngra sovun va suv bilan tozalanadi [2].",
+    "Tibbiy asboblar patogen mikroorganizmlar, jumladan parenteral gepatit va OIV qo'zg'atuvchilari, yo'qotilishi uchun har bir bemordan keyin dezinfeksiya qilinadi, so'ngra tozalanadi va sterilizatsiya qilinadi. Dezinfeksiya vositasi III-IV xavf sinfidan tanlanadi, ishlovdan keyin yuzalar nam mato bilan artiladi, xonalar shamollatiladi, bu talab bir martalik va ko'p martalik barcha asboblarga taalluqli [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusli gepatit G qon, jinsiy va vertikal yo'llar orqali yuqadi, B va C gepatiti hamda OIV bilan birga uchraydi, uning uchun maxsus epidemiologik nazorat va maxsus profilaktika hozircha ishlab chiqilmagan. Shu sababli xavfsiz inyeksiya, sterilizatsiya, shaxsiy gigiyena va gemokontakt infeksiyalar uchun umumiy ehtiyot choralari qo'llanadi [2, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2018-yil 27-avgustdagi 542-son buyrug'iga 1-ilova. Virusli gepatitlar epidemiologiyasi, profilaktik va epidemiyaga qarshi tadbirlarni tashkil etish. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "Stoll M. GBV-C infeksiyasi. In: Hoffmann C., Rockstroh J.K. (tahr.). VICh 2014/2015 (rus tilidagi nashr), 23-bob. 2014. xayrullokomilov.uz/kutubxona, material ID 1449.",
+  "World Health Organization. Hepatitis C. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+  "Centers for Disease Control and Prevention. Viral hepatitis exposure risk among health care providers. Atlanta: CDC, 2026. https://www.cdc.gov/hepatitis/hcp/populations-settings/health-care-providers.html"
+ ]
+}

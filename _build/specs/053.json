@@ -1,0 +1,109 @@
+{
+ "number": 53,
+ "title": "53. Protozoyli ichak infeksiyalarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichak protozoozlariga lyamblioz, amyobiaz, balantidioz va kriptosporidioz kiradi, ularning qo'zg'atuvchilari najas bilan ajraladigan sista yoki oosistalar orqali yuqadi. Yuqish najas-og'iz mexanizmiga asoslangan, shu sababli epidemiyaga qarshi tadbirlar shaxsiy gigiyena, suv va oziq-ovqat xavfsizligi hamda najas va ajralmalarni zararsizlantirishga qaratiladi, bemor va tashuvchilarni erta aniqlash ham muhim hisoblanadi [2, 3, 4].",
+    "Ushbu mavzuda yuqish omillari, qo'zg'atuvchilarning tashqi muhitdagi chidamliligi, infeksiya manbalari, bemorlar va tashuvchilarni aniqlash, epidemiologik nazorat, dezinfeksiya tartibi, suv va basseynlardagi tadbirlar hamda dispanser kuzatuvi ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari birinchi o'rinda turadi, xalqaro tavsiyalar esa suv xavfsizligi masalalarini to'ldiradi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va omillari",
+   "content": [
+    "Lyamblioz qo'zg'atuvchisini yuqtirish omillari sista bilan ifloslangan qo'llar, suv va oziq-ovqat mahsulotlari hisoblanadi, yuqish mexanizmi najas-og'iz. Pashsha, suvarak va go'ng qo'ng'izlari ham sistalarni tarqatishda katta ahamiyatga ega, lyamblioz avj olishi suv yo'li, jumladan ifloslangan basseyn, ochiq suv havzalari va vodoprovod suvining zararlanishi bilan bog'liq, shu sababli suv nazorati muhim [2].",
+    "Amyobiaz sistalar bilan ifloslangan suv va oziq-ovqat orqali og'iz-najas yo'li bilan yuqadi. Kriptosporidioz va balantidiozda ham asosiy omil najas bilan ifloslangan suv, sut va ovqat, balantidioz qo'zg'atuvchisi esa ko'pincha cho'chqa bilan aloqada bo'lgan odamlarga o'tadi, shu sababli hayvon va inson ajralmalari nazoratda saqlanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchilarning tashqi muhitdagi chidamliligi",
+   "content": [
+    "Lyamblia sistalari namlik yetarli bo'lganda 66 kungacha, suyuq axlatda 3 haftagacha, ichimlik va quduq suvida 1–3 oy yashaydi. Ular qaynatilganda bir zumda, 55 darajada 5 daqiqadan keyin nobud bo'ladi, havoda quritilganda 24 soat ichida o'ladi, ultrabinafsha nur kamida 40 mJ/sm² miqdorda halok qiladi, shuning uchun nurlanish va issiqlik ishonchli usullardir [2].",
+    "Lyamblia xlorga chidamli, suvni zararsizlantirish uchun tavsiya etilgan xlor miqdori ularga samarasiz, 1 mg/l konsentratsiyada ular 72 soatdan keyin o'ladi. Balantidiy sistalari tashqi muhitda 3–4 hafta tirik qoladi, kriptosporidiy oosistalari esa xlorga o'ta chidamli, ultrabinafsha nur va ozon samarali, suvda 20 darajada bir oydan ortiq saqlanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va ajralish davri",
+   "content": [
+    "Lyamblioz manbai asosan odam, shuningdek hayvonlar, davolanmagan tashuvchilar esa katta xavf tug'diradi. Sistalarning ajralishi zararlangandan keyin o'rtacha 9–12-kuni boshlanadi va oylab davom etadi, to'lqinsimon uzilishlar bilan kechadi, 1 g najasda 20 mln gacha sista bo'lishi mumkin, zararlanish dozasi esa 10–100 sistani tashkil qiladi, ya'ni juda kam miqdor ham kasallik chaqiradi [2].",
+    "Amyobiaz manbai bemor yoki tashuvchi bo'lib, 1 g najasda 6 mln gacha sista bo'ladi, yashirin davr 1 haftadan 3 oygacha, ko'pincha 3–6 hafta davom etadi. Balantidiozda manba cho'chqa, ba'zan odam, yashirin davr odatda 10–15 kun, 5 kundan 30 kungacha o'zgaradi, kasallik asosan sporadik holda uchraydi, lekin zararlanish darajasi yuqori bo'lishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Moyillik va xavf guruhlari",
+   "content": [
+    "Lyamblioz barcha yoshdagilarda uchraydi, lekin 9 yoshgacha bolalarda kattalarga qaraganda 2–3 baravar ko'p kuzatiladi va bolalarda zararlanish 15–20 foizni tashkil qiladi. Shaxsiy gigiyena ko'nikmasi yo'q shaxslar, ruhiy kasallar, assenizatorlar va hayvonot bog'i xodimlari yuqori xavf guruhiga kiradi, mavsumiylik bahor (aprel–may) va yozda kuzatiladi, bu davrda bolalar jamoalarida nazorat kuchaytiriladi [2].",
+    "Amyobiazda mikroskopiyada Entamoeba histolytica dan farqlab bo'lmaydigan, odam uchun patogen bo'lmagan E. dispar topilishi aholidagi zararlanish yuqori, kasallanish esa past bo'lishini tushuntiradi. Amyobiaz yoz-kuz oylarida, asosan o'rta yoshlilarda uchraydi, endemik mamlakatlarga borganlarda xavf ortadi, amyobiaz bilan og'riganlarning yarmi endemik mamlakatlarga borgandan keyin bir yarim yil ichida kasallanadi, shu sababli safardan qaytganlar ham kuzatuvga olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Bemor va tashuvchilarni aniqlash",
+   "content": [
+    "Lyamblioz bemorlari va tashuvchilari mulkchilik shaklidan qat'i nazar barcha davolash muassasalari tomonidan ishga kirishda, davriy tekshiruvda, epidemiologik ko'rsatma bo'yicha va muloqotdagilarni kuzatishda aniqlanadi. Har bir holat qayd etiladi va hududiy sanitariya-epidemiologiya markaziga belgilangan shaklda, xususiy muassasalar ham, xabar beradi, bu hisobning to'liqligini ta'minlaydi va keyingi tahlil uchun asos bo'ladi [2].",
+    "Maktabgacha ta'lim muassasalari bolalari va 1–4-sinf o'quvchilari yilda bir marta, xodimlar ishga kirishda va yiliga bir marta, yopiq muassasalarga kirishda va yilda bir marta tekshiriladi. Tanlab tekshirishda kontingentning kamida 5 foizi laboratoriya usulida o'rganiladi, tekshiruv ko'rsatmalari orasida noma'lum diareya va surunkali ichak kasalliklari bor [2]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Epidemiologik nazorat kasallanishni doimiy kuzatish, aholi kasallanishi va tashqi muhitga sistalar ajralishini nazorat qilish, birlamchi axborot yig'ish, epidemiologik tashxis hamda operativ va retrospektiv tahlilni o'z ichiga oladi. Retrospektiv tahlil kamida oxirgi 5 yilni qamrab oladi, uning asosida kasallanish dinamikasi va xavf hududlari aniqlanadi [2, 3].",
+    "Epidemiyaga qarshi tadbirlar hududdagi vaziyatga qarab rejadan tashqari o'tkaziladi, ularni davolash-profilaktika muassasalari tibbiyot xodimlari sanitariya-epidemiologiya markazi mutaxassislari nazorati ostida tashkil etadi. O'choqli tekshiruv o'choq chegarasini, infeksiya manbaini va yuqish yo'llarini aniqlaydi, ommaviy kasallanishda parazitolog, epidemiolog, pediatr va infeksionist jalb etiladi, bu o'choqni to'liq o'rganish imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Bemorlarni davolash va ishdan chetlatish",
+   "content": [
+    "Lyamblioz bilan og'rigan bemorlar va tashuvchilar to'liq davolanish kursini o'tgunga va qayta nazorat laboratoriya tekshiruvidan so'ng ishga qo'yiladi. Tashuvchilik aniqlangan alohida kasb egalari davolanish va nazorat tekshiruvi davrida kasallik tarqalishiga aloqador bo'lmagan ishga vaqtincha o'tkaziladi, chunki davolanmagan tashuvchi sistalarni muhitga ajratib, jamoani zararlashi mumkin [2].",
+    "Amyobiaz bilan og'rigan bemorlar to'liq sog'ayguncha va najasda qo'zg'atuvchi yo'qolguncha ajratiladi, kasalxonaga yotqiziladi va davolanadi. Sog'lom tashuvchilar ham davolanadi, ommaviy ovqatlanish korxonalariga ishga qo'yilmaydi, balantidiy tashuvchilariga ham shunday cheklov qo'llanadi, kriptosporidiozda esa umumiy gigiyena qoidalariga qat'iy rioya etiladi, chunki bemor najasida oosistalar juda ko'p miqdorda bo'ladi va ular ichak infeksiyalaridagi tadbirlar bilan zararsizlantiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Joriy va yakuniy dezinfeksiya",
+   "content": [
+    "Amyobiaz bemorining najasi 5 foizli lizol eritmasi bilan zararsizlantiriladi, ichki kiyimi 3 foizli lizol eritmasida ivitiladi. Lyamblia sistalarining xlorga chidamliligi sababli dezinfeksiya va profilaktik tadbirlarda yuvish-dezinfeksiyalovchi moddalar va ultrabinafsha nurlanishdan foydalanish maqsadga muvofiq hisoblanadi, chunki oddiy xlor eritmalari bu qo'zg'atuvchilarga yetarli ta'sir qilmaydi va ularning yashovchanligini saqlab qoladi [1, 2].",
+    "O'tkir ichak infeksiyalari o'choqlarida yakuniy dezinfeksiya bemor evakuatsiya qilingach, vafot etgach yoki boshqa bo'limga o'tkazilgach amalga oshiriladi, ish 24 soat ichida va kamida 95 foiz qamrov bilan bajariladi. Kamerali dezinfeksiyada ichak va tomchi infeksiyalarida kiyim-kechak va ko'rpa-to'shak 80–90 darajada ishlanadi, xona jihozlari esa dezinfeksiyalovchi eritma bilan artiladi va shamollatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Suv va basseynlarda tadbirlar",
+   "content": [
+    "Ichak protozoozlari va gelmintozlarning suv orqali tarqalishini oldini olish uchun tozalashning barcha bosqichlari bajariladi, ichimlik suvi sifati nazorat qilinadi va suv tozalash inshootlarida ishlab chiqarish nazorati yuritiladi. Suv obyektlarini oqova suv va chorva chiqindilari bilan ifloslanishdan himoya qilish zarur, chunki ifloslangan suv protozoozlar tarqalishining asosiy omillaridan biridir [3].",
+    "Markazlashmagan suv havzalarida suvni qaynatish, filtrlash va dezinfeksiya moslamalaridan foydalanish mumkin. Kriptosporidiozda suzish basseynlari va suv tozalash inshootlarida epidemiyaga qarshi tadbirlarga alohida e'tibor beriladi, kommunal suv tarmoqlarida filtrlar yaxshi samara beradi, qaynatilmagan suv va sut ichilmaydi, shu sababli ichimlik rejimiga qat'iy rioya qilish talab etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bolalar muassasalari va hayvonlar bilan aloqa",
+   "content": [
+    "Bolalar muassasalarida ichak protozoozi bilan og'rigan bemorlar aniqlanganda zarur dezinfeksiya va sanitariya choralari o'tkaziladi, joriy va yakuniy dezinfeksiya tibbiyot xodimlari nazoratida bajariladi. Xodimlar va bolalarning shaxsiy gigiyenasiga qaratilgan o'qitish hududiy sanitariya-epidemiologiya markazi bilan kelishilgan dasturlar asosida olib boriladi, shuningdek tekshiruv natijalari va oiladagi muloqotdagilar ro'yxati hisobga olinadi [3].",
+    "Balantidiozda ochiq suv havzalari, yashash joylari va hududlarni cho'chqa axlati bilan ifloslanishdan saqlash, cho'chqalarni parvarishlashda gigiyena qoidalariga rioya etish talab qilinadi. Kimyoviy profilaktika o'tkazilmaydi, maxsus profilaktika ishlab chiqilmagan, umumiy tadbirlar shigellyozdagi kabi bajariladi, ya'ni shaxsiy gigiyena, oziq-ovqat va suv xavfsizligi hamda ajralmalarni nazorat qilish asosiy o'rinda turadi, shu bois balantidiy tashuvchilari ommaviy ovqatlanishga qo'yilmaydi [2]."
+   ]
+  },
+  {
+   "heading": "Dispanser kuzatuvi",
+   "content": [
+    "Lyamblioz va amyobiazda dispanser kuzatuvi kamida 12 oy davom etadi, tibbiy ko'rik va laboratoriya tekshiruvi chorakda bir marta, shuningdek ichak faoliyati buzilganda o'tkaziladi. Ovqatlanish va suv ta'minoti xodimlari tashuvchi bo'lsa, to'liq davolangunga qadar dispanser hisobida turadi, shu davrda ularning ahvoli va laboratoriya natijalari muntazam kuzatiladi, davolanish to'liqligi nazorat qilinadi [2].",
+    "Balantidioz bilan og'rib o'tganlar 1 yil kuzatiladi, koprologik qayta tekshiruv 4–6 oy oralig'ida o'tkaziladi. Kriptosporidiozdan keyin kamida 2 oy kuzatuv o'rnatiladi, 2–3 haftadan keyin 14–20 kun oralig'ida koprologik tekshiruv ikki marta takrorlanadi, bu takroriy tekshiruv bemorning to'liq sog'ayganini laboratoriya orqali isbotlashga xizmat qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Lyamblia va kriptosporidiy najas-og'iz yo'li bilan yuqadi, bolalar yosh jihatdan ko'proq zararlanadi, shaxsiy gigiyena past bo'lgan bolalar bog'chalari va kam ta'minlangan jamoalarda yuqish tez-tez uchraydi. Kriptosporidiozning samarali davosi ham, vaksinasi ham yo'q, shu sababli profilaktika suv va gigiyena choralariga tayanadi, kasallik bolalarda va immuniteti past kishilarda og'ir kechadi [4].",
+    "Suv xavfsizligi rejasi doirasida manbalarni inson va hayvon najasidan himoya qilish, yetarli tozalash va taqsimlash tarmog'ini muhofaza qilish zarur. Kriptosporidiy oosistalari xlorga o'ta chidamli, ultrabinafsha nur va ozon samarali, E. coli yo'qligi ularning yo'qligini isbotlamaydi, shuning uchun filtratsiya muhim to'siq bo'ladi va suvni tayyorlashda mexanik tozalash bosqichini kuchaytirish talab qilinadi [4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichak protozoozlarida epidemiyaga qarshi tadbirlar najas-og'iz mexanizmini uzishga qaratiladi: bemor va tashuvchilarni aniqlash va davolash, najasni zararsizlantirish, xlorga chidamli sistalar uchun yuvish-dezinfeksiya va ultrabinafsha nurlanish, suv va basseynlar nazorati hamda kamida 12 oylik dispanser kuzatuvi, bular birgalikda ichak protozoozlarining tarqalishini to'xtatadi va qayta zararlanishni kamaytiradi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 5-ilova. Aholi o'rtasida ichak protozooz kasalliklarining oldini olish va epidemiyaga qarshi chora-tadbirlar to'g'risida yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1520.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 121-son buyrug'iga 7-ilova. Parazitar kasalliklarning epidemiologik nazorati to'g'risida yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1522.",
+  "World Health Organization. Guidelines for drinking-water quality: fourth edition incorporating the first, second and third addenda (chapter 11, microbial fact sheets: Cryptosporidium, Giardia duodenalis). Geneva: WHO, 2026. https://www.who.int/publications/i/item/9789240121225"
+ ]
+}

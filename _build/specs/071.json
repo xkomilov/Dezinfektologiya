@@ -1,0 +1,116 @@
+{
+ "number": 71,
+ "title": "71. VGD yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli gepatit D (VGD) delta virusi qo'zg'atadigan va faqat B gepatiti virusi mavjud bo'lgandagina rivojlanadigan jigar infeksiyasidir. U virusli gepatitlar ichida eng og'ir kechishi bilan ajralib turadi, shu sababli yuqish yo'llarini to'g'ri aniqlash va ularni uzish epidemiyaga qarshi tadbirlarning asosini tashkil etadi, ayniqsa surunkali shaklda jigar zararlanishi tez rivojlanishi sababli [1, 4].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyati, yuqish mexanizmi va yo'llari, xavf guruhlari, epidemiologik nazorat, o'choqdagi tadbirlar, tibbiy muassasalardagi himoya choralari hamda emlash masalalari ketma-ket ko'rib chiqiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga yo'naltirilgan holda, amaldagi tartib asosida bayon etiladi, shuningdek ularning amaliy ahamiyati va qo'llanish doirasi aniqlashtiriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchining xususiyati",
+   "content": [
+    "Delta virusi nuqsonli, RNK saqlovchi zarracha bo'lib, o'z qobig'ini B gepatiti virusining yuza antigeni HBsAg dan oladi. Virion shar shaklida, diametri 35–37 nm. Ko'payish va yuqish uchun B gepatiti virusiga to'liq muhtoj bo'lgani sababli, delta infeksiyasi yakka holda, B gepatitisiz hech qachon uchramaydi, ya'ni mustaqil holda ko'paya olmaydi [1].",
+    "Bu bog'liqlik epidemik jarayonni belgilaydi: VGD faqat HBsAg ijobiy shaxslarda yoki B gepatitiga hali chalinmagan odamlarda B gepatiti bilan birga rivojlanadi. Delta virusining tarqalishi B gepatiti tarqalgan hududlardagi holatni takrorlaydi, ammo bu moslik mutlaq emas va hududlar o'rtasida farq qiladi, shu sababli delta infeksiyasining tarqalishi alohida baholanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Infeksiya manbai o'tkir va surunkali VGD bilan og'rigan bemorlar, virus tashuvchilar hamda anti-HDV aniqlanadigan shaxslardir. Anti-HDV bor odamlarning qonida HDV RNK sini ham topish mumkin, shuning uchun ular yuqumli hisoblanadi. Surunkali shakli rivojlangan bemorlar umr bo'yi infeksiya manbai bo'lib qoladi, ularning har biri epidemiologik tekshiruvda alohida hisobga olinadi [1].",
+    "Bemor qoni klinik belgilar boshlanishidan oldin eng yuqumli bo'ladi, kasallik boshlangach viremiya keskin kamayadi, ammo surunkali gepatitli bemorlar yuqumliligicha qoladi. Yashirin manbalarni erta aniqlash uchun HBsAg tashuvchilari anti-HDV ga tekshiriladi, antitelo ijobiy bo'lsa HDV RNK aniqlanadi, shu sababli bemor bilan aloqada bo'lganlarning qon bilan bog'liq muolajalari alohida surishtiriladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "VGD ning yuqish mexanizmi B gepatitiniki bilan bir xil bo'lib, qon orqali amalga oshadigan parenteral mexanizmga kiradi. Qo'zg'atuvchi teri yoki shilliq qavat butunligi buzilganda, zararlangan qon va boshqa biologik suyuqliklar bilan to'qnashuv natijasida organizmga tushadi. Qon va yara suyuqligi eng xavfli omil hisoblanadi [1, 4].",
+    "Yuqish omillari qon, qon preparatlari, kontaminatsiyalangan asbob-uskunalar, shpritslar va ignalar hamda qon bilan ifloslanishi mumkin bo'lgan shaxsiy gigiyena buyumlaridir. Shu sababli epidemiyaga qarshi tadbirlarning asosiy yo'nalishi qon bilan aloqani to'sishga, asbobni zararsizlantirishga va aloqadorlarni nazorat qilishga qaratiladi, bunda har bir ehtimoliy yuqish holati alohida epidemiologik tahlil qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yuqish yo'llari",
+   "content": [
+    "Tabiiy yo'llarga jinsiy, vertikal va maishiy yo'llar kiradi. Delta infeksiyasida jinsiy yo'l bilan va onadan bolaga yuqish B gepatitiga nisbatan kamroq kuzatiladi: er-xotinlarning bir vaqtda zararlanishi kam uchraydi, HBsAg ijobiy onalardan tug'ilgan chaqaloqlarda VGD kamdan-kam topiladi. Ammo bunday yuqish yo'llari to'liq istisno etilmagani uchun aloqadorlar baribir tekshiriladi [1, 4].",
+    "Bolalar ko'p oilalarda sochiq, tish cho'tkasi va ustara kabi qon bilan ifloslanishi mumkin bo'lgan buyumlar orqali maishiy yuqish ehtimoli saqlanadi. Shu sababli oilaviy o'choqda bemor boshqa oila a'zolaridan ajratiladi, uning sochig'i, yuvinish vositalari va boshqa gigiyenik buyumlari alohida saqlanadi, bunda xonaning shamollatilishi ham nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sun'iy yuqish yo'llari",
+   "content": [
+    "Sun'iy yo'llar tibbiy muassasada nosteril yoki kontaminatsiyalangan asbob, ko'p dozali flakon, tekshirilmagan qon va uning komponentlarini quyish hamda ifloslangan qo'llar orqali amalga oshadi. Dializ, jarrohlik, stomatologiya va akusherlik-ginekologiya bo'limlarida invaziv aralashuvlar ko'p o'tkazilgani sababli bu xavf yuqori bo'ladi, bu bemorlar o'rtasida tarqalish xavfini keskin oshiradi [1, 3].",
+    "Tibbiy muassasadan tashqarida yuqish in'ektsion giyohvand vositalarni iste'mol qiluvchilar orasida, shuningdek tatuirovka, pirsing, ritual marosimlar, soch olish va manikyur kabi umumiy asbob ishlatiladigan muolajalarda ro'y beradi. Bunday guruhlardagi avj olish holatlarini to'liq epidemiologik o'rganish murakkab bo'lib qoladi, shuning uchun ularda yuqish yo'llarini aniqlash alohida yondashuvni talab qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Koinfeksiya va superinfeksiya",
+   "content": [
+    "VGD ikki shaklda boshlanadi: B gepatiti bilan bir vaqtda zararlanish (koinfeksiya) va surunkali B gepatitiga ega shaxsning delta virusini qo'shimcha yuqtirishi (superinfeksiya). Koinfeksiyada kasallik, odatda, to'liq tuzaladi, o'tkir gepatitning besh foizidan kami surunkali shaklga o'tadi, belgilar zararlanishdan 3–7 hafta o'tgach paydo bo'ladi, ammo og'ir kechish holatlari kamdan-kam uchraydi [4].",
+    "Superinfeksiya surunkali B gepatitini og'irlashtiradi: 70–90 foiz shaxsda jarayon tezlashadi, sirroz va gepatotsellulyar karsinoma xavfi ortadi. Bunday bemorlar uzoq yillar infeksiya manbai bo'lib qoladi, shu sababli ularni aniqlash va dispanser kuzatuvida saqlash epidemiologik jihatdan ham ahamiyatga ega, bu bemorlar jamiyatda yashirin xavf manbai sifatida qoladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Tarqalish va epidemik jarayon",
+   "content": [
+    "Delta infeksiyasi dunyoda keng tarqalgan: surunkali B gepatiti bilan yashovchilarning taxminan 5 foizi, ya'ni 12 millionga yaqin kishi VGD bilan zararlangan. Yuqori tarqalgan hududlar orasida Mongoliya, Moldova hamda G'arbiy va Markaziy Afrika davlatlari bor, ularda VGD jigar kasalliklarining ancha qismini tashkil etadi, ayniqsa B gepatiti keng tarqalgan joylarda [4].",
+    "O'tkir gepatitlarda delta virusiga antitelo 2–7 foiz, surunkali gepatitlarda 9–50 foiz bemorda topiladi. Jarayon yakka holatlar va avj olish ko'rinishida kechadi. O'zbekistonda VGD genotiplari o'rganilmagan, shu sababli mahalliy genotip taqsimoti haqida aniq ma'lumot yo'q va tahlil cheklangan, bu ko'rsatkichlar hududlarda va bemorlar guruhlarida katta farq qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Delta infeksiyasi xavfi B gepatiti tashuvchilarida va emlanmagan, sezuvchan shaxslarda yuqori. Qo'shimcha xavf guruhlariga gemodializ oluvchilar, in'ektsion giyohvand iste'molchilari, C gepatiti yoki OIV bilan yashovchilar, ko'p jinsiy sherikli shaxslar va ayrim mahalliy aholi guruhlari kiradi. Shu sababli skrining va emlash birinchi navbatda ana shu guruhlarga yo'naltiriladi [4].",
+    "Qon xizmati, gemodializ, yurak-qon tomir va o'pka jarrohligi, gematologiya bo'limlari xodimlari, jarrohlar va stomatologlar ishda qon bilan aloqada bo'lgani uchun alohida e'tibor talab qiladi. Yuqori xavfli guruhlar B va C gepatiti markerlariga yiliga kamida bir marta to'liq qamrab olingan holda tekshiriladi, xodimlarning emlanish holati ham nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va hisobga olish",
+   "content": [
+    "Har bir virusli gepatit holati hududiy markazda ro'yxatga olinadi, taxmin qilingan yuqish omili va zararlanish joyi yoziladi. Maishiy yoki jinsiy yo'l gumon qilinsa, taxminiy manba shaxsi va uning HBsAg holati ham yoziladi. Axborot har oyning 5-sanasigacha respublika markaziga elektron pochta orqali yuboriladi, shuningdek tibbiy manipulyatsiya turi ko'rsatiladi [1].",
+    "Tibbiyot muassasasida infeksiyalanish holatlari har chorakda komissiyada ko'rib chiqiladi, unda epidemiolog, dezinfeksiya va nazorat bo'limlari rahbarlari hamda bosh infeksionist ishtirok etadi. Natija yozma qaror bilan rasmiylashtiriladi, muassasa rahbarlari parenteral gepatit profilaktikasi uchun shaxsan javob beradi. Shu tariqa har bir ichki infeksiyalanish holati tahlil qilinib, qayta takrorlanmasligi uchun choralar belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqdagi tadbirlar va kuzatuv",
+   "content": [
+    "O'tkir B gepatiti o'choqlarida bemor bilan yaqin aloqada bo'lganlar bemor kasalxonaga yotqizilgan paytdan boshlab 6 oy tibbiy kuzatuvda bo'ladi, shifokor ko'rigi ikki oyda bir marta o'tkaziladi. Birinchi tashrifda ALT faolligi va HBsAg aniqlanadi. VGD shu yo'llar bilan yuqgani uchun bu tadbirlar uning tarqalishini ham cheklaydi [1].",
+    "Surunkali o'choqlardagi aloqadorlar o'choq aniqlangan paytda va keyin kamida yiliga bir marta HBsAg hamda anti-HCV ga tekshiriladi. HBsAg ijobiy chiqqan shaxs chuqurlashtirilgan klinik-laboratoriya tekshiruviga va jigar ultratovush tekshiruviga yuboriladi. Kuzatuv natijalari aloqadorning ambulator kartasiga kiritiladi. Tekshiruv davriyligi o'choqning o'tkir yoki surunkali ekaniga qarab belgilanadi va doimiy nazoratda saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Maishiy va dezinfeksiya choralari",
+   "content": [
+    "Uy o'chog'ida bemor oila a'zolaridan ajratiladi, uning sochig'i, yuvinish vositalari va boshqa gigiyenik buyumlari alohida saqlanadi. Bemor yotgan xonada qo'l tegadigan barcha yuzalarda joriy dezinfeksiya o'tkaziladi, yuzalar avval tozalanadi, xona har kuni shamollatilib, quyosh nuri kirishiga sharoit yaratiladi, bu choralar uy-joylarda ham, ko'p kvartirali uylarda ham bir xil qo'llanadi [2].",
+    "Bemorning shaxsiy buyumlari, to'shak anjomlari va kiyimlari kamerali dezinfeksiya qilinadigan kasalliklar qatoriga virusli gepatit ham kiradi. Kamerali ishlov bug'li, issiq havoli, bug'-formalinli yoki gazli usulda o'tkaziladi, usul buyumning materialiga qarab tanlanadi va buyumlar kameraga yuklashdan oldin saralanadi. Kamerali dezinfeksiya katta gabaritli statsionar kameralarda yoki avtotirkamaga o'rnatilgan ko'chma kameralarda o'tkaziladi [2]."
+   ]
+  },
+  {
+   "heading": "Tibbiy muassasalardagi himoya choralari",
+   "content": [
+    "Har bir bemor gemokontakt infeksiyalar, jumladan B va C gepatitlari hamda OIV manbai bo'lishi mumkin deb qaraladi va profilaktika shu asosda quriladi. Qon bilan ifloslangan asbob sterilizatsiyadan oldin tozalanadi va keyin sterilizatsiya qilinadi, xodimlar mikrotravma va qon sachrashi holatlarini hisobga olib boradi, ularning hammasi qat'iy hisobda yuritiladi [1, 3].",
+    "Gemodializ, yurak-qon tomir va o'pka jarrohligi, gematologiya bo'limlariga yotadigan bemorlar statsionarga qabul qilinishdan oldin HBsAg va anti-HCV ga tekshiriladi. Qon va uning komponentlarida HBsAg ga skrining posttransfuzion delta infeksiyasi xavfini kamaytiradi, ammo uni to'liq bartaraf etmaydi. Surunkali kasalliklar, jigar kasalliklari, narkologik va teri-tanosil bemorlari ham shu tekshiruvlarga kiritiladi [1]."
+   ]
+  },
+  {
+   "heading": "Emlash va immunoprofilaktika",
+   "content": [
+    "VGD ning oldini B gepatitiga qarshi emlash oladi: emlashdan yoki ilgari o'tkazilgan infeksiyadan hosil bo'lgan anti-HBs shaxsni delta infeksiyasidan himoya qiladi. Emlash allaqachon B gepatiti virusi bilan zararlangan odamlarni delta virusidan saqlamaydi, shu sababli emlash infeksiyalanishdan oldin o'tkazilishi lozim, shuning uchun emlash dasturlari delta infeksiyasiga qarshi ham asosiy vosita hisoblanadi [1, 4].",
+    "Emlash barcha chaqaloqlarga, emlanmagan kattalarga va xavf guruhlariga tavsiya etiladi. To'liq kursdan keyin go'daklar va yoshlarning 95 foizdan ortig'ida himoya darajasidagi antitelo hosil bo'ladi va himoya taxminan 20 yil saqlanadi. Ilgari emlanmagan aloqadorlar ham emlanadi, tug'ruqdagi birinchi doza ham muhim, sayohatchilar ham yo'lga chiqishdan oldin emlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "VGD delta virusining B gepatiti virusiga bog'liqligi tufayli asosan parenteral yo'l bilan, kamroq jinsiy, vertikal va maishiy yo'llar bilan yuqadi. Samarali tadbirlar B gepatitiga qarshi emlash, qon va asbob xavfsizligi, aloqadorlarni kuzatish, oilaviy o'choqda gigiyenik buyumlarni ajratish hamda har bir bemorni potensial manba deb hisoblashdir [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2018-yil 27-avgustdagi 542-son buyrug'i. O'zbekiston Respublikasida virusli gepatitlarning tashxisoti, davosi va profilaktikasi bo'yicha chora-tadbirlarni yanada takomillashtirish to'g'risida (1-ilova, 7-ilova). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "World Health Organization. Hepatitis D (fact sheet). Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/hepatitis-d"
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "number": 74,
+ "title": "74. Qo'tirda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qo'tir terining yuqumli parazitar kasalligi bo'lib, uni Sarcoptes scabiei kanasi qo'zg'atadi va u butun dunyoda uchraydi. Kasallik kuchli qichishish, teridagi yo'llar va toshmalar bilan namoyon bo'ladi, ikkilamchi yiringli infeksiya hamda buyrak va yurak asoratlariga sabab bo'lishi mumkin, shuning uchun uning tarqalishini to'xtatish muhim ahamiyat kasb etadi [4, 5].",
+    "Ushbu mavzuda qo'zg'atuvchi va infeksiya manbai, yuqish mexanizmi, oilaviy va uyushgan jamoalardagi o'choqlar, hisobga olish va aniqlash tartibi, aloqadorlar ustidagi tadbirlar, dezinfeksiya hamda statsionarlardagi choralar ketma-ket ko'rib chiqiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga qaratilgan holda bayon etiladi, shuningdek xalqaro amaliyotdagi yondashuvlar [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va hayot sikli",
+   "content": [
+    "Urg'ochi qo'tir kanasi teri ichida yo'l ochib, tuxum qo'yadi, tuxumlar 3–4 kunda ochiladi va lichinkalar 1–2 haftada voyaga yetgan kanaga aylanadi. Ko'pchilik bemorda 10–15 ta kana bo'ladi, kasallik belgilari birinchi zararlanishdan 4–6 hafta o'tgach, kana oqsillari va chiqindilariga allergik reaksiya rivojlanganda paydo bo'ladi [4, 5].",
+    "Urg'ochi va erkak kanalar nisbati 2:1, urg'ochi kana tirik davrida o'rtacha 40–50 ta tuxum qo'yadi va eng faol bo'lgan vaqti kechqurun hamda tunning birinchi yarmiga to'g'ri keladi. Shu sababli qichishish tunda kuchayadi, aloqadagi odamlarga kasallik ko'proq kechqurun va tunda yuqadi, dori vositalari ham kechqurun surtilganda samaraliroq bo'ladi [4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Qo'tir antroponoz kasallik bo'lib, infeksiya manbai faqat bemor odamdir. Yuqish uchun terining yuza qatlamida bo'lgan yosh urg'ochi kanalar va lichinkalar, ya'ni invazion bosqichlar zarur. Ular yuqumli hisoblanadi, chunki kasallikning boshlang'ich davrida bemor hali shikoyat qilmasdan turib boshqalarga kasallik yuqtirishi mumkin, shu sababli aloqadorlar ham tekshiriladi [4, 5].",
+    "Alomatlarsiz davr mavjud bo'lgani sababli yuqish birinchi zararlangan odamda belgilar paydo bo'lishidan oldin ham ro'y berishi mumkin. Immuniteti pasaygan, jumladan OIV bilan yashovchi odamlarda qatqoqli (norvegiya) qo'tir rivojlanishi mumkin, bunda teri yuzasida minglab yoki millionlab kana bo'ladi va bemor juda yuqumli manba hisoblanadi, shuning uchun ularni ajratish zarur [5]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Qo'tirning yuqish mexanizmi kontakt mexanizmi bo'lib, kana bemordan sog'lom odamga teri bilan yaqin aloqa orqali o'tadi. Ko'pchilik hollarda zararlanish to'g'ridan-to'g'ri aloqa, shu jumladan bir to'shakda uxlash va jinsiy aloqa orqali ro'y beradi, kana odamga qo'l panjasi, bilak, tirsak va oyoq terisi orqali kiradi [4, 5].",
+    "Yuqish xavfi kana soniga bog'liq: kasallik darajasi og'ir bo'lsa, ayniqsa qatqoqli shaklda, yuqtirish ehtimoli ortadi. Urg'ochi kana teri ichiga kirishi uchun 15 daqiqadan 1 soatgacha vaqt ketadi. Yuqumlilik davrida aloqa qanchalik tez-tez bo'lsa, kasallikning namoyon bo'lish muddati shunchalik qisqaradi, shu sababli uzoq va yaqin kontaktlar qo'tirni tez tarqatadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Oilaviy o'choqlar",
+   "content": [
+    "Qo'tir epidemiologiyasida asosiy o'rinni oilaviy o'choqlar egallaydi. Kuzatuvlarda 90 foizdan ortiq holatda qo'zg'atuvchi oilaga uning a'zolaridan biri orqali olib kiriladi, boshlang'ich manbalarning yarmidan ko'pi 17–35 yoshdagilar, ularning yarmida yuqish jinsiy aloqa orqali ro'y bergan. Oilada yangi bemorlarning ko'pchiligi ikki hafta ichida namoyon bo'ladi. Boshlang'ich manba ko'pincha turli yoshdagi bolalar yoki erkaklar bo'ladi [4].",
+    "Oila a'zolari bir-biridan ketma-ket, bir vaqtning o'zida yoki aralash tarzda zararlanishi mumkin, bolalar yoshi kichik bo'lsa kasallanish yuqori bo'ladi. Shu sababli oilada bemor aniqlansa, barcha aloqadorlar ko'rikdan o'tkaziladi va davolanadi. Hatto bemorda kasallik butun tanaga tarqalgan bo'lsa ham, aloqa bo'lmasa yuqish kam kuzatiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Uyushgan jamoalardagi o'choqlar",
+   "content": [
+    "Uyushgan jamoalar ikki guruhga bo'linadi. Birinchisi, internat, bolalar uyi, yotoqxona va shifoxona kabi umumiy uxlash joylaridan foydalanuvchilar jamoasi bo'lib, bu yerda sharoit oilaviy o'choqlardagi kabi; bolalar uylari va internatlarda yuqumli o'choqlar yotoqxonalarga qaraganda ikki baravar ko'p uchraydi, chunki ularning yoshi kichik, ya'ni umumiy uxlash joylari tufayli yaqin aloqa saqlanadi [4].",
+    "Ikkinchi guruh kunduzi birga bo'ladigan jamoalar: maktabgacha muassasalar, maktab sinflari, o'quv guruhlari va ish jamoalari, ularda o'choq uzoq saqlansa-da kasallik tarqalmaydi. Chegaralangan hududda uzoq birga bo'ladigan jamoalarda, masalan sutkalik bog'chalarda, ruhiy kasalxonalarda va qariyalar uylarida kasallanish 50 foizdan oshgan chegaralangan epidemiyalar kuzatilishi mumkin, shu sababli ular epidemiologik jihatdan katta xavf tug'dirmaydi [4]."
+   ]
+  },
+  {
+   "heading": "Bilvosita yuqish",
+   "content": [
+    "Oddiy qo'tirda kiyim va choyshab kabi shaxsiy buyumlar orqali yuqish kam ehtimolli hisoblanadi, ammo qatqoqli qo'tirda bu yo'l muhim ahamiyat kasb etadi. Kanalar odam terisidan tashqarida odatda 2–3 kundan keyin nobud bo'ladi, shu sababli bemor buyumlarini yuvish, quritish va xonani tozalash infeksiyani to'xtatishda yordam beradi [5].",
+    "Kana tashqi muhitda nisbiy namlik yuqori bo'lgandagina bir necha kun tirik qoladi, quruq muhitda tez halok bo'ladi. Shu bois uy-joylarda xonalarni kunda nam usulda tozalash va buyumlarni issiq suvda yuvish tavsiya etiladi, bu tadbirlar bilvosita yuqish xavfini kamaytiradi hamda o'choqda qayta zararlanishning oldini oladi [3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon va mavsumiylik",
+   "content": [
+    "Qo'tir dunyoda eng ko'p uchraydigan teri kasalliklaridan biri bo'lib, bir vaqtning o'zida kamida 200 million kishi bu kasallik bilan og'riydi. Issiq tropik mamlakatlarda va aholi zich joylashgan hududlarda u ko'proq tarqalgan, qashshoq hududlarda bolalarning 5–50 foizi zararlanadi, takroriy zararlanishlar ham ko'p, shu sababli kasallik yuki sog'liqni saqlash tizimiga katta xarajat keltiradi [5].",
+    "Kasallanish kuzgi-qishki mavsumda, ayniqsa sentyabrdan dekabrgacha ortadi, chunki urg'ochi kana shu davrda ko'proq tuxum qo'yadi. Ijtimoiy qiyinchiliklar, aholining ko'chib yurishi va turmush sharoitining yomonlashuvi bemorlar sonini oshiradi, aholining zararlanganligi rasmiy qayd etilganidan ancha ko'pdir. Eng ko'p holatlar o'rta maxsus va oliy o'quv yurtlari talabalari orasida uchraydi [4]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va xavf omillari",
+   "content": [
+    "Qo'tirga aholining barcha qatlamlari moyil. Yoshi bo'yicha o'smirlik davridan chiqqan yoshlar birinchi o'rinda, so'ng maktab yoshidagilar, bog'cha yoshidagilar va kattalar turadi. Bolalar va qariyalar, ayniqsa resurslari cheklangan hududlarda, shuningdek qochoqlar lagerlari va boshqa gavjum joylar yuqori xavf ostida hisoblanadi, hamda takroriy zararlanishlar ham ko'p uchraydi [4, 5].",
+    "Asosiy xavf omillari madaniy saviyaning pastligi, zich yashash, umumiy to'shakdan foydalanish va tasodifiy jinsiy aloqalardir. Kasalxona, internat va uzoq muddatli parvarish muassasalarida avj olish holatlari uzoq davom etib, nazorat qilish qiyin bo'lishi mumkin, shu sababli xavfli muhitda kuzatuv va erta tasdiqlash muhim, shu sababli ularni nazorat qilish muhim [4, 5]."
+   ]
+  },
+  {
+   "heading": "Aniqlash va hisobga olish",
+   "content": [
+    "Qo'tir tashxisi klinik va epidemiologik ma'lumotlar asosida qo'yiladi, kerak bo'lsa kana teridan igna bilan olinadi yoki sut kislotasi yordamida epidermisdan kesma tayyorlanib mikroskopda ko'riladi. Terining yuqumli kasalliklari, shu jumladan qo'tir, tashxis qo'yilgandan keyin 24 soat ichida 089/u shakldagi shoshilinch xabar bilan hududiy markazga bildiriladi [1, 4].",
+    "Profilaktik ko'riklar bolalar jamoalarida, o'quv yili boshlanishidan oldin maktab o'quvchilari va talabalar orasida, chaqiriluvchilar hamda tibbiyot muassasalari xodimlari ustidan o'tkaziladi. Ko'rikdan o'tkazilgan va aniqlangan bemorlar teri-tanosil dispanseri bilan hamkorlikda hisobga olinadi, qo'tir o'choqlarini sog'lomlashtirish va dekretiv guruhlarni ko'rikdan o'tkazish xizmatlarning vazifasi hisoblanadi, bunda ko'rik natijalari qayd etiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Aloqadorlar ustidagi tadbirlar",
+   "content": [
+    "Bemor aniqlangan zahoti avvalo u mansub jamoaga epidemiologik baho beriladi, infeksiya manbai va aloqadorlar aniqlanadi, ularning o'zaro munosabatlari o'rganiladi. Oiladagi va oiladan tashqaridagi jinsiy sheriklarga alohida e'tibor qaratiladi. Aloqadorlar profilaktik davolanadi, chunki alomatlar bo'lmasa ham zararlangan bo'lishi mumkin, chunki ular kasallikni yashirin tarzda tarqatishi mumkin [1, 4, 5].",
+    "Teri-tanosil dispanseri bemorlar va aloqadorlarni tekshirish hamda davolashni ta'minlaydi, hududiy markaz esa yuqumli teri kasalliklari o'choqlarida profilaktik tadbirlarni o'tkazadi. Oilada qo'tir aniqlansa, uy xo'jaligidagi barcha a'zolar, simptomlari bo'lmasa ham, davolanadi, chunki davo kana tuxumlarini yo'qotmaydi va qayta davolash kerak bo'ladi. Davolash natijasi aloqadorlarni kuzatish orqali baholanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya tadbirlari",
+   "content": [
+    "Qo'tir o'choqlarida o'choqli (yakuniy) dezinfeksiya majburiy hisoblanadi. U bemor o'choqdan evakuatsiya qilingach, vafotidan keyin yoki muassasaning boshqa bo'limiga o'tkazilgandan so'ng, shifoxonaga yotqizilgandan yoki jamoadan ajratilgandan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi. Sifat surtmalar va tezkor test bilan baholanadi, qoniqarsiz natijada ishlov takrorlanadi [2].",
+    "Kirlangan ichki kiyim va choyshab 2 foizli yuvish vositasi yoki soda eritmasida qaynash boshlangandan 5–10 daqiqa qaynatiladi. Ko'rpa, matras va yostiqlar ochiq havoda cho'tka bilan tozalanib, nam mato orqali dazmollanadi yoki kamerali usulda zararsizlantiriladi. Xonalar har kuni issiq 2 foizli sovun-soda eritmasi bilan nam usulda tozalanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Statsionardagi tadbirlar",
+   "content": [
+    "Qo'tir bilan og'rigan bemor statsionarga kelganda qat'iy oqim tamoyiliga rioya qilib sanitariya ishlovidan o'tkaziladi, uning barcha kiyimi yechiladi va 1 foizli karbofos eritmasi bilan namlangan xaltaga solib kamerali ishlovga yuboriladi. Kamerali ishlovsiz buyumlar qaytarilmaydi, ko'rpa, yostiq va matraslar ham albatta kamerada zararsizlantiriladi, bu qayta tarqalishning oldini oladi [3].",
+    "Sanitariya o'tkazish xonasi insektitsid vositalar bilan, nam tozalash esa insektitsid qo'shib o'tkaziladi. Bemorning kiyimi va to'shagi 5 kun almashtirilmaydi, keyin u cho'miltirilib, toza kiyimga o'tkaziladi, ifloslangan kiyim va to'shak kamerali ishlovga yuboriladi. Qabul bo'limida pediculoz va qo'tirga ko'rik o'tkaziladi, bu tartib qo'tir kanalarining qayta tarqalishini cheklaydi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qo'tir kontakt mexanizmi orqali, asosan oilaviy va uyushgan jamoalardagi yaqin teri aloqasi, shu jumladan jinsiy aloqa bilan yuqadi, bilvosita yo'l esa asosan qatqoqli shaklda muhim. Samarali tadbirlar bemorni erta aniqlash, aloqadorlarni davolash, 24 soat ichida xabar berish, yakuniy dezinfeksiya va statsionarda kamerali ishlovdan iborat [1, 2, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2010-yil 31-martdagi 99-son buyrug'i. O'zbekiston Respublikasi aholisiga dermatovenerologik yordam ko'rsatishni takomillashtirish chora-tadbirlari to'g'risida (11-ilova va boshqa ilovalar). Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 428.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Scabies (fact sheet). Geneva: WHO, 2023. https://www.who.int/news-room/fact-sheets/detail/scabies"
+ ]
+}

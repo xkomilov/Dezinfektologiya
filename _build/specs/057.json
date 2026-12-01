@@ -1,0 +1,107 @@
+{
+ "number": 57,
+ "title": "57. Ko'k yo'talda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ko'k yo'tal Bordetella pertussis qo'zg'atadigan, yuqori nafas yo'llarining kataral yallig'lanishi va xurujsimon yo'tal bilan o'tadigan o'tkir antroponoz infeksiya. Qo'zg'atuvchi havo-tomchi yo'li bilan yuqadi, shu sababli epidemiyaga qarshi tadbirlar bemor va tashuvchilarni aniqlash, muloqotdagilar bilan ishlash, shamollatish va emlashga tayanadi, chunki qo'zg'atuvchi yaqin aloqada tez yuqadi va yosh bolalarda og'ir kechadi [4, 5, 6].",
+    "Ushbu mavzuda qo'zg'atuvchi va yuqumli davr, yuqish mexanizmi, xavf guruhlari, mavsumiylik, epidemiologik nazorat, laboratoriya tasdig'i, bemorlarni ajratish, muloqotdagilar bilan ishlash, dezinfeksiya va emlash ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari birinchi o'rinda, xalqaro yondashuv esa qo'shimcha sifatida yoritiladi, shu tariqa tadbirlar yagona tizim sifatida ko'rsatiladi [1, 2, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va tashqi muhit",
+   "content": [
+    "Ko'k yo'tal sindromini B. pertussis, B. parapertussis va ba'zan B. bronchiseptica chaqirishi mumkin, bakteriologik tekshiruv ularni differensial tashxislashning yagona usuli hisoblanadi. Ommaviy emlash klinik kechishni o'zgartirgan, shu sababli laboratoriya tekshiruvi atipik shakllarni va bemor atrofidagi tashuvchilarni aniqlashda hamda retrospektiv tashxis qo'yishda zarur, chunki klinik belgilar o'zgargan [3].",
+    "Ko'k yo'tal tayoqchasi odam organizmidan tashqarida tez halok bo'ladi: ultrabinafsha nur va havo kislorodi ta'sirida uning hayotchanligi pasayadi. Shu sababli qo'zg'atuvchi asosan nafas yo'llari sekretlari bilan yaqin aloqada yuqadi, tashqi muhitdagi buyumlar va changning epidemik ahamiyati kam, dezinfeksiyaning o'rni ham cheklangan, shu sababli epidemiyaga qarshi kurashda manbani ajratish ustun turadi [4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumli davr",
+   "content": [
+    "Infeksiya manbai yaqqol klinik shakldagi bemorlar, yengil va atipik shakllar bilan kasallanganlar hamda tashuvchilar. Katarral davr bemor atrofdagilar uchun eng xavfli hisoblanadi, yo'tal xuruji davrida ham u yuqumli, ammo ko'pi bilan ikki hafta, umuman yuqumlilik davri taxminan 4 hafta davom etadi, shu muddat oxirida bemor kam xavf tug'diradi [4].",
+    "Yashirin davr odatda 5–10 kun, ba'zan 21 kungacha davom etadi [9], shuning uchun muloqotdagilarni kuzatishda bu muddat hisobga olinadi. Kasallik bosqichma-bosqich kechadi: kataral, spazmatik va tuzalish davrlari ajratiladi, tashuvchanlik asosan kattalarda, bemor bolalar onalarida va bolalar muassasalari xodimlarida bo'lib, bemorlar sonining 10 foizigacha yetadi [4, 9]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Qo'zg'atuvchi havo-tomchi yo'li bilan yuqadi, kasallik faqat infeksiya manbai bilan moyil kishilar juda yaqin aloqada, ya'ni bir xonada bo'lgandagina yuqishi mumkin. Aerozol tomchilari yoki nafas yo'llari sekretlari bilan to'g'ridan-to'g'ri aloqa yuqish yo'lini tashkil qiladi, shu bois ajratish va masofa saqlash muhim, yopiq xonada esa xavf ayniqsa yuqori [4, 6].",
+    "Aholining moyilligi emlash natijasida shakllangan immunitet tabiatiga, genetik xususiyatlarga, qo'zg'atuvchining virulentligi va yuqadigan dozasiga bog'liq. Yaqqol klinik shaklni o'tkazgandan keyin yetarlicha mustahkam immunitet paydo bo'ladi, ammo qaytalanish holatlari uchraydi, bunday holatlar hatto emlashgacha bo'lgan davrda ham kuzatilgan, shuning uchun immunitet to'liq kafolat bermaydi va nazorat zarur [4]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Eng ko'p kasallanish hayotning birinchi yilidagi va 3–6 yoshli bolalarda qayd etiladi, so'nggi yillarda maktab o'quvchilari va kattalarda ham ko'paymoqda, ularda ko'k yo'tal ko'pincha belgisiz kechadi. Epidemiologik jihatdan maktabgacha muassasalar, tug'ruqxonalar, sanatoriylar va bolalar bilan ishlaydigan kasal kattalar xavfli hisoblanadi, shuningdek ona va chaqaloq birga bo'ladigan bo'limlarda ham nazorat zarur [4].",
+    "Ko'k yo'tal go'daklar o'limining muhim sababi bo'lib qolmoqda, emlashning yuqori qamroviga qaramay, 2013-yilda 5 yoshgacha bolalar orasida taxminan 63 ming o'lim hisobga olingan. Shu sababli emlash asosiy maqsadi go'dak va yosh bolalarda og'ir shaklning oldini olishdir, xavf asosiy omili emlash qamrovining pastligi va grafikning buzilishidir [4, 5]."
+   ]
+  },
+  {
+   "heading": "Mavsumiylik va ko'p yillik dinamika",
+   "content": [
+    "Ko'k yo'talga mavsumiylik xos: kasallanishning ko'tarilishi yozning o'zida avgustda boshlanadi va kuz-qish mavsumida eng yuqori cho'qqiga chiqadi. Bu boshqa havo-tomchi infeksiyalaridagi mavsumiylikdan biroz farq qiladi, shuning uchun muassasalarda nazorat kuzgi qabul davrida kuchaytiriladi, chunki yangi shakllangan bolalar jamoalarida xavf ortadi, kasallanish esa bahorda asta pasayadi [4].",
+    "Ko'p yillik dinamikada ko'tarilish ko'pincha 3–4 yildan keyin takrorlanadi, bu aylanib yuruvchi qo'zg'atuvchi virulentligining o'zgarishi, bolalar rejali emlanishi va moyil kishilar orasida qo'zg'atuvchining qayta-qayta o'tishi bilan bog'liq. Emlashgacha O'zbekistonda kasallanish 100 ming aholiga 400–600 ni tashkil qilgan va qizamiqdan keyin ikkinchi o'rinda turgan, bu davrda ko'k yo'tal bir yoshgacha bolalar o'limining asosiy sababi bo'lgan [4]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Epidemiologik nazorat kasallanish va tashuvchanlik darajasi bo'yicha kuzatuvni, 2 yoshgacha bolalarning to'liq emlanmagan va oxirgi 5 yilda kasallanishi yuqori hududlarni aniqlashni, immunitet tarangligi nazoratini hamda qo'zg'atuvchining odamlar orasida aylanishini kuzatishni o'z ichiga oladi. Birinchi navbatda xavfli hududlarda tadbirlar o'tkaziladi, jumladan emlash qamrovi, tashuvchanlik va kasallanish dinamikasi birgalikda baholanadi [2].",
+    "Bolalarning emlanganligi va qamrov doimiy nazorat qilinadi, asossiz tibbiy cheklovlar o'rganiladi, chunki qamrovdagi bo'shliqlar kasallanishning ko'tarilishiga olib keladi. Qo'zg'atuvchi aylanishini kuzatish uchun nazofaringeal tamponlardan olingan materialdan foydalaniladi, immunitetni baholash uchun ferment immunoanaliz usuli istiqbolli hisoblanadi, chunki agglyutinatsiya va passiv gemagglyutinatsiya reaksiyalari antitelolar yo'nalishi va himoya qobiliyati haqida aniq tasavvur bermaydi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tasdig'i",
+   "content": [
+    "Ko'k yo'talni bakteriologik tasdiqlash faqat 20–30 foiz bemorda mumkin, chunki qo'zg'atuvchi oziq muhitida sekin o'sadi va materialni olish qoidalari buzilishi natijaga ta'sir qiladi. Kasallikning dastlabki ikki haftasida tekshirilganda natija yaxshi bo'ladi, B. pertussis koloniyalari 72–144 soatda paydo bo'ladi, shu sababli laboratoriya tekshiruvini erta o'tkazish zarur, chunki kech muddatda ekma kamroq musbat bo'ladi [3, 4].",
+    "Qo'shimcha usullar sifatida halqumning orqa devoridan olingan shilliqda immunofluoressent, latekslarni agglyutinatsiya va ferment immunoanaliz usullari hamda PCR qo'llanadi, PCR kech muddatda va antibiotik davosidan keyin ham qo'zg'atuvchining eng kam miqdorini aniqlaydi. Bakteriologik tasdiq esa differensial tashxis uchun asosiy hisoblanadi, chunki faqat klinik tashxisga tayanish hozirgi sharoitda yetarli emas, ayniqsa yengil shakllarda [3, 4]."
+   ]
+  },
+  {
+   "heading": "Bemorlarni ajratish va ishdan chetlatish",
+   "content": [
+    "Ko'k yo'tal bilan og'rigan bolalar bolalar muassasalaridan chetlatiladi, jamoaga davolanib bo'lgandan keyin qatnashishga ruxsat beriladi. Aholining boshqa guruhlaridagi bemorlar klinik ko'rsatma bo'yicha alohidalanadi, ya'ni shifoxonaga yotqiziladi, uyda esa bemor boshqa oila a'zolaridan alohida saqlanadi, shuningdek unga gigiyena buyumlari va sochiq ajratiladi, xona har kuni shamollatiladi [1, 4].",
+    "Sog'liqni saqlash xodimlarida ko'k yo'tal gumon qilinsa, belgisi bor xodim yo'tal boshlanganidan 21 kun yoki samarali antibiotik davosi boshlangandan 5 kun o'tgunga qadar ishdan chetlatiladi. Bu qoida bemorlar xavfsizligini ta'minlashga, ayniqsa og'ir kasallik xavfi yuqori bo'lganlarga yuqishni oldini olishga qaratilgan, shu bois ishga qaytish yo'taldan keyingi 21 kunga yoki davodan keyingi 5 kunga bog'langan [7]."
+   ]
+  },
+  {
+   "heading": "Muloqotdagilar bilan ishlash",
+   "content": [
+    "Ko'k yo'tal bemori bilan muloqotda bo'lgan kichik yoshli bolalar, shuningdek tug'ruqxona, bolalar kasalxonasi va sanatoriy xodimlari hamda bolalar muassasalari tarbiyachilari tibbiy kuzatuvga olinadi. Ular ko'k yo'talga bakteriologik tekshiruvdan o'tishi shart, tekshiruv natijasi epidemik o'choqning chegarasini aniqlaydi va yangi holatlarni erta topishga va ularni ajratishga yordam beradi [4].",
+    "Xalqaro yondashuvda og'ir ko'k yo'tal xavfi yuqori bo'lganlar va ularning yaqin aloqadoshlari antibiotiklar bilan postekspozision profilaktika oladi. Bu choralar go'daklar va homilador ayollar kabi og'ir kasallik xavfi yuqori shaxslarni himoya qilishga qaratilgan, shu sababli profilaktika qo'llanishi kerak bo'lgan guruhlar oldindan aniqlanadi va ular uchun dori vositalari tayyor turadi [8]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va shamollatish",
+   "content": [
+    "Ko'k yo'tal o'choqlari yakuniy dezinfeksiya majburiy o'tkaziladigan kasalliklar ro'yxatiga kirmaydi. Uyda yuqumli kasallik o'chog'i aniqlanganda bemor alohida saqlanadi, xona har kuni shamollatiladi va quyosh nuri kirishi ta'minlanadi, bemorning shaxsiy buyumlari ajratiladi, qo'l tegadigan yuzalarda joriy dezinfeksiya o'tkaziladi, shuningdek oila a'zolari bemor ishlatgan yuzalarni kuniga bir necha marta tozalab turadi, bu o'choqdagi xavfni kamaytiradi [1].",
+    "Qo'zg'atuvchining tashqi muhitda tez halok bo'lishi sababli asosiy e'tibor dezinfeksiyaga emas, bemorni ajratish, shamollatish, muloqotdagilarni kuzatish va emlashga qaratiladi. Dezinfeksiyani o'tkazishdan oldin yuzalar tozalanadi va xona namli usulda yig'ishtiriladi, shu tariqa xonadagi qoldiq chang kamayadi. Ish tugagach xonalar shamollatiladi, qo'l tegadigan yuzalar esa kunlik namli tozalash bilan toza saqlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Emlash va xalqaro yondashuv",
+   "content": [
+    "Profilaktik emlash kalendarida ko'k yo'tal komponenti beshvalentli vaksina tarkibida 2, 3 va 4 oyligida, to'rtinchi doza AKDS esa 16 oyligida beriladi. Boshqariladigan infeksiyalar bo'yicha epidemiologik nazorat ko'k yo'tal xavfi yuqori hududlarni birinchi navbatda aniqlashni, emlash qamrovini nazorat qilishni nazarda tutadi, shu bilan birga immunitet tarangligi o'rganiladi [2].",
+    "Xalqaro yondashuvda ko'k yo'talga qarshi emlash bolalarni og'ir shakldan himoya qilishni maqsad qiladi, kamida 90 foiz qamrovga erishish kerak. Uch dozali birlamchi kurs 6 haftalikdan boshlanadi, dozalar orasi 4–8 hafta, homilador ayollarga ikkinchi yoki uchinchi uch oylikda bir doza vaksina beriladi, sog'liqni saqlash xodimlari ustuvor emlanadi [5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ko'k yo'talda epidemiyaga qarshi tadbirlar emlash qamrovini yuqori ushlash, bemor va tashuvchilarni bakteriologik aniqlash, bemorlarni ajratish, muloqotdagilarni kuzatish va profilaktik davolash, shamollatish va namli tozalashdan iborat. Qo'zg'atuvchi tashqi muhitda tez halok bo'lgani uchun asosiy tadbir manbani ajratish va emlashdir, kuzatuv esa kasallikning og'ir shaklga o'tishini cheklaydi [1, 2, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanQvaM 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi (profilaktik emlash kalendari, boshqariladigan infeksiyalar epidemiologik nazorati). Toshkent, 2017 (lex.uz/docs/5524039). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 1-maydagi 177-son buyrug'iga 1-ilova. Ko'kyo'tal va parako'kyo'talda bakteriologik va serologik tekshiruvlar bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 2051.",
+  "Mirtazaev O.M., Zueva L.P. va boshq. Epidemiologiya (17.2. Ko'k yo'tal). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Pertussis vaccines: WHO position paper, August 2015. Weekly Epidemiological Record, 2015, 90(35): 433-460. https://www.who.int/publications/i/item/WHO-WER9035",
+  "Tiwari T., Murphy T.V., Moran J. Recommended antimicrobial agents for the treatment and postexposure prophylaxis of pertussis: 2005 CDC guidelines. MMWR Recomm Rep, 2005, 54(RR-14). https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5414a1.htm",
+  "Centers for Disease Control and Prevention. Infection control: pertussis (healthcare personnel). Atlanta: CDC, 2026. https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html",
+  "Centers for Disease Control and Prevention. Treatment of pertussis. Atlanta: CDC, 2026. https://www.cdc.gov/pertussis/clinical/treatment.html",
+  "Centers for Disease Control and Prevention. Pertussis: cause. Atlanta: CDC, 2025. https://tools.cdc.gov/api/v2/resources/media/129741/content.html"
+ ]
+}

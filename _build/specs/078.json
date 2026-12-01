@@ -1,0 +1,102 @@
+{
+ "number": 78,
+ "title": "78. Salmonellyozning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Salmonellyoz Salmonella avlodiga mansub bakteriyalar qo'zg'atadigan, qorin og'rig'i, ich ketishi va isitma bilan kechadigan ichak infeksiyasidir, u zooantroponoz hisoblanadi va odamga asosan hayvonlardan, ko'pincha oziq-ovqat orqali yuqadi. Kasallik ommaviy zaharlanish ko'rinishida ham, yakka holda ham uchraydi, shu sababli yuqish yo'llarini aniq belgilash epidemiyaga qarshi tadbirlarning asosini tashkil etadi [1, 3, 4].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyatlari, infeksiya manbai, yuqish mexanizmi va yo'llari, o'choqdagi tadbirlar, dezinfeksiya, tibbiy muassasalardagi choralar, dispanser kuzatuvi hamda oziq-ovqat tarmog'idagi profilaktika ketma-ket ko'rib chiqiladi. Har bir tadbir yuqish zanjirining aniq bo'g'iniga qaratilgan holda, amaldagi sanitariya-epidemiologik tartib asosida yoritiladi, shuningdek xalqaro tamoyillar ham hisobga olinadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va uning chidamliligi",
+   "content": [
+    "Salmonellalar gramm-manfiy, harakatchan tayoqchalar bo'lib, ekzotoksin, jumladan enterotoksin ajratadi, parchalanganda esa endotoksin ajraladi va intoksikatsiya paydo bo'ladi. Hozirgi vaqtda 2500 dan ortiq serovari ma'lum, ular yildan yilga ko'paymoqda. O'zbekistonda Salmonella typhimurium va Salmonella enteritidis eng ko'p uchraydi, dunyoda ham hayvonlardan odamga o'tadigan asosiy ikki serovar shulardir [1, 4].",
+    "Salmonellalar tashqi muhitga chidamli: suvda 5 oygacha, go'sht va kolbasa mahsulotlarida 2–4 oy, muzlatilgan go'shtda 2 oy, sariyog'da 4 oy, pishloqda 1 yilgacha, sutda 20 kun, tuxum kukunida 3–9 oy, tuproqda 18 oygacha saqlanadi. Ular quruq muhitda bir necha hafta tirik qoladi, 100 °C da tez nobud bo'ladi, ishlatiladigan dezinfeksiya vositalariga sezgir [1, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Salmonellyozda asosiy manba bemor va bakteriya tashuvchi odamdan tashqari uy hayvonlari: yirik va mayda shoxli hayvonlar, cho'chqa, tovuq, o'rdak, kurka, mushuk ham hisoblanadi. Qishloq xo'jaligi hayvonlari va parrandalardan tashqari sinantrop va yovvoyi kemiruvchilar, qushlar, sovuqqonli hayvonlar va ko'p hasharotlar, jumladan pashsha, kana va suvaraklar ham manba bo'lishi mumkin [1, 4].",
+    "Odam uchun asosiy manba qishloq xo'jaligi hayvonlari va uy parrandalari bo'lib, ularning epidemiologik ulushi odamlarnikidan yuqori. Belgisiz tashuvchi odam oziq-ovqat tayyorlash, tarqatish yoki sotishda ishtirok etsa, xavf darajasi oshadi. Kasalxona ichidagi avj olish holatlarida manba tibbiyot xodimlari yoki bemorlarga qarovchi shaxslar bo'ladi, shuning uchun ularni nazorat qilish zarur [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Qo'zg'atuvchining yuqish mexanizmi fekal-oral, asosiy yo'li esa alimentar, ya'ni oziq-ovqat orqali. Kasallik hayvonlar orasida ham fekal-oral mexanizm bilan tarqaladi, qushlarda esa tuxumga transovarial yo'l bilan ham o'tadi. Odamlar uchun salmonellyoz tipik zoonoz infeksiya hisoblanadi va odamning roli kasalxona ichidagi o'choqlarda ham muhim [1, 3, 4].",
+    "Qo'zg'atuvchi odam organizmiga zararlangan oziq-ovqat bilan tushadi, ichak shilliq qavatida ko'payadi va kasallik bir necha soatdan 2–3 kungacha davom etgan yashirin davrdan keyin namoyon bo'ladi. Odamdan odamga fekal-oral yo'l bilan yuqish ham ro'y beradi, shuningdek kasalliklarning 60–80 foizi ma'lum avj olish bilan bog'lanmagan, yakka holatlar sifatida qayd etiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Yuqish omillari",
+   "content": [
+    "Yuqish omillari asosan go'sht va go'sht mahsulotlari, tuxum va kremli mahsulotlardir. Turli mamlakatlar kuzatuvlarida kasallanganlarning 80 foizi go'sht mahsulotlarini iste'mol qilgan. Sut, pishloq, brinza, baliq, shu jumladan dudlangan baliq va dengiz mahsulotlari ham sabab bo'lgan, go'ng bilan ifloslangan ko'k sabzavotlar ham omil bo'lishi mumkin [1, 3, 4].",
+    "Parranda tuxumiga transovarial yo'l bilan o'tgan qo'zg'atuvchi mayonez va quruq tuxum kukunida qo'llanilganda epidemik xavfni oshiradi. Salmonella sut, go'sht mahsulotlari, tort, krem va salatlarda ko'payadi, lekin mahsulotning ko'rinishi, hidi va ta'mi o'zgarmaydi, shu sababli oziq-ovqat zaharlanishida epidemiologik surishtiruv alohida ahamiyatga ega, shuning uchun tuxumli mahsulotlar alohida nazoratda bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Suv, maishiy va aerozol yo'llar",
+   "content": [
+    "Suv qo'zg'atuvchining ikkilamchi tashuvchi omili hisoblanadi: ochiq suv havzalarining kanalizatsiya, go'sht kombinati, qushxona va hayvon chiqindilari bilan ifloslanishi epidemik xavfni oshiradi. Salmonella suvda bir necha oy tirik qoladi, shu sababli suv ta'minoti va oqova suvlar bilan ishlash sanitariya nazoratida bo'ladi, shuning uchun suv havzalarini himoya qilish muhim [1].",
+    "Kontakt yo'li asosan statsionarlarda amalga oshadi, yuqish omillari maishiy buyumlar, xizmatchi xodimlar qo'llari, choyshablar, tozalash anjomlari, dori eritmalari bo'ladi. Qo'zg'atuvchi changli aerozol bilan nafas olinganda ham yuqishi mumkin.. Aerozol yo'li kasalxona sharoitida, ayniqsa chang ko'p bo'lgan bo'limlarda ahamiyat kasb etadi. Bunday sharoitda qo'llar va jihozlarni dezinfeksiya qilish zarur [1]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va epidemik jarayon",
+   "content": [
+    "Yashirin davr 2–6 soatdan 2–3 kungacha o'zgaradi, maishiy kontakt orqali yuqganda 4–7 kungacha uzayishi mumkin. Kasallik odatda o'tkir boshlanadi: isitma, qorin og'rig'i, ich ketishi, ko'ngil aynishi, ba'zan qusish kuzatiladi. Bemor 2–7 kun kasal bo'ladi, bolalar va keksalarda suvsizlanish og'ir kechishi mumkin, bu davrda bemor qattiq kuzatuvda saqlanadi [1, 4].",
+    "Salmonellyoz dunyoda diareya keltirib chiqaradigan to'rtta asosiy sabab qatoriga kiradi, qo'zg'atuvchi hayvon yemidan boshlab uy xo'jaligigacha butun oziq-ovqat zanjiri bo'ylab o'tishi mumkin. Antimikrob chidamlilik ham ahamiyatli bo'lib, ayrim chidamli serovarlar oziq-ovqat zanjiriga ta'sir qilmoqda, kasalxonalarda esa ko'p chidamli statsionar shtammlar aylanadi, shu sababli epidemiologik nazorat uzluksiz olib boriladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "O'choqdagi tadbirlar",
+   "content": [
+    "Davolash-profilaktika muassasalari salmonellyoz yoki tashuvchi aniqlansa, hududiy markazga shoshilinch xabar beradi. Epidemiologik tekshiruv o'choq chegarasini, manbani, aloqadorlar va moyil shaxslarni hamda yuqish yo'llarini aniqlash uchun o'tkaziladi. Gumon qilingan bemorlar uyushgan jamoalardan ajratiladi, klinik va epidemiologik ko'rsatmalar bo'lsa kasalxonaga yotqiziladi, shuningdek ishlar hududiy markaz tomonidan muvofiqlashtirib boriladi [1].",
+    "Laboratoriya tekshiruviga kasallik belgilari bor bemorlar, aloqadorlar hamda oziq-ovqat bilan ishlovchi, uni tashuvchi va saqlovchi shaxslar jalb qilinadi. Gumon qilingan qoldiq taom, xomashyo, tuxum yuvindisi, jihoz va qo'llardan namunalar olinadi. Aloqadorlar ustidan tibbiy nazorat 7 kun davom etadi, bunda so'rov, ko'rik, najas xarakteri va termometriya o'tkaziladi [1]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya tadbirlari",
+   "content": [
+    "Salmonellyoz o'choqlarida o'choqli (yakuniy) dezinfeksiya majburiy hisoblanadi. U bemor evakuatsiya qilingach, vafotidan keyin yoki muassasaning boshqa bo'limiga o'tkazilgandan so'ng, o'z vaqtida, ya'ni yotqizilgandan yoki jamoadan ajratilgandan boshlab 24 soat ichida, kamida 95 foiz qamrov bilan bajariladi. Dezinfeksiya shu muddatda bajarilmasa, o'choqda yuqish zanjiri davom etishi mumkin [2].",
+    "Joriy dezinfeksiya va tozalash o'choqda oila a'zolari tomonidan tibbiyot xodimlarining ko'rsatmasi bo'yicha, yakuniy dezinfeksiya esa tegishli huquqli tashkilot mutaxassislari tomonidan o'tkaziladi. Sifat surtmalar va tezkor test bilan baholanadi, qoniqarsiz natija chiqsa ishlov takrorlanadi. Himoya kiyimi bufer xonada qoldiriladi, ishlar F.323/U shaklida yoziladi, bu tadbirlar sifatini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tibbiy muassasalardagi choralar",
+   "content": [
+    "Kasalxona ichidagi salmonellyoz gumon qilinsa, hududiy markazga xabar beriladi, bemor zudlik bilan yuqumli kasalliklar bo'limiga yoki diagnostik boksga ajratiladi. Bemor yotgan palataga 7 kun davomida yangi bemor qabul qilinmaydi, yuqish ehtimoli yuqori shaxslar 7 kun nazoratga olinib, laboratoriyada tekshiriladi. Bemor va xodimlar orasida fagoprofilaktika o'tkaziladi [1].",
+    "Bir yoki bir nechta bo'limda guruhli kasallanish aniqlansa yoki salmonellalar havoda va tashqi muhit ob'ektlarida topilsa, bo'limda yakuniy zararsizlantirish va ventilyatsiya tizimini tozalash o'tkaziladi, bemorlarni palatadan palataga ko'chirish va erta javob berish taqiqlanadi. Bo'lim faoliyati davlat nazorati organining ruxsati bilan tiklanadi, bu boshqa bo'limlarga tarqalishning oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Dispanser kuzatuvi",
+   "content": [
+    "Salmonellyoz bilan og'riganlar yashash joyi bo'yicha dispanser nazoratiga olinadi, dekretiv kontingentlar alohida e'tiborda bo'ladi. Rekonvalessent sog'aygach salmonella ajratmasa, ishga ruxsat beriladi. Dekretiv guruhdagi tashuvchi va rekonvalessentlar ishdan 15 kunga chetlashtirilib, 3 marta bakteriologik tekshiriladi, musbat bo'lsa yana 15 kun kuzatuvda qoladi, bu davrda ularning ahvoli kuzatuvda bo'ladi [1].",
+    "Uch oy davomida salmonella ajratgan shaxs surunkali tashuvchi hisoblanib, ishdan kamida bir yilga chetlashtiriladi. Kasallikdan so'ng bolalar 15 kun maktabgacha muassasaga bormaydi va bu vaqtda 1–2 kun oraliqda najas 3 marta tekshiriladi. Ikki yoshgacha bolalar va uyushgan jamoalarda aniqlangan holatlar epidemiolog tomonidan tekshiriladi, shu muddatda kasallik takrorlanishi ham nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat tarmog'idagi profilaktika",
+   "content": [
+    "Oziq-ovqat savdosi va umumiy ovqatlanish muassasalarida mahsulotlar sifat va xavfsizlikni tasdiqlovchi hujjatlarsiz qabul qilinmaydi, tez buziladigan mahsulotlar sovutgichda saqlanadi, xom va tayyor mahsulotlar alohida qo'yiladi. Xom go'sht veterinariya ruxsatisiz qabul qilinmaydi. Singan, oqqan, qontalash tuxum sotilmaydi, xom tuxum alohida bo'limlarda sotiladi, bu salmonellaning mahsulotlar orqali tarqalishini cheklaydi [1].",
+    "Tuxum 2–6 °C da saqlanadi, krem tayyorlashda chaqilgan tuxum massasi 8 soatgacha, yarim tayyor mahsulotlar uchun 24 soatgacha saqlanadi, krem va tortlar 8 °C gacha haroratda saqlanadi. Muzlatilgan go'sht bo'laklarga bo'linmasdan, harorat 0 dan +8 °C gacha oshirilib eritiladi. Uy sharoitida go'shtni yaxshi pishirish, xom va tayyor ovqatni ajratish tavsiya etiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Salmonellyoz fekal-oral mexanizm bilan, asosan zararlangan hayvon mahsulotlari orqali, kamroq suv, maishiy kontakt va aerozol yo'llari bilan yuqadi. Samarali tadbirlar hududiy markazga xabar berish, o'choqda epidemiologik tekshiruv, aloqadorlarni 7 kun kuzatish, yakuniy dezinfeksiya, kasalxonada izolyatsiya va fagoprofilaktika, dekretiv guruhlarni nazorat qilish hamda oziq-ovqat zanjirida sovutish va termik ishlov berishdir [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 25-martdagi 122-son buyrug'iga 3-ilova. Salmonellyoz kasalliklarini oldini olish borasida sanitariya-gigiyenik, profilaktik va epidemiyaga qarshi chora-tadbirlarni tashkil etish hamda amalga oshirish to'g'risidagi yo'riqnoma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 436.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Salmonella (non-typhoidal) (fact sheet). Geneva: WHO, 2018. https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)"
+ ]
+}

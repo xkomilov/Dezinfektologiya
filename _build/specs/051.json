@@ -1,0 +1,111 @@
+{
+ "number": 51,
+ "title": "51. VGA ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli gepatit A antroponoz infeksiya bo'lib, qo'zg'atuvchi bemor yoki yashirin shaklda kasallangan odamning najasi bilan tashqi muhitga chiqadi va suv, oziq-ovqat hamda maishiy aloqa orqali boshqa odamga o'tadi. Shu sababli epidemiyaga qarshi tadbirlarning asosiy yo'nalishi yuqish mexanizmini uzishga, ya'ni epidemik jarayonning ikkinchi bo'g'iniga qaratiladi [2, 6].",
+    "Ushbu mavzuda yuqish mexanizmining bosqichlari, qo'zg'atuvchining tashqi muhitdagi chidamliligi, o'choqni tekshirish, kuzatuv muddatlari, uyushgan jamoalardagi cheklovlar, joriy va yakuniy dezinfeksiya, suv va oziq-ovqat omillarini nazorat qilish hamda emlash ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari va xalqaro tavsiyalar asos qilib olinadi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Qo'zg'atuvchi najas-og'iz mexanizmi bilan yuqadi, bu mexanizm ichak infeksiyalariga xos suv, oziq-ovqat va maishiy aloqa yo'llari orqali amalga oshadi. Suv yo'li sifatsiz ichimlik suvi, ifloslangan hovuz va basseynlar, suv tarmog'idagi nosozliklar va kanalizatsiya oqimining aralashib ketishi tufayli o'tkir yoki cho'zilgan suv epidemiyalariga olib keladi [2, 6].",
+    "Oziq-ovqat yo'li tashxis qo'yilmagan shaklga ega xodimlar shaxsiy gigiyena qoidasini buzganda, shuningdek sug'orishda zararsizlantirilmagan oqova suv ishlatilgan sabzavot va ko'katlar orqali ro'yobga chiqadi. Maishiy yo'lda omil sifatida qo'llar va ifloslangan buyumlar xizmat qiladi, bu yo'l bolalar jamoalarida hamda zich yashaydigan oilalarda ko'proq uchraydi va nazoratni qiyinlashtiradi [2]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchining tashqi muhitdagi chidamliligi",
+   "content": [
+    "Virus tashqi muhitda barqaror: xona haroratida bir necha haftadan bir oygacha, 4 darajada bir necha oy, minus 20 darajada bir necha yil davomida yuqumliligini saqlaydi. Qaynatish uni 5 daqiqada, ultrabinafsha nurlanish esa 1 daqiqada faolsizlantiradi, shuning uchun issiqlik va nurlanish amaliyotda ishonchli usullar hisoblanadi [2].",
+    "Xlor miqdori litrga 0,5–1 mg bo'lganda virus 30 daqiqa va undan uzoq yashab qoladi, shu sababli xlorlangan vodoprovod suvida ham saqlanishi mumkin. To'liq faolsizlanish xlor 2,0–2,5 mg/l bo'lganda 30 daqiqada yuz beradi, bu suvni zararsizlantirish rejimini aniqlab beradi va uning buzilishi epidemiya xavfini sezilarli oshiradi [2]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumli davr",
+   "content": [
+    "Yagona infeksiya manbai odam bo'lib, yashirin davr 7 kundan 50 kungacha davom etadi va ko'pincha 35 kunni tashkil qiladi. Virus najasda eng ko'p miqdorda yashirin davrning oxirgi 7–10 kunida va kasallikning dastlabki kunlarida topiladi, sarg'ayish paydo bo'lgach ajralish odatda to'xtaydi yoki keskin kamayadi, ayrim hollarda 2–3 hafta davom etadi [2].",
+    "Epidemiologik ahamiyat asosan sariqsiz, o'chirilgan va subklinik shakllarga ega kishilarda bo'ladi, kattalarda esa sariqli shakllar ustun turadi. Bolalarda yashirin shakllar aniq klinik ko'rinishdagi bemorlardan 5–8 baravar ko'p bo'lishi mumkin, shuning uchun epidemik jarayon ko'pincha sezilmay rivojlanadi va o'choq kech aniqlanadi, tashxis qo'yilmagan bemorlar esa kasallikni tarqatishda davom etadi [2]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va moyillik",
+   "content": [
+    "Xavf guruhini uyushgan jamoalardagi 3–6 yoshli bolalar hamda homiladorlikning ikkinchi va uchinchi uch oyligidagi ayollar tashkil qiladi. Oldin emlanmagan va kasallanmagan har qanday kishi moyil, virus keng tarqalgan hududlarda zararlanish ko'pincha erta bolalikda sodir bo'ladi va kasallikni o'tkazganlarda umrbod mustahkam immunitet qoladi, qayta kasallanish deyarli uchramaydi [2, 6].",
+    "Sanitariya sharoiti yomon past va o'rta daromadli mamlakatlarda bolalarning 90 foizi 10 yoshgacha, ko'pincha belgisiz shaklda, virusni o'tkazadi. Kattalarda sariqlik tez-tez uchraydi, 6 yoshgacha bolalarda esa sariqlik atigi 10 foizda rivojlanadi, shuning uchun kasallik yashirin tarqaladi va rasmiy hisobda to'liq aks etmaydi, epidemiologik tahlil esa shu tufayli murakkablashadi [6]."
+   ]
+  },
+  {
+   "heading": "Bemorlarni aniqlash va ro'yxatga olish",
+   "content": [
+    "Bemorlarni aniqlash mulkchilik shaklidan qat'i nazar barcha davolash muassasalari tibbiyot xodimlari zimmasida, bunda sariqsiz va o'chirilgan shakllar ham hisobga olinadi. Gumon qilingan shaxslarda alanin aminotransferaza faolligi va qonda anti-HAV IgM aniqlanadi, zarur bo'lsa ular yuqumli kasalliklar statsionarining diagnostika bo'limiga yotqiziladi va kuzatuv ostida saqlanadi [2].",
+    "Gumon qilingan har bir bemor davolash muassasasida va hududiy sanitariya-epidemiologiya markazida ro'yxatga olinadi, shoshilinch xabarnoma tashxis qo'yilgandan keyin 24 soatdan kechiktirilmay yuboriladi. Har bir o'choq uchun epidemiologik tekshiruv kartasi to'ldiriladi, unda taxminiy zararlanish sababi, infeksiya manbai va yuqish omillari batafsil qayd etiladi, keyingi epidemiologik tahlil shu ma'lumotlarga tayanadi [2]."
+   ]
+  },
+  {
+   "heading": "O'choqni tekshirish va kuzatuv",
+   "content": [
+    "Har bir o'choq epidemiologik tekshiriladi, maqsad infeksiya manbai va yuqish omillarini aniqlashdir. Epidemiolog o'choq chegarasini belgilaydi, unga bemor yashirin davr oxirida va kasallikning dastlabki kunlarida bo'lgan bolalar va mehnat jamoalari, statsionarlar hamda sanatoriylar kiritiladi va ularning rahbarlari bu haqda xabardor qilinadi, shu bilan kuzatuvning to'liqligi ta'minlanadi [2].",
+    "O'choqdagi barcha shaxslar bemor aniqlangan kuni ko'rikdan o'tadi va bemor ajratilgan kundan boshlab 35 kun davomida tibbiy kuzatuvda bo'ladi. Kuzatuv har kuni so'rov, teri va sklera ko'rigi, termometriyadan iborat, haftada bir marta jigar va taloq o'lchami aniqlanadigan chuqur vrach ko'rigi o'tkaziladi, kerak bo'lsa alanin aminotransferaza tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Uyushgan jamoalarda cheklov tadbirlari",
+   "content": [
+    "Kuzatuv davrida muloqotdagi bolalar va xodimlar boshqa guruh, sinf yoki muassasaga o'tkazilmaydi, ularga rejali emlash ham o'tkazilmaydi. Yangi bolalar faqat avval VGA bilan og'rigan yoki emlangan bo'lsa, epidemiolog roziligi bilan qabul qilinadi, zararlangan guruhlar esa boshqalardan imkon qadar ajratiladi va umumiy tadbirlarda qatnashmaydi, bu aloqa xavfini kamaytiradi [2].",
+    "Jamoada ikki va undan ortiq holat qayd etilsa, tekshiruvni epidemiolog va sanitariya shifokori birgalikda o'tkazadi, natija dalolatnoma bilan rasmiylashtiriladi. Bir guruh yoki sinfda yashirin davr ichida, ya'ni 15–35 kunda, uch va undan ortiq holat bo'lsa, guruh yoki sinfni 35 kunga yopish masalasi hal qilinadi, bunda hamma choralar rejalashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Bemor yotqizilgunga qadar alohida xonada saqlanadi, unga o'z choyshabi, sochig'i, idish-tovog'i va gigiena buyumlari ajratiladi. Uyda joriy dezinfeksiyani oila a'zolari o'tkazadi, uni oilaviy shifokor tashkil qiladi va tibbiyot xodimlari yo'riqlaydi, xona har kuni shamollatiladi, qo'l tegadigan yuzalar esa namlab tozalanadi, shu orqali oila a'zolariga yuqish xavfi kamayadi [1, 2].",
+    "Bemor kiyim-kechagi 2 foizli sovunli-sodali eritmada qaynagandan keyin 15 daqiqa qaynatiladi, idish va o'yinchoqlar (plastmassadan tashqari) 2 foizli soda eritmasida 15 daqiqa qaynatiladi. Ajralmalar quruq xlorli ohak yoki kalsiy gipoxlorid bilan 200 g/kg miqdorda 30 daqiqaga aralashtiriladi, so'ng kanalizatsiyaga yoki hojatxonaga to'kiladi, hojatxona tutqichlari alohida lattada artiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "Yakuniy dezinfeksiya bemor shifoxonaga yotqizilgandan, sog'aygandan, vafot etgandan yoki dispanser kuzatuvi tugagandan keyin o'tkaziladi, A va E gepatit o'choqlari uning majburiy ro'yxatiga kiradi. Buyurtma sanitariya-epidemiologiya markazining dezinfeksiya bo'limiga yoki shahar dezinfeksiya stansiyasiga bemor ajratilgandan keyin 24 soat ichida beriladi, kechikish esa o'choqda yuqish xavfini saqlab qoladi [1, 2].",
+    "Sifat mezonlari aniq: o'choqda qamrov kamida 95 foiz bo'lishi, ish bemor yotqizilgandan keyin 24 soat ichida bajarilishi kerak. Surtmalarda patogen bo'lmagan mikroflora musbat natijalarning 5 foizidan oshmasa tadbir sifatli hisoblanadi, qoniqarsiz natijada yakuniy dezinfeksiya qaytadan o'tkaziladi, ish natijalari esa maxsus shaklda qayd etiladi va nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Bolalar muassasalarida tadbirlar",
+   "content": [
+    "Maktabgacha ta'lim muassasalarida karantin oxirgi bemor ajratilgandan keyin 35 kun davom etadi, bu muddatda xodimlar joriy dezinfeksiyani o'tkazadi. Pol, mebel, deraza tokchasi, eshik tutqichlari va jo'mraklar kuniga kamida ikki marta dezinfeksiyalovchi eritma bilan namlangan mato bilan artiladi, ichimlik suvi qaynatib beriladi, har bir bolaga alohida sochiq va sovun ajratiladi [2].",
+    "Kamerali dezinfeksiya VGA va VGE bilan bog'liq ketma-ket holatlarda hamda oilaviy o'choqlarda uch va undan ortiq bemor aniqlanganda o'tkaziladi, boshqa o'choqlarda majburiy emas. Maktabda guruhli kasallanishda yakuniy ishlovni maktabning texnik xodimlari dezinfeksiya bo'limi tavsiyasi bilan bajaradi, bunda sinf, oshxona, sanitariya tugunlari, koridor, sport va musiqa zallari ishlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Suv va oziq-ovqat omillarini nazorat qilish",
+   "content": [
+    "Guruhli kasallanish yoki epidemiya vaqtida suv va oziq-ovqat yo'lini hisobga olgan tadbirlar majmuasi o'tkaziladi, tekshiruvni davlat sanitariya-epidemiologiya nazorati organlari olib boradi. Suv ta'minoti, oziq-ovqat sanoati, savdo, ommaviy ovqatlanish va bolalar muassasalari ustidan kuchaytirilgan nazorat o'rnatiladi, hudud rahbariyati tarkibida tezkor shtab tuziladi va bartaraf etish rejasi ishlab chiqiladi [2].",
+    "Tekshiruvda o'choq chegarasi, xavf ostidagi shaxslar doirasi va ular uchun 35 kunlik kuzatuv aniqlanadi, bemorlar kasalxonaga yotqiziladi. Atrof-muhit obyektlaridan virusologik tekshiruv uchun namuna olinadi, besh va undan ortiq holat bo'lsa shoshilinch xabar 2 soat ichida telefon orqali, 12 soat ichida yozma yuboriladi, ma'lumot yuqori bosqichlarga uzatiladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Maxsus profilaktika va xalqaro yondashuv",
+   "content": [
+    "Emlash uchun xavfsizligi va samaradorligi yuqori rekombinant vaksinalar qo'llanadi, vaksina bir yoki ikki marta kiritiladi. Epidemik noxush hududlarda va o'choqlarda emlash 2 yoshdan boshlab o'tkaziladi, ommaviy emlash immunoprofilaktika bo'yicha sanitariya qoidalari asosida, yosh guruhlari esa epidemiologik tahlil natijasiga qarab tanlanib amalga oshiriladi va qayd etib boriladi [2, 4].",
+    "Xalqaro tavsiya toza ichimlik suvi, kanalizatsiyani to'g'ri chiqarish, ovqatdan oldin va hojatxonadan keyin qo'l yuvish hamda emlashni eng samarali choralar deb ataydi. Virus bilan zararlangan 6 yoshgacha bolalarning faqat 10 foizida sariqlik rivojlanadi, shu sababli sanitariya choralari belgisiz tashuvchilarga ham yo'naltirilishi va hamma bolalarni qamrab olishi lozim [6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "VGA o'choqlarida epidemiyaga qarshi tadbirlar najas-og'iz mexanizmini uzishga qaratiladi: bemorni erta aniqlash, 35 kunlik kuzatuv, jamoalarda cheklovlar, joriy va yakuniy dezinfeksiya, suv va oziq-ovqat nazorati hamda emlash. Dezinfeksiyani 24 soat ichida va kamida 95 foiz qamrov bilan o'tkazish, kuzatuv muddatiga to'liq rioya etish tadbirlar samaradorligini belgilaydi [1, 2, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2018-yil 27-avgustdagi 542-son buyrug'i. O'zbekiston Respublikasida virusli gepatitlarning tashxisoti, davosi va profilaktikasi bo'yicha chora-tadbirlarni yanada takomillashtirish to'g'risida (1-ilova «Virusli gepatitlar epidemiologiyasi, profilaktik va epidemiyaga qarshi tadbirlarni tashkil etish»; 2-ilova «Virusli gepatitlarda dezinfeksiya tadbirlarini tashkil etish va o'tkazish»). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (15-jadval «Virusli gepatitlarda dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "СанПиН № 0239-07 (Дополнение №3). Иммунопрофилактика инфекционных заболеваний в республике Узбекистан. Ташкент, 2015. xayrullokomilov.uz/kutubxona, material ID 812.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining 2022-yildagi 28-son qarori. Epidemiologik ahamiyatga ega favqulodda vaziyatlardagi tezkor harakatlar to'g'risida. Toshkent, 2022. xayrullokomilov.uz/kutubxona, material ID 578.",
+  "World Health Organization. Hepatitis A. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+ ]
+}

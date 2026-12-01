@@ -1,0 +1,108 @@
+{
+ "number": 61,
+ "title": "61. Grippning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gripp A va B tipidagi viruslar qo'zg'atadigan o'tkir respirator infeksiya bo'lib, dunyoda yiliga taxminan bir milliard kasallanish, 3-5 million og'ir kechish va 290 000 dan 650 000 gacha nafas yo'llari bilan bog'liq o'lim holatiga sabab bo'ladi. Qo'zg'atuvchi havo-tomchi mexanizmi bilan tez tarqaladi, shu sababli choralar aynan shu mexanizmni uzishga qaratiladi [7, 8].",
+    "Ushbu mavzuda infeksiya manbai va yuqish yo'llari, xavf guruhlari, epidemiologik nazorat va laboratoriya tasdig'i, emlash, shaxsiy himoya, bemorni ajratish, tibbiyot muassasalaridagi tartib hamda dezinfeksiya tadbirlari ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari va xalqaro tamoyillar o'zaro uyg'unlikda, mavsumga tayyorgarlik va nazorat tartibiga moslab yoritiladi [2, 3, 8]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "Gripp asosan havo-tomchi mexanizmi bilan yuqadi: bemor yo'talganda, aksirganda yoki gapirganda virusli tomchilar atrofdagilarning og'iz va burun shilliq qavatiga tushadi. Tomchilar bemordan taxminan 1,8 metr, ya'ni 6 fut masofagacha tarqaladi, virus ifloslangan qo'llar orqali ham o'tadi. Infeksiya gavjum joylarda, jumladan maktab va keksalar uylarida, tez tarqaladi [7, 8, 9].",
+    "Havo-tomchi yo'lidan tashqari ifloslangan qo'llar va yuzalar orqali kontakt yo'li ham amalga oshishi mumkin, shu sababli qo'l gigienasi va tez-tez tegiladigan yuzalarni tozalash tadbirlar tizimining ajralmas qismi hisoblanadi. Qo'zg'atuvchi tashqi muhit omillariga chidamsiz bo'lib, asosan bevosita aloqa va aerozol orqali tez yuqishi bilan ajralib turadi [7, 8]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumlilik davri",
+   "content": [
+    "Infeksiya manbai kasallikning yengil, og'ir yoki belgisiz shaklidagi odamdir. Yashirin davr o'rtacha 2 kun, 1 kundan 4 kungacha davom etadi, kasallik to'satdan isitma, quruq yo'tal, tomoq og'rig'i, bosh va mushak og'rig'i bilan boshlanadi, ko'pchilik bemor taxminan bir haftada dori-darmonsiz tuzaladi. Birinchi belgilar paydo bo'lishi bilan bemor uyda qolishi tavsiya etiladi [8].",
+    "Bemor birinchi belgilar paydo bo'lishi bilan atrofdagilar uchun xavfli bo'ladi va bu xavf 3-5 kun saqlanadi: bemorlarning taxminan 90 foizi shu davr oxirida epidemik ahamiyatini yo'qotadi, 10 foizi virusni olti haftagacha ajratishi mumkin. Yengil va belgisiz shakllar faol hayot tarzi tufayli kasallikni keng tarqatadi [7]."
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon va mavsumiylik",
+   "content": [
+    "Mo'tadil iqlimda mavsumiy epidemiyalar asosan qishda kuzatiladi, tropik hududlarda esa infeksiya yil davomida tartibsiz avj olishi mumkin. Pandemiyalarni faqat A tipidagi viruslar keltirib chiqargan, hozir odamlar orasida A(H1N1) va A(H3N2) kichik turlari aylanadi, B tipi esa Yamagata va Victoria liniyalariga bo'linadi, C tipi yengil kechadi va jamoat salomatligi uchun deyarli ahamiyatga ega emas [8].",
+    "Yuza antigenlarning o'zgarib turishi aholida mustahkam immunitet saqlanishiga imkon bermaydi: kichik o'zgarishlar yangi epidemiyalarga, keskin o'zgarishlar pandemiyalarga olib keladi. O'zbekistonda yirik epidemiyalar o'rniga sporadik holatlar va kichik avj olishlar kuzatilgan, kasallanish ko'rsatkichi yillar bo'yicha kamayib borgan, ammo xavf saqlanadi, shu bois vaksina tarkibi va nazorat har yili qayta ko'rib chiqiladi [7]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Og'ir kechish va asoratlar xavfi homilador ayollarda, 5 yoshgacha bolalarda, keksalarda, surunkali yurak, o'pka, buyrak va modda almashinuvi kasalliklari bor shaxslarda hamda immuniteti susaygan bemorlarda yuqori bo'ladi. Tibbiyot xodimlari bemorlar bilan ko'p aloqada bo'lgani uchun o'zi kasallanish va zaif kishilarga yuqtirish xavfiga ega bo'ladi [8].",
+    "Amaldagi tartibda 2 oygacha bo'lgan go'daklarda tutqanoq, nafas tezlashishi yoki ko'krak qafasining ichiga kuchli tortilishi kuzatilsa, kasallik shakli qanday bo'lishidan qat'i nazar shoshilinch gospitalizatsiya qilinadi. O'rta og'ir va og'ir kechayotgan homilador ayollar, bolalar, keksalar va surunkali kasalligi borlar ham o'z vaqtida shifoxonaga yotqiziladi, bunda keksalar va surunkali kasalligi borlarni taqsimlash uchun alohida algoritm qo'llanadi [4]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va laboratoriya tasdig'i",
+   "content": [
+    "Mavsum davomida har yili 1-oktabrdan Qo'mita va uning hududiy boshqarmalari qoshida epidemiyaga qarshi tadbirlarni nazorat qiluvchi va muvofiqlashtiruvchi shtablar ishlaydi. Hududiy boshqarmalar grippga o'xshash kasalliklar va o'tkir respirator infeksiyalarning haftalik epidemik bo'sag'asini hisoblaydi, tezkor ma'lumotlar har dushanba kuni soat 11:00 gacha jamlanadi, bu ma'lumotlar epidemik vaziyatni bo'sag'a darajasi bo'yicha baholash imkonini beradi [3].",
+    "Laboratoriya tasdig'i uchun burun yoki tomoqdan surtma olinadi, PZR bilan avval A va B tipidagi gripp aniqlanadi, so'ngra A tipining H1N1pdm09 va H3N2 kichik turlari tekshiriladi. Grippga manfiy namunalar yana yettita respirator virus turiga tekshiriladi, tezkor diagnostik testlarning sezgirligi esa PZRga nisbatan past bo'ladi [6, 8]."
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "Emlash grippni oldini olishning eng samarali usuli hisoblanadi: xavfsiz va samarali vaksinalar 60 yildan ortiq qo'llanadi, emlashdan hosil bo'lgan immunitet vaqt o'tishi bilan pasayadi, shuning uchun har yili qayta emlash zarur. Vaksina tarkibi yiliga ikki marta yangilanib, aylanayotgan viruslarga moslashtiriladi, emlash esa ayniqsa xavfi yuqori guruhlar va ularni parvarish qiluvchilar uchun muhim [8].",
+    "Milliy tartibda emlash punktlarida xavfsiz emlash har yili 20-sentabrgacha ta'minlanadi, xavfi yuqori guruhlar, jumladan bolalar uylari va internat uylari aholisi 1-noyabrgacha emlanadi. Epidemiologik ko'rsatma bo'yicha 6 oylikdan boshlab har yili 60 yoshdan oshganlar, surunkali kasalligi borlar, tez-tez kasallanuvchilar, maktabgacha yoshdagi bolalar va aholiga xizmat ko'rsatuvchilar emlanadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Respirator gigiyena va shaxsiy himoya",
+   "content": [
+    "Yo'talganda og'iz va burunni salfetka bilan yopish, ishlatilgan salfetkani to'g'ri tashlash, qo'llarni muntazam yuvish va quritish, o'zini yomon his qilganda uyda qolish hamda kasallar bilan yaqin aloqadan saqlanish gripp yuqishini kamaytiradi. Xalqaro tamoyilda kasallikni erta aniqlash va tarqalishni boshlanish nuqtasida cheklash, jumladan respirator gigiyena, ma'muriy chora hisoblanadi [8, 10].",
+    "Tibbiyot xodimlari himoya niqobini har 3-4 soatda almashtiradi, muassasalarda nafas yo'llarini himoya qiluvchi vositalarning yetarli zaxirasi yaratiladi. Gripp tarqalgan davrda barcha palatalarda xodimlar og'iz va burunni to'liq yopadigan to'rt qatlamli niqob taqadi, niqoblarning o'z vaqtida almashtirilishi uchun bo'lim katta hamshirasi javob beradi, ishlatilgan niqoblar qopqoqli, belgi qo'yilgan idishga yig'iladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va uyda parvarish",
+   "content": [
+    "Yengil kechayotgan bemor alohida xonaga joylashtiriladi, xona kuniga kamida ikki marta tozalanadi va shamollatiladi. Bemorning sochig'i, idish-tovog'i va shaxsiy buyumlari alohida hamda toza saqlanadi, parvarish qiluvchi qo'llarini tez-tez yuvadi va bemor ko'z, burun, og'izga qo'l tekkizmasligi uchun nazorat qilinadi, bolalarga esa har soatda 50 ml gacha suv beriladi [1, 4].",
+    "Oilaviy o'choqda bemor yotgan xonadagi qo'l tegadigan barcha yuzalar, ya'ni to'shak, stul, stol va eshik tutqichlari joriy dezinfeksiya qilinadi, bundan oldin yuzalar tozalanadi. Faqat ajratish bilan cheklanish yetarli emas, chunki bemor shifokorga kech murojaat qiladi va ko'pchilik kasallikni oyoqda o'tkazadi, xona har kuni shamollatiladi va quyosh nuri kirishiga sharoit yaratiladi [1, 7]."
+   ]
+  },
+  {
+   "heading": "Tibbiyot muassasalarida epidemiyaga qarshi tartib",
+   "content": [
+    "Yuqumli kasalliklar shifoxonalari, tug'ruq komplekslari va perinatal markazlarda gripp bilan og'rigan bemorlar uchun zaxira o'rinlar tashkil etiladi, ekspress-testlar, virusga qarshi dori, shaxsiy himoya va dezinfeksiya vositalarining yetarli zaxirasi yaratiladi. Zaxira o'rinlar sanitariya qoidalari talabiga muvofiq ishlashi nazorat qilinadi, davolanayotgan homilador ayollar hamda bolalar soni bo'yicha kunlik hisobot yuritiladi [3, 4].",
+    "Nafas yo'llari infeksiyasi bilan davolanayotgan bemorlar yotgan xonalarga qarindoshlar va begona shaxslar kiritilmaydi. Shoshilinch operatsiyaga yotqizilgan bemorda gripp aniqlansa, yuqish yo'llariga mos izolyatsiya tizimi qo'llanadi: alohida palata ajratiladi va xodimlar butun muddat davomida shaxsiy himoya vositalarida ishlaydi, bu chora kasalxona ichida tarqalishning oldini olishga qaratilgan [2, 4]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Gripp va o'tkir respirator infeksiyalarda bemor balg'ami quruq xlorli ohak bilan 1:5 nisbatda sepilib, 1 soat saqlanadi. Ichki kiyim va choyshablar 2 foizli sovun-soda eritmasida 15 daqiqa qaynatiladi yoki 1 foizli xlor tutuvchi eritmada ivitiladi, idish-tovoq va o'yinchoqlar ovqat qoldig'idan tozalanib, 15 daqiqa qaynatiladi [2].",
+    "Guruh xonalari, palatalar, yo'laklar, eshik tutqichlari va jihozlar kuniga kamida ikki marta yuvish vositalari hamda 0,5 foizli xlor tutuvchi eritma bilan tozalanadi. Tuvaklar 1 foizli xlor tutuvchi eritmada 1 soat ivitiladi, ko'rpa-to'shak va ustki kiyim esa dezinfeksiya kamerasida ishlanadi, tozalash anjomlari ham tuvaklar singari 1 foizli eritmada ishlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Profilaktik va yakuniy dezinfeksiya",
+   "content": [
+    "Profilaktik dezinfeksiya jamoat binolari va joylashtirish vositalarida oyda bir marta o'tkaziladi, epidemik kasalliklar mavsumida uning davriyligi oshiriladi. Ishlovdan keyin barcha yuzalar nam mato bilan artiladi, xonalar shamollatiladi, ta'lim tashkilotlarida esa faqat IV xavf sinfiga kiruvchi dezinfeksiya vositalaridan foydalaniladi, obyekt xodimlari ishlov o'tkazilishi haqida bir kun oldin ogohlantiriladi [1].",
+    "Majburiy yakuniy dezinfeksiya o'tkaziladigan kasalliklar ro'yxatida vabo, qorin tifi, difteriya, A va E virusli gepatitlar kabi infeksiyalar bor, gripp bu ro'yxatga kirmaydi. Gripp o'chog'ida joriy dezinfeksiya, kunlik shamollatish va nam tozalash qo'llanadi. Yakuniy dezinfeksiya majburiy bo'lgan boshqa o'choqlarda ishlov 24 soat ichida va kamida 95 foiz qamrov bilan bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gripp havo-tomchi mexanizmi bilan yuqadi va bemor birinchi belgilardan boshlab 3-5 kun xavfli bo'lib qoladi. Shu bois yillik emlash, respirator gigiyena, niqob taqish, bemorni ajratish va parvarish qilish, joriy dezinfeksiya hamda shtablar nazorati birgalikda qo'llanadi, yakuniy dezinfeksiya esa majburiy ro'yxatga kirmaydi, mavsum oldidan zaxira o'rinlar va himoya vositalari tayyorlanadi [1, 3, 7, 8]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2024-yil 10-sentabrdagi 292-son buyrug'i. Gripp va o'tkir hamda og'ir o'tkir respirator infeksiyalar mavsumida aholi o'rtasida epidemik barqarorlikni ta'minlash borasida amalga oshiriladigan chora-tadbirlar to'g'risida. Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 2751.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2023-yil 25-sentabrdagi 236-son buyrug'i. Gripp va o'tkir respirator infeksiyalar mavsumiga tayyorgarlik ko'rish choralarini kuchaytirish to'g'risida. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 371.",
+  "SanQvaM № 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi. Toshkent, 2017 (25.07.2017). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining buyrug'iga 9-ilova. Gripp va O'RVIga polimeraza zanjir reaksiyasi (PZR) usulida tekshiruvlarni amalga oshirish bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1450.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Influenza (seasonal). Fact sheet. Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
+  "Centers for Disease Control and Prevention. Influenza (Flu): how flu spreads. Atlanta: CDC, 2024. https://origin.cdc.gov/flu/spread/index.html",
+  "World Health Organization. Infection prevention and control of epidemic- and pandemic-prone acute respiratory infections in health care. Geneva: WHO, 2014. https://www.who.int/publications/i/item/infection-prevention-and-control-of-epidemic-and-pandemic-prone-acute-respiratory-infections-in-health-care"
+ ]
+}

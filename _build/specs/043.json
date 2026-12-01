@@ -1,0 +1,104 @@
+{
+ "number": 43,
+ "title": "43. Sun'iy yuqish yo'llari bilan shifoxona ichi infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sun'iy yuqish yo'llari shifoxona ichi infeksiyalarida qo'zg'atuvchi tibbiy aralashuv paytida, ya'ni inyeksiya, jarrohlik, endoskopiya, qon quyish va boshqa invaziv muolajalar orqali to'g'ridan-to'g'ri to'qima yoki qonga tushganda amalga oshadi. Qo'zg'atuvchi ko'pincha ifloslangan asbob, eritma, tibbiyot xodimining qo'li yoki qon mahsuloti orqali o'tadi, shuning uchun nazorat har bir bosqichni qamrab oladi [1, 3].",
+    "Ushbu mavzuda dezinfeksiya tadbirlarining asosiy yo'nalishlari ketma-ket ko'rib chiqiladi: qo'l gigiyenasi, qo'lqop va inyeksiya xavfsizligi, tibbiy buyumlarni dezinfeksiya qilish va sterilizatsiyadan oldingi tozalash, sterilizatsiya, endoskoplar, qon xizmati, yuzalarni ishlash hamda xodimlar himoyasi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan, xalqaro yondashuv esa tamoyillarni to'ldiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yo'nalishlarning umumiy ro'yxati",
+   "content": [
+    "Asosiy yo'nalishlar quyidagilardan iborat: tibbiyot xodimlari qo'lini gigiyenik ishlash; qo'lqop bilan ishlash; ishlatilgan buyumlarni dezinfeksiya qilish; sterilizatsiyadan oldingi tozalash va uning sifatini nazorat qilish; sterilizatsiya; endoskoplarning yuqori darajadagi dezinfeksiyasi; yuzalar va tozalash anjomlarini ishlash; chiqindi va kirni zararsizlantirish. Barcha yo'nalishlar bir vaqtda tizim sifatida qo'llanadi [1, 2].",
+    "Ushbu yo'nalishlar bir-birini to'ldiradi: bittasining buzilishi qolganlarining samarasini kamaytiradi. Masalan, yaxshi tozalanmagan asbobda sterilizatsiya qo'zg'atuvchiga to'liq ta'sir qilmaydi, shu bois har bir bosqich alohida nazorat qilinadi, natijalar qayd etib boriladi va shifoxona epidemiologi tomonidan muntazam tahlil qilinadi. Natijada dezinfeksiya alohida tadbir emas, balki yagona tizim bo'lib ishlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari va xavf guruhlari",
+   "content": [
+    "Virusli gepatit B ning sun'iy yuqish yo'llari teri va shilliq qavat yaxlitligini buzuvchi muolajalarda, ya'ni nosteril asbob, bir necha bemorga ishlatilgan ko'p dozali flakon, tekshirilmagan qon mahsuloti va qo'zg'atuvchi bilan ifloslangan tibbiyot xodimi qo'li orqali amalga oshadi. Shifoxonadan tashqarida tatuirovka, pirsing va umumiy asboblar xavf tug'diradi [3].",
+    "Har bir bemor gemokontakt infeksiyalar, ya'ni gepatit B, C va OIV manbai bo'lishi mumkin deb qaraladi va profilaktika shu asosda quriladi. Yuqori xavfdagi guruhga invaziv tekshiruv va davo olayotgan bemorlar, qon va uning tarkibiy qismlari oluvchilar hamda qon bilan doimiy aloqada bo'lgan xodimlar kiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'l gigiyenasi",
+   "content": [
+    "Tibbiyot xodimlarining qo'li ikki usulda ishlanadi: sovun va suv bilan gigiyenik yuvish yoki teri antiseptigini oldindan yuvmasdan qo'l terisiga surtish. Ishlov bemor bilan bevosita aloqadan oldin, ajralma va shilliq qavat bilan aloqadan keyin, muolajalar oldidan hamda bemor atrofidagi uskunaga tegilgandan so'ng bajariladi, shu tariqa yuqish zanjiri uziladi [1].",
+    "Samarali ishlov uchun tirnoqlar qisqa bo'lishi, lak, sun'iy tirnoq, uzuk va boshqa taqinchoqlar bo'lmasligi kerak. Antiseptik dozatorlar murakkab parvarish bo'limlarida bemor yonida joylashtiriladi, tirsakli yoki fotoelementli dozatorlarga ustunlik beriladi. Qo'l gigiyenasi talablariga rioya etilishi doimiy nazorat qilinib, natijalar xodimlarga ma'lum qilinadi va ular o'qitiladi [1]."
+   ]
+  },
+  {
+   "heading": "Qo'lqop va inyeksiya xavfsizligi",
+   "content": [
+    "Barcha tomir ichiga inyeksiyalar ko'rik qo'lqopida bajariladi. Qo'lqop har bir bemor uchun alohida ishlatiladi, bemor tumbochkasida saqlanadi va smena oxirida yig'ilib, belgilangan tartibda yo'qotiladi. Mushak va teri ostiga inyeksiyalar qo'lqopsiz o'tkazilishi mumkin, ammo infeksion shifoxonalarda bu istisno qo'llanmaydi, muolajadan oldin va keyin qo'l ishlanadi [1].",
+    "Ishlatilgan shpritslar, tizimlar va paxta sharlari muolajaxona sharoitida dezinfeksiya qilinadi, o'tkir chiqindilar esa B sinfiga mansub teshilmaydigan idishga yig'iladi. Qon yoki biologik suyuqlik tekkan qo'lqop dezinfeksiya qilinib yo'qotiladi. Bir necha bemorga ishlatiladigan ko'p dozali flakon va gepatit B yuzaki antigeniga tekshirilmagan qon mahsuloti qo'zg'atuvchi o'tishining alohida omillari hisoblanadi, shuning uchun ular nazoratga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Buyumlarni dezinfeksiya qilish va sterilizatsiyadan oldingi tozalash",
+   "content": [
+    "Markazlashtirilgan sterilizatsiya bo'limiga kamida 10 daqiqa 0,5 foizli xlor saqlovchi dezinfektantda ishlangan va suvda chayilgan asboblar qabul qilinadi. Sterilizatsiyadan oldingi tozalash faqat markazlashtirilgan bo'limda bajariladi, mikrojarrohlik o'tkaziladigan statsionarlarda esa operatsiya bloklarida ham o'tkazish mumkin. Boshqa statsionarlarning davolash bo'limlarida, operatsiya bloklarida va bog'lov xonalarida bu bosqich taqiqlanadi [1].",
+    "Tozalash sifati qon qoldig'iga azopiram yoki amidopirin, ishqoriy qoldiqqa esa fenolftalein sinamasi bilan baholanadi. Qon qoldig'i uchun smenada ishlangan har bir nomdagi buyumning 10 foizi, lekin kamida 3-4 tasi tekshiriladi. Ishqoriy qoldiq uchun distillangan suvda chayilgan har bir partiyadan kamida 3-4 ta buyum olinadi va natija qayd etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Sterilizatsiya",
+   "content": [
+    "Sterilizatsiya bakteriya sporalarini ham o'z ichiga olgan barcha mikroorganizmlarni yo'qotadi. Unga yara yuzasi bilan, qon bilan va inyeksiya preparatlari bilan tegadigan hamda shilliq qavatga tegib, uni shikastlashi mumkin bo'lgan barcha buyumlar yuboriladi. Usullar fizik, ya'ni bug', quruq issiq havo va qizigan sharchalar, hamda kimyoviy bo'ladi [1].",
+    "Bug' usulida 0,20 MPa bosim va 132 daraja haroratda sterilizatsiya muddati 20 daqiqa, 0,11 MPa bosim va 120 daraja haroratda qo'lda boshqarishda 45 daqiqa. Filtrsiz sterilizatsiya qutisida ikki qavatli yumshoq o'ramdagi buyumlarda steril holat 3 sutka saqlanadi, shu sababli saqlash muddati doimo hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Endoskoplar",
+   "content": [
+    "Endoskoplar shilliq qavat bilan tegadi yoki steril to'qimaga kiradi, shu sababli ularni qo'llash bemor va xodimlarning zararlanish xavfi bilan bog'liq. Aralashuvlar nosteril va steril turlarga bo'linadi: nosteril aralashuvda endoskop tabiiy yo'llar orqali kiritiladi, steril aralashuvda esa teri yoki shilliq qavat kesimi orqali kiritiladi, bunga qarab qayta ishlash tartibi tanlanadi [1].",
+    "Endoskoplarda yuqori darajadagi dezinfeksiya vegetativ bakteriyalarni, mikobakteriyalarni, zamburug'larni, viruslarni va ayrim sporalarni yo'qotadi. U qo'lda yoki yuvish-dezinfeksiyalash mashinasida bajariladi. Endoskoplarni qayta ishlash sifatining laboratoriya nazorati infeksion nazorat komissiyasining ish rejasiga kiritiladi, tozalash esa azopiram va fenolftalein sinamalari bilan tekshiriladi, natijalar maxsus jurnalda qayd etiladi va saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Qon xizmati va laboratoriya",
+   "content": [
+    "Qon xizmati muassasalarida qon yig'ish faqat steril bir martalik gemokonteyner, qon quyish tizimi, steril qo'lqop va bog'lov materialida o'tkaziladi. Qon yig'ish zali nam usulda tozalanadi, dezinfeksiya vositasi bilan ishlanadi va 30 daqiqa kvarslanadi. Plazma gepatit B yuzaki antigeni, OIV, zaxm va brutsellyozga ikki marta tekshiriladi [1].",
+    "Klinik laboratoriyada qon olish xonasida sovun va suv bilan yuvinadigan joy, bakteritsid nurlatgich hamda ishlatilgan ignalar uchun chidamli idish bo'ladi. Qon tekkan ko'p martalik jgut zararsizlantiriladi, bir martalik jgut esa chiqindi bilan birga yo'qotiladi. Qon olishda xodim himoya kiyimida ishlaydi, kiyim ifloslansa, zudlik bilan almashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Yuzalar, uskuna va tozalash anjomlari",
+   "content": [
+    "Dezinfeksiya vositalarining ishchi eritmalari alohida idishlarda tayyorlanadi: tibbiy buyumlar, xona yuzalari va mebel, tozalash materiali hamda B va V sinf chiqindilari uchun. Idishda vosita nomi, konsentratsiyasi, maqsadi, tayyorlangan sana va yaroqlilik muddati yoziladi. Tozalash anjomlari rangi va belgisi bo'yicha xonalarga biriktiriladi. Vositalar III-IV xavf sinfiga mansub bo'lishi shart [1, 2].",
+    "Infeksion, sil va teri-venerologik statsionarlarda joriy tozalash kuniga uch marta o'tkaziladi, shundan bir marta dezinfeksiya vositasi bilan. Operatsiya bloklari, muolajaxona va bog'lov xonalarida joriy tozalash kamida uch marta bajariladi. Aseptik xonalarda umumiy tozalash haftada bir marta, boshqa xonalarda oyda kamida bir marta o'tkaziladi, ishchi yuzalar 0,5 foizli xlorli eritma bilan ishlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xodimlar himoyasi va epidemiologik tekshiruv",
+   "content": [
+    "Gepatit B ga qarshi emlash ma'lumoti bo'lmagan va yuqori xavfdagi xodim ishga qabul qilinganda profilaktik emlanadi. Bu choralar xodimning o'zi zararlanishining va bemorga qo'zg'atuvchini yuqtirish xavfining oldini oladi. Dezinfeksiya va profilaktika ishlari uchun javobgarlik bosh shifokor, bo'lim mudirlari va tungi navbatchi shifokorlarga yuklatiladi, ya'ni ishlar nazoratsiz qolmaydi [1].",
+    "Parenteral gepatit bilan shifoxona ichida zararlanishning har bir holati majburiy tekshiriladi. Tekshiruvda markazlashtirilgan sterilizatsiya bo'limi faoliyati, sanitariya-epidemiologik va sterilizatsiya tartibiga rioya baholanadi. Bemor qon yoki uning preparatini olgan bo'lsa, qon quyish stansiyasi yoki bo'limi faoliyati ham tekshiriladi, aybdorlar qonunga muvofiq intizomiy, ma'muriy yoki jinoiy javobgarlikka tortiladi [3]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Tibbiy yordam bilan bog'liq infeksiyalar yordam ko'rsatishdagi eng ko'p uchraydigan salbiy hodisalardan biri bo'lib, taraqqiy etgan mamlakatlarda bemorlarning 7 foizigacha, rivojlanayotgan mamlakatlarda 10 foizigacha shunday infeksiya yuqtiradi. Ularning katta qismi infeksiya nazorati va profilaktikasi dasturlari orqali oldini olinadi, ya'ni ular boshqariladigan va oldini olish mumkin bo'lgan xavf hisoblanadi [4].",
+    "Qo'l gigiyenasi bo'yicha xalqaro yondashuv qo'zg'atuvchilar bemorga va xodimga o'tishini kamaytirishga qaratilgan, tibbiy buyumlarni zararsizlantirish va qayta ishlash esa tegishli infrastruktura hamda yagona tartiblarni talab qiladi. Shu sababli sterilizatsiya, tozalash va dezinfeksiya bosqichlari mustaqil rejalashtiriladi va nazorat qilinadi. Bu ko'rsatmalar tibbiyot rahbarlari va xodimlari uchun mo'ljallangan [5, 6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sun'iy yuqish yo'llari bilan shifoxona ichi infeksiyalarida dezinfeksiya qo'l gigiyenasi, qo'lqop va inyeksiya xavfsizligi, buyumlarni dezinfeksiya qilish va sterilizatsiyadan oldingi tozalash, sterilizatsiya, endoskoplar, qon xizmati va yuzalarni ishlashni o'z ichiga oladi. Tozalash sifati azopiram va fenolftalein sinamalari bilan, sterilizatsiya esa belgilangan rejim bilan nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2018-yil 27-avgustdagi 542-son buyrug'i. O'zbekiston Respublikasida virusli gepatitlarning tashxisoti, davosi va profilaktikasi bo'yicha chora-tadbirlarni yanada takomillashtirish to'g'risida. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "World Health Organization. Guidelines on core components of infection prevention and control programmes at the national and acute health care facility level. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549929",
+  "World Health Organization. WHO guidelines on hand hygiene in health care. Geneva: WHO, 2009. https://www.who.int/publications/i/item/9789241597906",
+  "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+ ]
+}

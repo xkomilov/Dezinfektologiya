@@ -1,0 +1,107 @@
+{
+ "number": 67,
+ "title": "67. OITSning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Odam immunitet tanqisligi virusi (OIV) immun tizimini zararlaydi, orttirilgan immunitet tanqisligi sindromi (OITS) esa infeksiyaning eng ilg'or bosqichi hisoblanadi. 2025-yil oxirida dunyoda taxminan 41,0 million kishi OIV bilan yashagan, o'sha yili 1,2 million yangi holat aniqlangan va 570 000 kishi OIV bilan bog'liq sabablardan vafot etgan [8].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyati, yuqish yo'llari, infeksiya manbai, xavf guruhlari, vertikal yuqish, epidemiologik surishtiruv, laboratoriya tasdig'i, tibbiyot muassasalaridagi chora-tadbirlar, xizmat yuzasidan aloqa hamda dezinfeksiya ketma-ket ko'rib chiqiladi. Milliy sanitariya qoidalari va xalqaro tamoyillar birgalikda amaliy jihatdan yoritiladi, har bir yo'nalishda bajariladigan talablar ajratib ko'rsatiladi [2, 3, 8]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va tashqi muhitdagi chidamliligi",
+   "content": [
+    "OIV retroviruslar oilasining lentivirus avlodiga kiradi, hozir uning ikki turi, OIV-1 va OIV-2 farqlanadi, ular antigen tuzilishi bilan bir-biridan farq qiladi. Virus tashqi muhitga chidamsiz bo'lib, 56 darajada 30 daqiqa qizdirilganda, qaynatilganda esa 1-5 daqiqada halok bo'ladi, shu sababli sterilizatsiya va dezinfeksiya rejimlari to'liq bajarilsa yuqish xavfi keskin kamayadi [7].",
+    "Virus quruq holatda 22 darajadan oshmagan haroratda 4-6 kun saqlanadi, ultrabinafsha nurlar va ionli radiatsiyaga chidamli bo'ladi. Shu sababli epidemiyaga qarshi tadbirlar tashqi muhitdagi ifloslanishni bartaraf etishdan ko'ra, avvalo qon va biologik suyuqliklar bilan aloqani, ya'ni yuqish mexanizmini uzishga qaratiladi, chunki virus aralashgan qon va ajralmalar asosiy xavf manbai hisoblanadi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va yo'llari",
+   "content": [
+    "OIV infeksiyasi qon, ona suti, urug' va qin ajralmalari kabi infeksiyalangan odamning biologik suyuqliklari bilan almashinuvda yuqadi, shuningdek homiladorlik va tug'ruq davrida onadan bolaga o'tishi mumkin. Isbotlangan yo'llar uchta: jinsiy aloqa, parenteral yo'l va vertikal yuqish, bu yo'llarning har biri uchun alohida profilaktika yo'nalishi mavjud [6, 8].",
+    "Infeksiya o'pish, quchoqlash, qo'l berib ko'rishish, umumiy idishda ovqatlanish, suv yoki shaxsiy buyumlardan foydalanish kabi kundalik aloqa bilan yuqmaydi. Jarohatlanmagan teri va shilliq qavatlar orqali kasallik o'tmaydi, havo-tomchi va maishiy yo'llar ahamiyatga ega emas, qon so'ruvchi hasharotlar chaqishi orqali yuqishi ham isbotlanmagan, shu bois jamoadagi oddiy aloqa xavfsiz hisoblanadi [6, 8]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumlilik davri",
+   "content": [
+    "Infeksiya manbai OIV bilan yashovchi odam bo'lib, u infeksiya yashirin davrida ham, belgilar paydo bo'lgandan keyin ham boshqalarga yuqtirishi mumkin. Yashirin davr 3-6 oydan 10 yilgacha va undan uzoq davom etadi, bu vaqtda odam o'zida infeksiya borligini bilmasligi ham mumkin, infeksiya borligi esa faqat laboratoriya tekshiruvi bilan aniqlanadi [6, 7].",
+    "Infeksiyadan keyingi dastlabki oylarda yuqish ancha oson kechadi, ko'pchilik odam o'z holatini kasallikning kech bosqichlarigacha bilmaydi. Antiretrovirus terapiya qabul qilayotgan va qonida virus aniqlanmaydigan odam jinsiy sherigiga virusni yuqtirmaydi, shu bois erta tashxis va davolashga ulanish yuqishning oldini oladi. Tekshiruvga erta murojaat qilish ham muhim [8]."
+   ]
+  },
+  {
+   "heading": "Biologik suyuqliklarning xavf darajasi",
+   "content": [
+    "Qon eng xavfli suyuqlik hisoblanadi: infeksiya yuqishi uchun 0,1 ml zararlangan qon yetarli bo'lishi mumkin. Undan keyin urug' suyuqligi, qin ajralmasi va orqa miya suyuqligi turadi, ter, so'lak, siydik, ko'z yoshi va najasda virus oz bo'ladi va ulardan yuqish deyarli kuzatilmaydi, ona sutida esa virus ko'p topiladi [7].",
+    "Kasbiy aloqada jarohatlanmagan teri orqali xavf yo'q, shilliq qavat orqali juda past, igna sanchilganda esa 1 foizdan kam. Shu sababli tibbiyotda har bir bemorning qoni va biologik suyuqliklari yuqumli deb qaraladi, himoya choralari bemorning OIV holatidan qat'i nazar qo'llanadi, xodimlar bu xavfni kamaytirish uchun qo'lqop va ko'zoynakdan foydalanadi [2, 9]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Xavf prezervativsiz jinsiy aloqa, boshqa jinsiy yo'l bilan yuqadigan infeksiyalar, giyohvand moddalarni inyeksiya qilishda umumiy igna va shpritslardan foydalanish hamda xavfsiz bo'lmagan inyeksiyalarda ortadi. Qon quyish va to'qima ko'chirib o'tkazish, steril bo'lmagan asbob bilan kesish yoki teshish muolajalari ham yuqish yo'li bo'lishi mumkin, barchasi tibbiy va notibbiy muhitda sodir bo'lishi mumkin [7, 8].",
+    "Qon va uning preparatlarini ko'p oladigan bemorlar, shuningdek OIV bilan yashovchi onalardan tug'ilgan bolalar alohida e'tibor talab qiladi, bunday bolalar uchun profilaktik davo nazarda tutiladi. Tibbiyot xodimlari ham igna sanchilishi kabi jarohatlar tufayli xavf ostida bo'ladi, shu sababli ular muntazam o'qitiladi va ish joyida himoya vositalari bilan ta'minlanadi [6, 8]."
+   ]
+  },
+  {
+   "heading": "Vertikal yuqish va onadan bolaga yuqishning oldini olish",
+   "content": [
+    "Virus homilaga yo'ldosh qoni orqali, tug'ruq davrida yoki emizishda onadan bolaga o'tishi mumkin. Xavf onada virus miqdori yuqori, CD4 hujayralari soni 200 dan kam, yo'ldosh yallig'langan yoki tug'ruq davrida teri va to'qima shikastlanishi bo'lganda ortadi, antiretrovirus dorilar bu xavfni kamaytiradi, shuning uchun onaning davolanishi ham bolani himoya qiladi [6, 7, 8].",
+    "Agar birlamchi bo'g'inda tekshirilmagan bo'lsa, homilador ayol tug'ruq majmuasida ekspress usul yoki IFA bilan tekshiriladi, buning uchun yozma rozilik va test oldi maslahati talab etiladi. Ekspress natija musbat bo'lsa, test keyingi maslahat o'tkaziladi, namuna esa IFA uchun hududiy OITSga qarshi kurashish markaziga yuboriladi, OIV bilan yashovchi onalarning bolalari maxsus tartibda emlanadi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik surishtiruv",
+   "content": [
+    "OIV infeksiyasi tasdiqlangan har bir holat bo'yicha OITSga qarshi kurashish markazi epidemiologi epidemiologik surishtiruv o'tkazadi, maqsad infeksiya manbai va yuqish yo'lini, ya'ni jinsiy, tibbiy yoki notibbiy parenteral yo'lni aniqlash yoki taxmin qilishdir. Surishtiruv xabarnoma olingan kundan boshlab iloji boricha tezkor o'tkaziladi, bir oydan oshsa sabab ko'rsatiladi [3].",
+    "Konfidensiallik ta'minlanadi, tasdiqlangan holat haqidagi ma'lumot yashash joyidagi markazga yuboriladi, bemor dispanser nazoratiga olinadi va o'choqda profilaktik tadbirlar tashkil etiladi. Natija 2-shakldagi epidemiologik surishtiruv kartasida qayd etiladi, qarorni epidemiolog, infeksionist va laborantdan iborat konsilium rasmiylashtiradi, bunda bemorning ruhiy holati hisobga olinadi, zarurat tug'ilsa psixolog ishtirok etadi [3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tasdig'i",
+   "content": [
+    "OIV tashxisi tezkor testlar bilan tez qo'yilishi mumkin, ammo bitta test to'liq musbat tashxis bermaydi: tasdiqlovchi tekshiruv zarur. Ko'pchilik odamda antitelalar infeksiyadan keyin 28 kun ichida paydo bo'ladi, bu davr oynasimon davr deb ataladi, shuning uchun xavfli aloqadan keyin manfiy natija 28 kundan keyin takrorlanadi [8].",
+    "Onasi OIV bilan yashagan 18 oygacha bo'lgan bolalarda tezkor antitela testi yetarli emas, virusologik tekshiruv tug'ilganda yoki 6 haftalikda o'tkaziladi. Milliy tartibda tasdiqlovchi tahlil OITSga qarshi kurashish markazi laboratoriyasida o'tkaziladi, natija mas'ul shifokor imzosi bilan hududiy markazga va namuna yuborgan muassasaga yetkaziladi, ijobiy natijadan keyin xatoni istisno qilish uchun qayta tekshiruv o'tkaziladi [3, 8]."
+   ]
+  },
+  {
+   "heading": "Tibbiyot muassasalarida kasalxona ichi yuqishning oldini olish",
+   "content": [
+    "Profilaktik tadbirlar har bir bemorni gemokontakt infeksiyalar, jumladan B va C gepatitlari hamda OIV manbai deb hisoblash asosida o'tkaziladi. Barcha qon namunalari potensial xavfli deb qaraladi, ish stollari kun oxirida, qon tushganda esa darhol dezinfeksiya vositasi bilan ishlanadi, xodim kamida yiliga bir marta B va C gepatiti markerlari bo'yicha tekshiriladi [2].",
+    "Bemor bilan aloqadan oldin va keyin qo'l gigienasi bajariladi, oqish yoki sachrash xavfida ko'zoynak yoki yuz himoyasi, niqob va fartuk qo'llanadi, ifloslangan asbob, kir va yuzalar bilan ishlaganda xo'jalik qo'lqopi kiyiladi. Bir martalik shprits va asboblar ishlatiladi, steril bo'lmagan asbobni qayta qo'llash man etiladi, xavfi yuqori xodimlar B gepatitiga qarshi emlanadi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Xizmat yuzasidan aloqa va shoshilinch profilaktika",
+   "content": [
+    "Jarroh jarrohlik paytida qo'lqop yirtilsa uni darhol almashtiradi va qo'llarni antiseptik bilan ishlaydi, OIVga shoshilinch profilaktika choralari zudlik bilan amalga oshiriladi. Yuqori xavfli operatsiyalarda ikki juft qo'lqop yoki mustahkamlangan qo'lqop kiyiladi, kesuvchi va sanchuvchi asboblar bilan ehtiyotkorlik talab etiladi, bunday tartib butun operatsiya brigadasi uchun amal qiladi [2].",
+    "Jarohatlangan joy sovun va oqar suv bilan yuviladi, qon oqishiga imkon beriladi, kuchli ta'sir qiluvchi vositalar qo'llash hamda jarohatni siqish yoki ishqalash man etiladi. Voqea tibbiy avariyalarni qayd etish jurnaliga yoziladi, igna sanchilishi kabi aloqada yuqish xavfi 1 foizdan kam, ammo shoshilinch profilaktika baribir amalga oshiriladi [6, 9]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va ajralmalar bilan ishlash",
+   "content": [
+    "OIV bilan zararlangan material va asbob-uskuna gepatitlarga o'xshash tartibda zararsizlantiriladi, profilaktik ishlov esa tegishli sanitariya qoidalariga muvofiq o'tkaziladi. Bemor ajralmalari quruq xlorli ohak yoki gipoxlorit bilan 200 g/kg miqdorda 30 daqiqa ishlanadi, quruq ajralmaga esa 1:4 nisbatda suv qo'shiladi, vositaning xavf sinfi inobatga olinadi [2, 4].",
+    "Kamerali dezinfeksiya ro'yxatdagi yuqumli kasalliklarda o'tkaziladi, OIV majburiy yakuniy dezinfeksiya ro'yxatida yo'q, shu sababli asosiy ahamiyat kundalik sanitariya ishlovi, ish stollarini ishlash va asboblar dezinfeksiyasiga tegishli. Dezinfeksiya vositalari III-IV xavf sinfidan tanlanadi, ish oxirida yuzalar tozalanadi, qo'l gigienasi va asboblarni qayta ishlash kundalik amaliyotning doimiy qismi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV qon, jinsiy aloqa va onadan bolaga yuqadi, havo-tomchi va maishiy yo'l bilan yuqmaydi. Shu sababli epidemiyaga qarshi tadbirlar xavfsiz qon va asboblar, erta tashxis va davolash, homilador ayollarni tekshirish, epidemiologik surishtiruv, universal ehtiyot choralari hamda shoshilinch profilaktikaga tayanadi, nazorat esa tasdiqlangan holatlarni hisobga olish va surishtiruv orqali yuritiladi [2, 3, 6, 8]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2021-yil 6-sentabrdagi 219-son buyrug'iga 3-ilova. OIV infeksiyasi aniqlanganda epidemiologik surishtiruv olib borish qoidalari. Toshkent, 2021. xayrullokomilov.uz/kutubxona, material ID 459.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2018-yil 27-avgustdagi 542-son buyrug'iga 2-ilova. Virusli gepatitlarda dezinfeksiya tadbirlarini tashkil etish va o'tkazish. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "SanQvaM № 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi. Toshkent, 2017 (25.07.2017). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "Pakirdinov A.B., Valixonov U.A. OIV/OITS (o'quv qo'llanma). Toshkent: Tafakkur bo'stoni, 2013. xayrullokomilov.uz/kutubxona, material ID 1445.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. HIV and AIDS. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+  "Centers for Disease Control and Prevention. HIV at work. Atlanta: CDC, 2026. https://www.cdc.gov/hiv/causes/occupational-transmission.html"
+ ]
+}

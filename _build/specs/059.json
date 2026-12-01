@@ -1,0 +1,114 @@
+{
+ "number": 59,
+ "title": "59. Meningit infeksiyasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Meningokokk infeksiyasi Neisseria meningitidis qo'zg'atadigan, nazofaringitdan tortib meningit va sepsisgacha turli klinik shakllarda kechadigan antroponoz kasallik. Qo'zg'atuvchi havo-tomchi yo'li bilan nafas yo'llari tomchilari va halqum ajralmalari orqali yuqadi, shuning uchun epidemiyaga qarshi tadbirlar bemorni zudlik bilan ajratish, muloqotdagilarni kuzatish va emlashga tayanadi, chunki kasallik tez rivojlanadi va kechikish o'limga olib kelishi mumkin [6, 7].",
+    "Ushbu mavzuda qo'zg'atuvchi, infeksiya manbai, yuqish mexanizmi, xavf guruhlari, mavsumiylik, epidemiologik nazorat va shoshilinch xabar berish, laboratoriya diagnostikasi, bemorni ajratish, muloqotdagilar bilan ishlash, dezinfeksiya, emlash va xalqaro yondashuv ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalari birinchi o'rinda turadi, xalqaro yondashuv esa ularni to'ldiradi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va tashqi muhit",
+   "content": [
+    "Meningokokklar Neisseriaceae oilasining Neisseria avlodiga kiradi, bu avlodning ikki patogen turidan biri N. meningitidir, qolgan vakillari shilliq qavatning rezident mikroflorasi hisoblanadi. Laboratoriya tashxisi orqa miya suyuqligi kabi organizm suyuqliklaridan qo'zg'atuvchini ajratish va maxsus antigenlarni aniqlashga asoslanadi, shuningdek tekshiruv tashxis maqsadida ham, epidemiologik ko'rsatma bo'yicha ham o'tkaziladi [5].",
+    "Meningokokklar tashqi muhitda chidamsiz, shu sababli ular asosan infeksiya manbai bilan juda yaqin masofada aloqa qilganda va organizmga yetarli doza kirganda yuqadi. Ularning tashqi muhitdagi barqarorligi past bo'lgani uchun uzoq masofadan yoki buyumlar orqali yuqish kam uchraydi, asosiy ahamiyat shaxslararo aloqaga qaratiladi, shu sababli o'choqda aloqadagilar doirasini aniqlash birinchi o'rinda turadi [6]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Meningokokk infeksiyasi haqiqiy antroponoz bo'lib, manbaning uch toifasi bor: tarqalgan shakldagi bemorlar, nazofaringit shaklidagi bemorlar va meningokokk tashuvchilar. Bemorlar yashirin davr oxiridayoq xavfli, tarqalgan shakldagi bemor butun kasallik davomida yuqumli, nazofaringit bemorlari taxminan uch haftagacha xavf tug'diradi, shuning uchun ularni ham ajratish zarur va kuzatuv ostida saqlash lozim [6].",
+    "Yirik shaharlarda tarqalgan shakldagi bitta bemorga yiliga 45–50 ming tashuvchi to'g'ri keladi, kasallik yuqishining ko'pchiligi tashuvchilardan bo'ladi. Tashuvchilarning 70 foizida qo'zg'atuvchi qisqa muddat saqlanadi, 7–10 kundan keyin ekma manfiy bo'ladi, 5 foizi esa meningokokklarni 6 oydan ortiq ajratadi va ular uzoq davom etadigan o'choqlar hosil qiladi [6]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Meningit qo'zg'atuvchilari odam burun va halqumida tashiladi, bakteriyalarning ko'pchiligi, jumladan meningokokk, pnevmokokk va gemofil tayoqchasi, nafas yo'llari tomchilari yoki halqum ajralmalari orqali odamdan odamga o'tadi. Shu sababli yuqish mexanizmi havo-tomchi bo'lib, yaqin va uzoq aloqa xavfni oshiradi, bunda qo'zg'atuvchi burun va halqumda tashiladi, tashuvchi o'zi kasallanmasligi mumkin [7].",
+    "Yopiq jamoalar, yotoqxonalar va zich yashash sharoitlari yuqishni osonlashtiradi: meningokokk epidemiyalari ko'pincha odamlar bir-biriga yaqin joylashgan sharoitlarda kuzatiladi. Tarqalgan shakllar sog'lom odam manba bilan juda yaqin masofada aloqa qilganda yuqadi, shu bois ikkilamchi holatlar, ya'ni oila va jamoa a'zolari xavf ostida bo'ladi va ular alohida kuzatuvga olinadi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va xavfli sharoitlar",
+   "content": [
+    "Yangi tug'ilgan chaqaloqlar B guruhi streptokokkidan, bolalar va o'smirlar esa meningokokk, pnevmokokk va gemofil tayoqchasidan ko'proq xavf ostida. Immuniteti zaif yoki OIV bilan yashovchilarda meningitning turli turlariga moyillik ortadi, kattalarda ham ko'pincha pnevmokokk va meningokokk bakterial meningitni keltirib chiqaradi, chunki bu qo'zg'atuvchilar nafas yo'llarida tashiladi va tomchilar orqali o'tadi [7].",
+    "Meningokokk epidemiyalari konchilik hududlari, ommaviy yig'inlar, qochoqlar yoki ko'chirilgan aholi lagerlari, yopiq muassasalar, harbiy lagerlar hamda yuqori migratsiyali joylarda, bozor va chegara hududlarida tez-tez uchraydi. Epidemiologik noxush davrda jamoaga yangi qo'shilgan, ayniqsa boshqa joydan kelgan shaxslar kasallanadi, chunki ular qo'zg'atuvchiga nisbatan immunitetga ega bo'lmaydi va jamoada yangi o'choq hosil bo'ladi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Mavsumiylik va epidemik ko'tarilish bashorati",
+   "content": [
+    "Kasallanishning ko'tarilishi doim go'daklar orasidagi kasallanishdan boshlanadi, ayrim hollarda uyushgan jamoalarga kelgan yoshlar orasida paydo bo'ladi. Shu sababli barcha hududlarda 1–2 yoshgacha bolalar kasallanishining yil davomidagi o'sish sur'ati tahlil qilinadi, 15 yoshdan kattalar orasida ham xuddi shunday tahlil o'tkaziladi, bunda shaharga ko'chib kelgan sana va uyushgan jamoaga qo'shilganlik hisobga olinadi [6].",
+    "Tarqalgan shakllar bo'yicha kasallanish noyabr–dekabrda sentabrga nisbatan 2–3 baravar oshsa, keyingi yil yanvar–mart oylarida vaziyat noxush bo'lishidan dalolat beradi. Xavf guruhlaridan sentabr va noyabrda tashuvchilikka namuna olinadi, avgust va noyabrda donorlar zardobidagi antitelolar kuzatiladi, bu epidemik vaziyatni oldindan baholashga imkon beradi, shu bilan keyingi yilda xavfli bo'lishi mumkin bo'lgan tashuvchilik o'sishi aniqlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Shoshilinch xabar va epidemiologik nazorat",
+   "content": [
+    "Meningokokk infeksiyasi bo'yicha epidemiologik nazoratning maqsadi o'lim oqibatlarining oldini olish va xavf guruhlarida kasallanish ko'rsatkichlarini pasaytirishdir. Bir inkubatsion davrda yoki bir hududda uch va undan ortiq holat qayd etilsa, bu guruhli kasallanish hisoblanadi va shoshilinch xabar beriladigan holatlar ro'yxatiga kiradi, bu ro'yxat 2022-yildagi qarorga ilova sifatida tasdiqlangan va barcha tibbiyot muassasalari uchun majburiy hisoblanadi [4].",
+    "Tibbiyot, ta'lim va sog'lomlashtirish muassasalarining xodimlari bunday holatlarda hududiy sanitariya-epidemiologiya bo'limiga 2 soat ichida telefon orqali, so'ngra 12 soat ichida yozma shaklda shoshilinch xabarnoma yuboradi. Ma'lumot keyingi bosqichlarga belgilangan sxema bo'yicha uzatiladi va tezkor choralar uchun asos bo'ladi, shuning uchun xabar kechiktirilmasdan va belgilangan shaklda beriladi [4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya diagnostikasi",
+   "content": [
+    "Meningokokk infeksiyasi va boshqa yiringli meningitlarni aniqlash uchun laboratoriya tekshiruvi tashxis maqsadida o'tkaziladi: kasallik belgilari yuzaga kelgan va yashirin, ya'ni nazofaringit shaklidagi bemorlar tekshiriladi. Material sifatida orqa miya suyuqligi (likvor) va boshqa organizm suyuqliklari olinadi, qo'zg'atuvchi ajratib aniqlanadi va maxsus antigenlar tekshiriladi, natija esa davolash hamda epidemiyaga qarshi choralar uchun zarur [5].",
+    "Epidemiologik ko'rsatma bo'yicha meningokokkli meningit bemori bilan muloqotda bo'lganlar ham tekshiriladi. Tekshiruv natijasi o'choqni baholash uchun zarur, chunki tashuvchilik ham, bemor ham bitta o'choqning tarkibiy qismi hisoblanadi. Bunda nazofaringit shaklidagi yashirin bemorlar ham aniqlanadi va barcha shubhali shaxslarni ajratish va kuzatish imkoni paydo bo'ladi [5]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va yotqizish",
+   "content": [
+    "Meningokokk infeksiyasining tarqalgan shakli paydo bo'lganda bemorlar zudlik bilan ajratiladi va shoshilinch tartibda kasalxonaga yotqiziladi, samarali davolash natijasi ham shunga bog'liq. Bakterial meningitda har olti bemordan biri o'ladi va beshdan biri og'ir asoratlar bilan qoladi, shuning uchun kechiktirish ruxsat etilmaydi, ya'ni bemorni yotqizish va davolash imkon qadar tezkor o'tkaziladi [6, 7].",
+    "Sog'liqni saqlash xodimlarida invaziv meningokokk kasalligi aniqlansa, ular samarali antibiotik davosi boshlanganidan 24 soat o'tgunga qadar ishdan chetlatiladi. Birinchi yoshgacha bolalarning ota-onalari va chaqaloqlarni parvarish qiluvchilar og'iz va burunni yopadigan dokali niqob taqishi zarur, bolalar imkon qadar alohida saqlanadi, shu tariqa chaqaloqlar himoyalanadi [6, 9]."
+   ]
+  },
+  {
+   "heading": "Muloqotdagilar bilan ishlash",
+   "content": [
+    "Xalqaro yondashuvda invaziv meningokokk kasalligi bilan og'rigan bemorning yaqin muloqotdagilari uchun antibiotik profilaktikasi tavsiya etiladi. Birinchi qatordagi dorilar sifatida rifampitsin, siprofloksatsin va seftriakson ko'rsatilgan, siprofloksatsinga chidamli shtammlar uchraydigan hududlarda azitromitsin ham qo'llanishi mumkin. Yaqin muloqotdagilar kasallanish xavfi yuqori guruh hisoblanadi, shu sababli ularga profilaktika kechiktirilmasdan va tartib bo'yicha beriladi [8].",
+    "Epidemiologik amaliyotda muloqotdagilarni tashuvchilikka tekshirish masalasi to'liq hal etilmagan: ko'pchilik mamlakatlarda bu maqsadga muvofiq emas deb qaraladi, bir martalik tekshiruv juda ko'p musbat natija beradi. Tashuvchilikka tekshirish uzoq tashuvchilar hisobiga shakllangan o'choqlarda maqsadli o'tkaziladi, epidemik shtamm tashuvchilari jamoadan ajratiladi, ayrimlarida burun-halqum sanatsiyasi o'tkaziladi, ya'ni burun-halqum antibiotikli eritma bilan chayiladi [6]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "Davolash muassasalarida difteriya, skarlatina, meningokokk infeksiyasi, gripp va O'RVI o'choqlarida bemor balg'ami quruq xlorli ohak yoki kalsiy gipoxlorid bilan 1:5 nisbatda aralashtirilib, 1 soat saqlanadi. Choyshablar 2 foizli sovunli-sodali eritmada 15 daqiqa qaynatiladi, ko'rpa-to'shak kamerada zararsizlantiriladi, idishlar 15 daqiqa qaynatiladi, ovqat qoldiqlari esa xlorli preparat bilan 1:5 nisbatda aralashtirilib, 1 soat saqlanadi [2].",
+    "Guruh xonalari, palatalar, koridor va eshik tutqichlari kuniga kamida ikki marta yuvish vositalari va 0,5 foizli xlorli eritma bilan tozalanadi, tuvaklar 1 foizli eritmada 1 soat saqlanadi. Meningokokk infeksiyasi yakuniy dezinfeksiya majburiy bo'lgan kasalliklar ro'yxatiga kirmaydi, uyda esa bemor alohida saqlanadi, xona har kuni shamollatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "Meningokokk infeksiyasiga qarshi emlash epidemik ko'rsatma bo'yicha o'tkaziladi: A yoki C serogruppali qo'zg'atuvchi chaqirgan meningokokk o'choqlaridagi bolalar, o'smirlar va kattalar emlanadi. Vaksina turiga qarab 1 yoshdan boshlab beriladi, revaksinatsiya 3 yildan keyin o'tkaziladi, kasallanish oldingi yilga nisbatan ikki baravar oshganda xavf guruhlari ham emlanadi [3].",
+    "Xavf guruhi sifatida maktabgacha muassasa bolalari, 1–2-sinf o'quvchilari, uyushgan jamoalardagi o'smirlar, yotoqxonalarda va noqulay sharoitda yashovchi oilalar bolalari ko'rsatiladi. Bir yoshgacha bolalarni emlash masalasi hal qilinmagan, shuning uchun ularni emlash o'rniga ajratish va ota-onalarni tushuntirish ishlari kuchaytiriladi, chunki chaqaloqlar uchun vaksinaning reaktogenligi yuqori [3, 6]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Meningit jahon sog'liqni saqlash uchun jiddiy muammo bo'lib qolmoqda, bakterial meningitda har olti kishidan biri o'ladi. Epidemiyalar butun dunyoda, ayniqsa Afrikaning Senegaldan Efiopiyagacha cho'zilgan meningit kamarida uchraydi, 2025-yilda kamarning kuchaytirilgan kuzatuv tarmog'idagi 24 mamlakat 21 526 gumon holat va 971 o'lim haqida xabar bergan [7].",
+    "Eng samarali va uzoq muddatli himoyani vaksinalar beradi. Xalqaro yondashuv bilan sanitariya qoidalari mos keladi: yaqin aloqada bo'lganlarga antibiotik profilaktikasi, xavfli sharoitlarda ajratish va epidemik o'choqda emlash qo'llanadi, shu tariqa guruhli kasallanishlar tezda cheklanadi. Bakterial meningit o'limga va og'ir asoratlarga olib kelishi mumkin, shuning uchun aloqadoshlarni erta aniqlash va himoyalash muhim [7, 8]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Meningokokk infeksiyasida epidemiyaga qarshi tadbirlar bemorni zudlik bilan ajratish va yotqizish, uch va undan ortiq holatda shoshilinch xabar berish, muloqotdagilarni kuzatish va profilaktik davolash, davolash muassasasida joriy dezinfeksiya hamda epidemik ko'rsatma bo'yicha emlashdan iborat. Tashqi muhitda chidamsizlik sababli asosiy xavf shaxslararo yaqin aloqada [1, 2, 3, 4, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (13-jadval «Difteriya, skarlatina, meningokokk infeksiyasi, gripp va O'RVI da dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "СанПиН № 0239-07 (Дополнение №3). Иммунопрофилактика инфекционных заболеваний в республике Узбекистан (календарь профилактических прививок по эпидемическим показаниям). Ташкент, 2015. xayrullokomilov.uz/kutubxona, material ID 812.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining 2022-yildagi 28-son qarori. Epidemiologik ahamiyatga ega favqulodda vaziyatlardagi tezkor harakatlar to'g'risida (2-ilova: navbatdan tashqari xabar beriladigan kasalliklar ro'yxati). Toshkent, 2022. xayrullokomilov.uz/kutubxona, material ID 578.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 1-maydagi 177-son buyrug'iga 2-ilova. Meningokokk infeksiyasi va boshqa bakterial meningitlarning mikrobiologik tashxisi bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 2052.",
+  "Mirtazaev O.M., Zueva L.P. va boshq. Epidemiologiya (17.4. Meningokokkli infeksiya). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Meningitis. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/meningitis",
+  "Centers for Disease Control and Prevention. Selection of antibiotics as prophylaxis for close contacts of patients with meningococcal disease in areas with ciprofloxacin resistance, United States, 2024. MMWR Morb Mortal Wkly Rep, 2024, 73(5). https://www.cdc.gov/mmwr/volumes/73/wr/mm7305a2.htm",
+  "Centers for Disease Control and Prevention. Meningococcal disease: infection control (healthcare personnel). Atlanta: CDC, 2026. https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html"
+ ]
+}

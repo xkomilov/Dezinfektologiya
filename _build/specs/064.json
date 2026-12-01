@@ -1,0 +1,106 @@
+{
+ "number": 64,
+ "title": "64. Qizamiqning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qizamiq yuqumliligi juda yuqori bo'lgan havo-tomchi infeksiyasi bo'lib, bitta kasal odam 18 tagacha ikkilamchi kasallanishni keltirib chiqarishi mumkin. Emlash boshlanishidan oldin har 2-3 yilda yirik epidemiyalar kuzatilgan va yiliga taxminan 2,6 million kishi vafot etgan, hozir esa asosiy chora yuqish zanjirini emlash bilan uzishdir [6, 7].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyati, yuqish mexanizmi va yuqumlilik davri, sezgir guruhlar, emlash tartibi, o'choqdagi favqulodda emlash, laboratoriya nazorati, bemorni ajratish, tibbiyot muassasalaridagi tadbirlar hamda dezinfeksiya ketma-ket ko'rib chiqiladi. Har bir masala amaldagi sanitariya qoidalari va xalqaro tamoyillar asosida yoritiladi, shuningdek amaliy ishda birinchi navbatda bajariladigan tadbirlar ajratib ko'rsatiladi [2, 3, 6]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va tashqi muhitdagi chidamliligi",
+   "content": [
+    "Qizamiq qo'zg'atuvchisi Paramyxovirideae oilasining Morbillivirus turiga mansub RNK saqlovchi, yuqumliligi yuqori virusdir. Virus quyosh nuri, ultrabinafsha nurlar, quritish va kislorod ta'sirida tez nobud bo'ladi, shu sababli uning tashqi muhitda uzoq saqlanishi epidemik jarayonda katta rol o'ynamaydi, qo'zg'atuvchi esa asosan bevosita nafas yo'llari ajralmalari bilan yuqadi [5].",
+    "Shunga qaramay, virus havoda yoki ifloslangan yuzalarda 2 soatgacha faol va yuqumli bo'lib qolishi mumkin. Shu bois bemor chiqib ketgan xonada taxminan 2 soat davomida sezgir odamning kasallanish xavfi saqlanadi, xonani shamollatish va yuzalarni tozalash, ayniqsa kutish xonalarida, alohida ahamiyat kasb etadi va nazorat ostida bo'ladi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Qizamiq havo-tomchi mexanizmi bilan yuqadi: virus yo'talganda va aksirganda ajraladigan burun-halqum sekretlari orqali, shuningdek bemor nafas olgan havoni nafas olish orqali tarqaladi. Yuqish respirator tomchilar orqali ham, aerozol holidagi tomchi yadrolari orqali ham sodir bo'ladi, ya'ni havo yo'li yetakchi hisoblanadi, bu qizamiqni dunyodagi eng yuqumli kasalliklardan biriga aylantiradi [6, 7].",
+    "Virus kam miqdorda ham kasallik chaqiradi va bemor ajralmalarida qo'zg'atuvchi ko'p bo'ladi, shu sababli boshqa havo-tomchi infeksiyalardan farqli o'laroq sezgir odam infeksiya manbaidan 5-8 metr uzoqlikda turib ham kasallanishi mumkin. Qo'zg'atuvchi nafas yo'llari va ko'z konyunktivasi orqali kiradi, bu masofa boshqa infeksiyalarga nisbatan katta hisoblanadi [5]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yuqumlilik davri",
+   "content": [
+    "Infeksiya manbai qizamiq bilan kasallangan odamdir, qo'zg'atuvchi hayvonlarda saqlanmaydi. Belgilar ta'sirlanishdan keyin odatda 7-14 kunda boshlanadi: isitma, burun oqishi, yo'tal, ko'zning qizarishi va yonoq ichidagi mayda oq dog'lar paydo bo'ladi va 4-7 kun davom etadi, toshma esa dastlabki belgilardan 3-5 kun o'tgach yuz va bo'yinda chiqadi [6].",
+    "Bemor toshma chiqishidan 4 kun oldin va toshma boshlanganidan keyin 4 kun davomida yuqumli bo'ladi, shu sababli kasallik aniqlanishidan oldin ham atrofdagilarga yuqishi mumkin. Toshma yuzdan boshlanib, taxminan 3 kun ichida tananing pastki qismiga tarqaladi va 4-8 kun davom etadi, immuniteti susaygan bemorlarda toshma bo'lmasligi ham mumkin [6, 7, 8]."
+   ]
+  },
+  {
+   "heading": "Sezgirlik va xavf guruhlari",
+   "content": [
+    "Qizamiq bilan kasallanmagan yoki emlanmagan har qanday odam sezgir hisoblanadi, kasallikdan keyin umrbod saqlanadigan immunitet hosil bo'ladi. Emlangan, ammo immunitet shakllanmagan shaxs ham kasallanishi mumkin, so'nggi yillarda kasallanganlarning yarmini emlanganlar va katta yoshdagilar tashkil qilgan, emlanganlarning 50 foizida kasallik yengil kechadi, shuning uchun jamoa immuniteti baholanadi [5, 6].",
+    "Asoratlar 5 yoshgacha bolalarda va 30 yoshdan oshgan kattalarda ko'proq uchraydi, ayniqsa to'yib ovqatlanmagan, A vitamini yetishmaydigan yoki OIV bilan yashovchi bolalarda, kasallik ko'rlik, ensefalit va og'ir diareya bilan asoratlanishi mumkin. Homilador ayollarda kasallik oldindan tug'ilish va tushishga olib kelishi mumkin, shuning uchun bu guruhlar nazoratda alohida e'tibor oladi [6]."
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon",
+   "content": [
+    "Emlashgacha bo'lgan davrda qizamiqda 2-4 yillik davriylik, qishki-bahorgi mavsumiylik, bolalarning ko'proq kasallanishi va yuqori o'choqlilik kuzatilgan. Emlash va epidemiologik nazorat kasallanishni keskin kamaytirdi, 2000-2025 yillarda emlash 60 milliondan ortiq o'limning oldini oldi. Kasallanish kamayishi bilan yosh bo'yicha taqsimot o'zgardi, sezgir kattalar ulushi sezilarli oshdi va serologik kuzatuv zaruriyati ortdi [5, 6].",
+    "2025-yilda dunyoda taxminan 72 000 kishi qizamiqdan vafot etdi, bolalarning 84 foizi vaksinaning birinchi dozasini oldi, bu ko'rsatkich 2019-yildagi 86 foizdan past, 77 foizi esa ikkala dozani oldi, 29 million go'dak yetarli himoyalanmagan. Kasallanish kam bo'lgan mamlakatlarda import qilingan holatlar muhim manba bo'lib qoladi, shuning uchun emlash qamrovi doim yuqori saqlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Rejali emlash",
+   "content": [
+    "Milliy emlash kalendarida qizamiq, qizilcha va epidemik parotitga qarshi uch valentli tirik vaksina (KPK) 12 oylikda birinchi marta, 6 yoshda ikkinchi marta qo'llanadi. Bolalar va o'smirlarni profilaktik emlashga qamrab olish kamida 95 foiz bo'lishi, emlash esa bepul va majburiy bo'lishi talab etiladi, emlash rejasi har yili tuziladi [3, 5].",
+    "Emlashdan oldin bola shifokor ko'rigidan o'tadi, turli tirik vaksinalar orasida kamida bir oy muddat saqlanadi. Eritrotsitar yoki leykotsitar massa quyilgandan keyin 6 oy, immunoglobulin yuborilgandan keyin 3 oy o'tgach emlanadi, immunitet tanqisligi, homiladorlik va tuxum oqsiliga allergiya vaqtincha qarshi ko'rsatma hisoblanadi, bu cheklovlar maxsus daftarda qayd etib boriladi [3]."
+   ]
+  },
+  {
+   "heading": "O'choqda favqulodda emlash",
+   "content": [
+    "Qizamiq va qizilcha o'chog'ida bemor bilan muloqotda bo'lgan, avval emlanmagan va kasallanmagan shaxslar 6 oylikdan boshlab emlanadi. Epidemiologik o'choqda aloqada bo'lgan 6 oylikdan 30 yoshgacha shaxslarni emlash va ularni serologik tekshirish ham amalga oshiriladi, shu orqali o'choqdagi himoyasiz shaxslar aniqlanadi, keyingi dozalar esa kalendar bo'yicha davom ettiriladi [3].",
+    "Qizamiq vaksinasi epidemiyalarda ham qo'llanadi, ya'ni avj olishni to'xtatish uchun foydalaniladi, qochoqlar kabi xavfi yuqori guruhlar imkon qadar tez emlanishi kerak. Umumjamoa emlash qizamiqni oldini olishning eng samarali yo'li bo'lib, vaksina taxminan 60 yildan beri ishlatiladi. Vaksina bir bolaga bir dollardan kam turadi, qo'shma vaksinalar esa qizilchadan ham himoya qiladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat va laboratoriya tasdig'i",
+   "content": [
+    "Qizamiqqa gumon qilingan har bir holat, ya'ni yuqori isitma, dog'li-papulyoz toshma hamda yo'tal, burun oqishi yoki konyunktivit bor bemor laboratoriya tekshiruviga yuboriladi. IgM aniqlash uchun qon toshmadan keyin 4-28 kunda olinadi, 4-kundan oldin olingan bo'lsa takroran namuna olinadi, virusologik tekshiruv uchun siydik va burun-halqum surtmasi olinadi [4].",
+    "Qon namunasi 3-5 ml hajmda olinib, zardobi ajratiladi, ajratilmagan qon sovutgichda 24 soatgacha saqlanadi va muzlatilmaydi. Immunitet holatini baholash uchun serologik monitoring 3-4, 9-10, 15-17 va 23-25 yoshdagi guruhlarda o'tkaziladi, seronegativlar ulushi 7 foizdan oshmasligi kerak. Namuna yorlig'ida bemor ismi yoki identifikatsiya raqami, olingan sana va namuna turi ko'rsatiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va tibbiyot muassasalarida tartib",
+   "content": [
+    "Infeksion shifoxonalarda gumon qilingan va tasdiqlangan bemorlar profil bo'yicha alohida bo'limlarga yotqiziladi, har bir bo'lim boshqasidan qat'iy ajratiladi, qabul bo'limida bemorlar yakka tartibda qabul qilinadi. Havo-tomchi infeksiyalari bo'limlarida xodimlar niqobda ishlaydi, niqob 4 soatdan ortiq ishlatilmaydi va mas'ul shaxs uni almashtirishni nazorat qiladi, shu bilan kasalxona ichida tarqalish cheklanadi [2].",
+    "Qizamiq bemorining kiyim-kechagi kamerali dezinfeksiyasiz qarindoshlarga berilishi mumkin, chunki bunday bemorlarning buyumlari odatda yuqish omili bo'lmaydi. Virus havoda 2 soatgacha faol qolgani sababli bemor bo'lgan palata va qabul xonasi shamollatiladi, yuzalar esa nam usulda tozalanadi va foydalanilgan niqoblar qopqoqli idishga yig'iladi. Isitma yoki yo'tal bilan kelgan xodim ishga qo'yilmaydi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Davolash va asoratlarning oldini olish",
+   "content": [
+    "Qizamiqda maxsus davo yo'q: parvarish alomatlarni yengillashtirish, ichimlik ichish va suvsizlanishni davolashga qaratiladi. Zotiljam, quloq va ko'z infeksiyalarida antibiotiklar qo'llanishi mumkin, to'liq ovqatlanish ham muhim hisoblanadi. Bemorni qulay sharoitda saqlash kasallik og'irligini kamaytiradi, ayniqsa ich ketishi sababli suyuqlik yo'qotgan va to'yib ovqatlanmagan bolalarda, shuning uchun ichimlik tartibi nazorat qilinadi [6].",
+    "Qizamiqqa gumon qilingan 5 yoshgacha bolalarga A vitamini ikki marta, tashxis qo'yilganda va ertasi kuni, ko'zda yetishmovchilik belgilari bo'lsa 4-6 haftadan keyin yana bir marta beriladi, dozani shifokor belgilaydi. Bu vitamin ko'z shikastlanishi va ko'rlik kabi asoratlarning oldini oladi, o'limni ham kamaytirishi mumkin, chunki qizamiq yaxshi oziqlangan bolalarda ham A vitamini darajasini pasaytiradi [6]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va shamollatish",
+   "content": [
+    "Qizamiq o'chog'ida uy sharoitida bemor boshqa oila a'zolaridan ajratiladi, xona har kuni shamollatiladi va quyosh nuri kirishiga sharoit yaratiladi, bemorning shaxsiy gigiyena vositalari alohida bo'ladi. Bemor yotgan xonadagi qo'l tegadigan yuzalar joriy dezinfeksiya qilinadi, bundan oldin yuzalar tozalanadi, ko'p kvartirali uylarda ham, yakka tartibdagi uylarda ham bir xil tartib qo'llanadi [1].",
+    "Profilaktik dezinfeksiya jamoat binolarida oyda bir marta o'tkaziladi, epidemik mavsumda uning davriyligi oshiriladi, ishlovdan keyin yuzalar nam mato bilan artilib, xonalar shamollatiladi. Majburiy yakuniy dezinfeksiya ro'yxatiga qizamiq kirmaydi, shu sababli asosiy yuk shamollatish, nam tozalash va joriy ishlovga tushadi, ishlov haqida xodimlar bir kun oldin ogohlantiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qizamiq havo orqali eng oson yuqadigan infeksiyalardan biri bo'lib, bemor toshmadan 4 kun oldin va 4 kun keyin yuqumli bo'ladi. Shu sababli ikki dozali emlash, o'choqdagi favqulodda emlash, har bir gumon holatni laboratoriyada tasdiqlash, bemorni ajratish, xonalarni shamollatish va joriy dezinfeksiya birgalikda qo'llanadi, nazorat serologik monitoring bilan to'ldiriladi [1, 3, 4, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanQvaM № 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi. Toshkent, 2017 (25.07.2017). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining buyrug'iga 6-ilova. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1892.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Measles. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/measles",
+  "Centers for Disease Control and Prevention. Measles (rubeola). In: CDC Yellow Book. Atlanta: CDC, 2025. https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/measles-rubeola.html",
+  "Centers for Disease Control and Prevention. Measles clinical diagnosis fact sheet. Atlanta: CDC, 2024. https://www.cdc.gov/measles/hcp/communication-resources/clinical-diagnosis-fact-sheet.html"
+ ]
+}

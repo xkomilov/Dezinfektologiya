@@ -1,0 +1,107 @@
+{
+ "number": 56,
+ "title": "56. Difteriyaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Difteriya yuqori nafas yo'llarida fibrinoz yallig'lanish, umumiy intoksikatsiya hamda yurak-qon tomir, asab va siydik ajratish tizimlarining shikastlanishi bilan kechadigan o'tkir bakterial infeksiyadir. Qo'zg'atuvchi havo-tomchi yo'li bilan yuqadi, shuning uchun epidemiyaga qarshi tadbirlarning asosini emlash, bemor va tashuvchilarni ajratish hamda o'choqdagi dezinfeksiya tashkil qiladi [7, 8].",
+    "Ushbu mavzuda qo'zg'atuvchi va infeksiya manbai, yuqish mexanizmi, moyillik, epidemiologik nazorat, laboratoriya tasdig'i, shoshilinch xabar berish, muloqotdagilar bilan ishlash, joriy va yakuniy dezinfeksiya hamda emlash tartibi ketma-ket ko'rib chiqiladi. Xalqaro yondashuv milliy sanitariya qoidalari bilan solishtirilib, ularni to'ldiruvchi sifatida yoritiladi, ya'ni har bir tadbir sanitariya qoidalari asosida bayon etiladi [1, 2, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va uning xususiyatlari",
+   "content": [
+    "Qo'zg'atuvchi Corynebacterium diphtheriae bo'lib, uning toksigenligi maxsus bakteriofag genomining hujayra xromosomasiga kirishi bilan bog'liq. Uch biovar (gravis, intermedius, mitis) ajratiladi, gravis biovari kuchliroq toksigenlikka ega bo'lgani uchun og'ir shakllar va epidemik jarayon ehtimoli yuqoriroq bo'ladi, mitis tarqalishi ham kasallanishni va yaqqol klinik shakllar sonini oshirishi mumkin, shuning uchun biovar o'zgarishi kuzatiladi [7].",
+    "Bakteriya tashqi muhitda o'rtacha chidamli, past haroratga bardoshli, yuqori haroratga sezgir. Dezinfeksiya vositalarining oddiy 3–5 foizli eritmalari uni 20–30 daqiqada o'ldiradi, toksigen shtammlar nototoksigenlarga nisbatan antibiotiklarga sezgirroq, ammo ayrim shtammlar chidamli bo'lib, davolash qo'zg'atuvchining o'ziga ta'sir etuvchi dori bilan olib boriladi, keng doirali preparatlar bilan emas [6, 7]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Difteriya antroponoz infeksiya bo'lib, manba faqat odam: turli klinik shakldagi bemorlar va bakteriya tashuvchilar. Yashirin davr odatda 2–5 kun, ayrim hollarda 10 kungacha uzayishi mumkin, bemor kasallikning boshidan oxirigacha yuqumli bo'ladi, og'ir kechganda qo'zg'atuvchi uzoqroq va ko'proq ajraladi, bemor ajratilib shifoxonaga yotqizilsa epidemiologik xavf kamayadi [7, 8, 9].",
+    "Eng katta xavf yengil, qaytalanuvchi va belgisiz shakllardan, ayniqsa toksigen shtammlarni tashuvchilardan keladi, chunki ularni aniqlash qiyin. Davolangandan keyin ham qo'zg'atuvchi sog'ayish bosqichida 12 haftagacha, immunitetli tashuvchilardan esa uch oygacha ajralishi kuzatilgan, ilgari mo'tadil iqlimli mamlakatlarda kasallanganlarning 98 foizi tashuvchilardan yuqqan, shu sababli ularni aniqlash zarur [7]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va omillari",
+   "content": [
+    "Qo'zg'atuvchi havo-tomchi yo'li bilan yuqadi, uning tashqi muhitdagi chidamliligi yuqish uchun hal qiluvchi emas. Jarohatdan keyin paydo bo'ladigan difteriya va boshqa kam uchraydigan shakllarda ham qo'zg'atuvchi odatda nafas yo'lidan ajralgan tomchilar bilan jarohatga tushadi, bu shakllar turning parazit sifatida saqlanib qolishida ahamiyatga ega emas va epidemik jarayonni qo'llab-quvvatlamaydi [7].",
+    "Manba bilan aloqa qancha yaqin bo'lsa, aniq klinik shakl ehtimoli shuncha yuqori bo'ladi, masofa oshganda esa belgisiz shakllar ko'payadi. Oilaviy aloqada tashuvchilar va bemorlar nisbati 6:1 ni, maktab aloqasida 47:1 ni tashkil qiladi, shu sababli tashuvchilarni qidirish ham epidemiyaga qarshi tadbirlarning zaruriy qismi hisoblanadi [7]."
+   ]
+  },
+  {
+   "heading": "Moyillik va emlashning roli",
+   "content": [
+    "Immuniteti yo'q kishilarning moyilligi yuqori, ammo kasallikning og'irligi va tashuvchilik qo'zg'atuvchining dozasi, toksigenlik darajasi va organizm himoyasiga bog'liq. Immunitet asosan antitoksik tabiatli, shuning uchun emlanganlarda yengil shakllar va ikkilamchi tashuvchilik kuzatilishi mumkin, emlash esa toksinni zararsizlantiradi, lekin antimikrob ta'sirga ega emas, shuning uchun tashuvchilik to'liq yo'qolmaydi, immunitetni qayta faollashtirish uchun revaksinatsiya talab etiladi [7].",
+    "O'zbekistonda emlashgacha bo'lgan davrda kasallanish 100 mingga 100 dan yuqori bo'lgan, 2000-yillarda esa bir-ikki sporadik holat qayd etilgan. 1990-yillarda emlash tizimidagi uzilishlar tufayli kasallanish 1995-yilda 638 holatgacha ko'tarilgan, demak ko'tarilishning sababi populyatsion immunitet sustlashi emas, emlashdagi buzilishlar bo'lgan, shuning uchun kasallanishni kamaytirish emlash qamrovining to'liqligiga bog'liq, chunki bu tadbir eng samarali hisoblanadi [7]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Epidemiologik nazorat difteriyaga gumon qilingan shaxslarni (rinit, laringotraxeit, laringit, bo'g'ilish) va barcha turdagi angina bilan og'rigan bemorlarni laboratoriya tekshiruvidan o'tkazishni nazarda tutadi. Shuningdek aholining difteriyaga qarshi immunitet qatlami nazorat qilinadi va kasallanish xavfi yuqori hududlar aniqlanadi, ya'ni 2 yoshgacha bolalar emlanishi to'liq qamrab olinmagan va oxirgi 5 yilda kasallanish yuqori hududlar ajratiladi [3].",
+    "O'choqlarda muloqotdagilar tekshiriladi, kasallanish avj olganda esa xavf guruhlari ham tekshirishga olinadi. Bolalar uyi, maktab-internat, sil sanatoriylari va ruhiy muassasalarga yangi kelganlar profilaktik maqsadda tekshiriladi, shu bilan birga toksigen shtammlar tashuvchanligi va qo'zg'atuvchi turlari kuzatiladi, dinamikada nototoksigen shtammlar tashuvchanligi saqlanib, toksigenlari kamayib borishi epidemiologik osoyishtalikdan darak beradi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tasdig'i",
+   "content": [
+    "Namuna birlamchi oziq muhitlariga ekilgach 24 soat o'stiriladi, shundan keyin shubhali koloniyalar, hatto mayda bo'lsa ham, mikroskop ostida ko'riladi. Gumon qilingan koloniyalardan birinchi sutkadayoq toksigenlik tahlili boshlanadi, bakteriolog musbat natijaga shubha paydo bo'lishi bilan epidemiolog va davolovchi shifokorni ogohlantiradi, chunki antitoksin va epidemiyaga qarshi tadbirlar natijaga bog'liq [6].",
+    "Toksigenlikni aniqlash bo'yicha yakuniy natija 4 kunda beriladi, biokimyoviy xususiyatlar va nototoksigenlikni aniqlash 4–5 kun davom etadi. Davolash antitoksin va antibiotiklar bilan olib boriladi, toksigen shtamm aniqlangan bo'lsa, davolash tugagach ketma-ket ikki marta, kamida 24 soat oralig'ida ekma manfiy bo'lishi kerak, ya'ni sog'ayish laboratoriya orqali tasdiqlanadi [6, 9]."
+   ]
+  },
+  {
+   "heading": "Shoshilinch xabar va bemorni ajratish",
+   "content": [
+    "Difteriyaning har bir holati, jumladan gumon qilingan holat, shoshilinch xabar beriladigan kasalliklar ro'yxatiga kiradi. Tibbiyot, ta'lim va sog'lomlashtirish muassasalarining xodimlari bunday bemor aniqlansa, hududiy sanitariya-epidemiologiya bo'limiga 2 soat ichida telefon orqali, so'ngra 12 soat ichida yozma shaklda xabar beradi, ma'lumot keyingi bosqichlarga belgilangan tartibda uzatiladi va o'choqda zarur choralar boshlanadi [5].",
+    "Bemorlar paydo bo'lganda ular ajratiladi va shifoxonaga yotqiziladi, o'choqda joriy va yakuniy dezinfeksiya o'tkaziladi. Aholini himoya qiluvchi asosiy chora anatoksin bilan maxsus profilaktika bo'lib, qo'zg'atuvchini yuqtirgan shaxslarni erta ajratish epidemik jarayonning davom etishini to'xtatadi, shu sababli o'z vaqtida xabar berish va yotqizish hal qiluvchi ahamiyatga ega, aks holda tomchi yo'li bilan boshqalar zararlanadi [5, 7]."
+   ]
+  },
+  {
+   "heading": "Muloqotdagilar bilan ishlash",
+   "content": [
+    "O'choqda muloqotdagilar aniqlanadi, ularning emlanish holati tekshiriladi, emlanmaganlar va kasallanmaganlar 2 oylikdan boshlab emlanadi. Sanitariya qoidalari difteriya o'choqlarida muloqotdagilarni laboratoriya tekshiruvidan o'tkazishni, epidemik asoratlarda esa xavf guruhlarini ham qamrab olishni talab qiladi, chunki bu shaxslar orasida tashuvchilar bo'lishi mumkin va ularni aniqlash o'choqning tarqalishini cheklaydi [3, 4].",
+    "Xalqaro yondashuvda difteriya bemori bilan aloqada bo'lganlar kasallanishni oldini olish uchun antibiotiklar bilan profilaktik davolanadi, ularning emlanish holati tekshiriladi, to'liq emlanmagan bo'lsa vaksina taklif etiladi. Kasallikni o'tkazganlar o'tkir bosqichdan keyin emlanishi kerak, shu bois emlanish holati har bir kontakt uchun tekshiriladi va kamchilik bo'lsa darhol to'ldiriladi [8]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Difteriya o'chog'ida bemor ajralmalari (balg'am) quruq xlorli ohak yoki kalsiy gipoxlorid bilan 1:5 nisbatda aralashtirilib, 1 soat saqlanadi. Bemor choyshablari 2 foizli sovunli-sodali eritmada 15 daqiqa qaynatiladi yoki 1 foizli xlorli eritmaga ivitiladi, ko'rpa-to'shak va ustki kiyim kamerada zararsizlantiriladi, ular uchun bemor ishlatgan idish va yuvish vositalari alohida ajratiladi va nazorat qilinadi [2].",
+    "Idishlar va o'yinchoqlar ovqat qoldig'idan tozalanib, 2 foizli sovunli-sodali eritmada 15 daqiqa qaynatiladi, ovqat qoldiqlari xlorli preparat bilan 1:5 nisbatda 1 soat saqlanadi. Xonalar, palatalar va eshik tutqichlari kuniga kamida ikki marta yuvish vositalari va 0,5 foizli xlorli eritma bilan tozalanadi, tuvaklar 1 foizli eritmada 1 soat ivitiladi [2]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "Difteriya o'choqlarida yakuniy dezinfeksiya majburiy: u bemor o'choqdan olib chiqilgach, vafot etgach yoki muassasaning boshqa bo'limiga o'tkazilgach amalga oshiriladi. Ish kirish eshigidan boshlanadi, pol dezinfeksiyalovchi eritma bilan namlanadi, ajralmalar va idishlar zararsizlantiriladi, yumshoq buyumlar kameraga yig'iladi, jihoz va devorlar 2 m balandlikkacha ishlanadi, so'ng chiqishdan oldin pol qayta dezinfeksiyalanadi [1].",
+    "Ish bemor shifoxonaga yotqizilgandan keyin 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi, bemorni olib kelgan transport ham ishlanadi. Kamerali dezinfeksiya difteriyada o'tkaziladi, yakuniy ishlov sifati surtmalar, ekspress-test va eritma tahlillari bilan baholanadi, qoniqarsiz bo'lsa qaytadan o'tkaziladi, ishda qatnashganlar sanitar ishlovdan o'tadi va himoya kiyimlari ham dezinfeksiya qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Emlash va xalqaro yondashuv",
+   "content": [
+    "Profilaktik emlash kalendarida difteriya komponenti bor beshvalentli vaksina 2, 3 va 4 oyligida, to'rtinchi doza AKDS 16 oyligida, ADS-M esa 7 yoshda (1-sinf) va 16 yoshda beriladi. Respublika emlash orqali qamrovni oshirishni, qo'zg'atuvchi aylanishi va tashuvchilik nazorat qilinadi, emlashning maqsadi difteriya holatlari ro'yxatga olinishiga yo'l qo'ymaslikdir [3].",
+    "Emlash difteriyadan himoyalanishning eng yaxshi yo'li, bolalarga to'liq birlamchi kurs va uchta qo'shimcha revaksinatsiya beriladi. Emlanmagan bemorlarda davolanmaganda o'lim taxminan 30 foizga yetadi, emlash qamrovi pasayganda epidemiyalar paydo bo'ladi, shu sababli kuzatuv tizimi va ommaviy qamrov saqlanishi zarur, shuningdek, bolalar bilan birga kattalar uchun ham revaksinatsiyalar o'tkazilishi kerak [8]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Difteriyada epidemiyaga qarshi tadbirlar bemor va tashuvchilarni erta aniqlash, bakteriologik tasdiqlash, 2 soat ichida shoshilinch xabar berish, ajratish va shifoxonaga yotqizish, muloqotdagilarni tekshirish va emlash, joriy va kamerali yakuniy dezinfeksiyadan iborat. Yuqori emlash qamrovi mexanizmni samarali uzadi, bunda har bir bosqichning o'z vaqtida va sifatli bajarilishi muhim [1, 2, 3, 5, 8]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (13-jadval «Difteriya, skarlatina, meningokokk infeksiyasi, gripp va O'RVI da dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanQvaM 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi (profilaktik emlash kalendari, boshqariladigan infeksiyalar epidemiologik nazorati). Toshkent, 2017 (lex.uz/docs/5524039). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "СанПиН № 0239-07 (Дополнение №3). Иммунопрофилактика инфекционных заболеваний в республике Узбекистан (календарь профилактических прививок по эпидемическим показаниям). Ташкент, 2015. xayrullokomilov.uz/kutubxona, material ID 812.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining 2022-yildagi 28-son qarori. Epidemiologik ahamiyatga ega favqulodda vaziyatlardagi tezkor harakatlar to'g'risida (2-ilova: navbatdan tashqari xabar beriladigan kasalliklar ro'yxati). Toshkent, 2022. xayrullokomilov.uz/kutubxona, material ID 578.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2015-yil 1-maydagi 177-son buyrug'iga 3-ilova. Difteriya kasalligi va uning toksinini bakteriologik va serologik indikatsiya qilish bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 2053.",
+  "Mirtazaev O.M., Zueva L.P. va boshq. Epidemiologiya (17.1. Difteriya). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Diphtheria. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/diphtheria",
+  "Centers for Disease Control and Prevention. Manual for the Surveillance of Vaccine-Preventable Diseases, Chapter 1: Diphtheria. Atlanta: CDC, 2026. https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-1-diphtheria.html"
+ ]
+}

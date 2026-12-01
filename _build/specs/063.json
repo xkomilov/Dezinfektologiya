@@ -1,0 +1,107 @@
+{
+ "number": 63,
+ "title": "63. Koronavirus infeksiyalarining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Koronavirus infeksiyalari asosan yuqori nafas yo'llarini zararlaydigan, yengildan og'irgacha kechadigan o'tkir respirator kasalliklar guruhini tashkil etadi. SARS-CoV-2 qo'zg'atadigan COVID-19 dunyoda taxminan 780 million kasallanish va 7,1 million o'lim holati bilan qayd etilgan, haqiqiy ko'rsatkich bundan yuqori deb hisoblanadi, shu sababli epidemiyaga qarshi tadbirlar yuqish yo'llariga qaratiladi [6, 7].",
+    "Ushbu mavzuda qo'zg'atuvchining xususiyati, havo orqali yuqish mexanizmi, belgisiz tarqalish, xavf guruhlari, laboratoriya tasdig'i, emlash, shaxsiy himoya va shamollatish, bemorni ajratish, tibbiyot muassasalaridagi infeksion nazorat hamda dezinfeksiya tartibi ketma-ket ko'rib chiqiladi. Milliy sanitariya qoidalari xalqaro tamoyillar bilan birga yoritiladi, har bir bo'limda amaliy qiymatga ega aniq tadbirlar ajratib ko'rsatiladi [2, 4, 8]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va kasallik shakllari",
+   "content": [
+    "Koronaviruslar odam populyatsiyasida ko'pincha yuqori nafas yo'llarini zararlaydi va rinit shaklida kechadi. Kasallik yengil, o'rta og'ir va og'ir shakllarda uchraydi, kattalar ham, bolalar ham kasallanadi, atipik zotiljam holatida esa bolalarda kasallik ba'zan enterit ko'rinishida rivojlanishi mumkin, shu sababli klinik shakl va og'irlik darajasi bemordan bemorga sezilarli farq qiladi [6].",
+    "Og'ir o'tkir respirator sindromga olib keladigan atipik zotiljam qo'zg'atuvchisi ham koronavirus hisoblanadi, manbasi hayvonlar bo'lgan bu zoonoz infeksiyaning odamdan odamga havo-tomchi yo'li bilan o'tishi isbotlangan, tibbiyot xodimlari va shifoxonadagi bemorlar xavf ostida bo'ladi. COVID-19 ning oqibatlari nafas yetishmovchiligi, sepsis, tromboemboliya va ko'p a'zolar shikastlanishini o'z ichiga oladi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "SARS-CoV-2 infeksion nafas zarrachalari orqali havo bilan tarqaladi: kasal odam nafas olganda, gapirganda, yo'talganda yoki aksirganda zarrachalar ajraladi. Yuqish ehtimoli bemorga yaqin turganda yoki u bilan yopiq xonada birga bo'lganda yuqori bo'ladi, shuning uchun shamollatish muhim ahamiyatga ega, ayniqsa shamollatilmaydigan va gavjum xonalarda xavf yanada ortadi [7, 9].",
+    "Ikkinchi yo'l ifloslangan yuzalarga tegilgandan so'ng ko'z, burun yoki og'izga tegish bilan bog'liq, masalan eshik tutqichlari va dastalar orqali. Shu sababli havo-tomchi mexanizmi bilan birga qo'l gigienasi va tez-tez tegiladigan yuzalarni tozalash tadbirlar tizimiga kiritiladi, aloqa yo'li esa birlamchi emas, balki qo'shimcha yo'l hisoblanadi [7, 8]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va belgisiz tarqalish",
+   "content": [
+    "Infeksiya manbai kasallangan odam bo'lib, belgilar odatda ta'sirlangandan keyin 3-6 kun ichida paydo bo'ladi va 10 kungacha davom etadi. Eng ko'p uchraydigan belgilar isitma, titroq va tomoq og'rig'idir, ba'zi odamlarda belgilar uzoqroq saqlanadi, taxminan 6 foizda esa uzoq muddatli oqibatlar kuzatiladi, ko'pchilik bemor esa davolanmasdan tuzaladi [7].",
+    "Infeksiyalangan odamlar belgilar paydo bo'lishidan oldingi kunlarda va umuman belgisiz bo'lganda ham virusni tarqatishi mumkin. Shu sababli faqat bemorni ajratish bilan cheklanib bo'lmaydi, niqob, qo'l gigienasi, shamollatish va aloqalarni cheklash kabi choralar mavsum davomida ommaviy tarzda qo'llanadi, belgilari bo'lmagan yaqin aloqalar ham e'tiborga olinadi [7, 8]."
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va tibbiyot xodimlari",
+   "content": [
+    "Qari kishilar, emlanmaganlar va diabet, yurak, o'pka, jigar yoki buyrak kasalligi, semizlik, saraton, demensiya hamda immuniteti susayish kabi fon holatlari bor shaxslar og'ir kechish xavfi ostida turadi. Homilador ayollar, OIV bilan yashovchilar va immunitetni bostiruvchi dori qabul qiluvchilar ham xavfi yuqori guruhga kiradi, ularga erta tibbiy yordam zarur [7].",
+    "Tibbiyot xodimlari ish sharoiti tufayli yuqish xavfiga ko'proq duch keladi va kasallansa, boshqa bemorlarga yuqtirib, nozokomial tarqalishni kuchaytirishi mumkin. Nafas yo'llari infeksiyasi bilan og'rigan bemorlarni parvarish qiluvchi xodimlar og'iz va burunni yopuvchi niqobda ishlaydi, niqobni har 3-4 soatda almashtiradi, muassasalar esa himoya vositalarining zaxirasini yaratadi [4, 7]."
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon",
+   "content": [
+    "SARS-CoV-2 yil davomida aylanadi va aniq mavsumiy qonuniyatsiz dunyo bo'ylab avj olishlarni keltirib chiqaradi. COVID-19 ayni paytda ham jamoat salomatligi uchun jiddiy muammo bo'lib qolmoqda, kasalxonaga yotqizish va o'lim holatlari dunyoning turli hududlarida davom etadi, kasallanishning haqiqiy soni esa rasmiy qayd etilganidan yuqori deb taxmin qilinadi [7].",
+    "SARS-CoV-2 mavsumiy qonuniyatga ega emas, ammo kuz-qish davrida gripp va boshqa o'tkir respirator infeksiyalar bilan bir vaqtda tarqalishi mumkin. Shu sababli yuqumli kasalliklar shifoxonalarida COVID-19 bo'yicha antigen ekspress-testlar, virusga qarshi dori, himoya va dezinfeksiya vositalarining zaxirasi mavsum oldidan tayyorlanadi, kasallanish ma'lumotlari haftalik jamlanadi, ularni hududiy shtablar nazorat qiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tasdig'i",
+   "content": [
+    "O'tkir respirator infeksiya belgilari bor bemorlardan burun yoki tomoqdan surtma olinadi. Grippga manfiy namunalar PZR bilan yettita respirator virus turiga, jumladan inson koronavirusiga tekshiriladi, kerak bo'lganda MERS-CoV kabi boshqa koronaviruslarga qo'shimcha tekshiruv o'tkaziladi. Bemor ma'lumotlari hisobga olish jurnalida yoziladi, namuna esa viloyat virusologiya laboratoriyasiga yuboriladi [5].",
+    "Yuqumli kasalliklar shifoxonalari, tug'ruq komplekslari va perinatal markazlarda COVID-19 bo'yicha antigen ekspress-testlar yetarli darajada zaxirada bo'ladi, bu zaxira mavsum davomida qayta to'ldirib turiladi. Qo'mita hududiy boshqarmalarining virusologiya laboratoriyalarida o'tkir respirator virusli infeksiyalar bo'yicha PZR tahlillari yo'lga qo'yiladi va diagnostik jamlamalar bilan o'z vaqtida ta'minlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "COVID-19 ga qarshi emlash xavfni hisobga olgan yondashuv asosida tavsiya etiladi: emlanmagan shaxslarga bir doza kifoya qiladi. Og'ir kechish xavfi yuqori bo'lgan odamlar oxirgi dozadan 6-12 oy o'tgach qayta emlanishi mumkin, emlash og'ir kasallik va o'limdan kuchli himoya beradi, emlash qarorlari kasallanish xavfi va og'ir kechish ehtimoliga qarab qabul qilinadi [7].",
+    "2024-yil oxirigacha dunyoda 13,64 milliarddan ortiq COVID-19 vaksina dozasi yuborilgan. Emlash asosan og'ir kasallik va o'limdan himoya beradi, shu sababli u niqob taqish, qo'l gigienasi, yaxshi shamollatish va kasal bo'lganda uyda qolish bilan birga qo'llanadi, bu choralar bir-birini to'ldiradi, emlangan odam ham alomat paydo bo'lsa uyda qoladi [7, 8]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya va shamollatish",
+   "content": [
+    "COVID-19 ga o'xshash belgilar bo'lsa yoki test musbat chiqsa, odam uyda qoladi va boshqalardan uzoqlashadi. Boshqa odamlar yonida bo'lishga to'g'ri kelsa, to'g'ri o'rnatilgan niqob taqiladi, yo'talda og'iz va burun tirsak yoki salfetka bilan yopiladi, qo'llar sovun va suv yoki spirtli vosita bilan tozalanadi, ayniqsa xavfi yuqori shaxslar bilan yaqin aloqadan qochiladi [7].",
+    "Yopiq xonalarda eshik va derazalarni ochib, tabiiy havo almashinuvini yaxshilash tavsiya etiladi. Milliy tartibda uy sharoitida xona kuniga kamida ikki marta tozalanadi va shamollatiladi, bemor alohida xonaga joylashtiriladi, parvarish qiluvchi esa qo'llarini muntazam yuvadi. Tabiiy havo almashinuvi xonadagi havoni yangilab, virusli zarrachalar to'planishini kamaytiradi [4, 7]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va uyda parvarish",
+   "content": [
+    "Yengil kechayotgan bemor uyda ajratilganda alohida xona, alohida sochiq, idish-tovoq va shaxsiy buyumlar ajratiladi. Xona har kuni shamollatiladi, quyosh nuri kirishiga sharoit yaratiladi, bemor yotgan xonadagi qo'l tegadigan yuzalar joriy dezinfeksiya qilinadi, bundan oldin yuzalar tozalanadi, bemor ko'z, burun va og'ziga qo'l tekkizmasligi eslatib turiladi [1, 4].",
+    "Og'ir kechish alomatlari kuzatilganda, ya'ni nafas qisishi, hushning buzilishi yoki ko'krakdagi bosim paydo bo'lsa, bemor zudlik bilan shoshilinch tibbiy yordam ilmiy markaziga yotqiziladi. Keksalar, homilador ayollar va surunkali kasalligi borlar o'z vaqtida shifoxonaga joylashtiriladi, ularni taqsimlash uchun alohida algoritm va marshrutizatsiya tartibi hamda qo'shimcha zaxira o'rinlar qo'llanadi [3, 4, 7]."
+   ]
+  },
+  {
+   "heading": "Tibbiyot muassasalarida infeksion nazorat",
+   "content": [
+    "Jahon amaliyotida tibbiyot muassasalarida umumiy ehtiyot va yuqish yo'liga mos chora-tadbirlar, nazorat choralarining ustuvorligi hamda suv, sanitariya va gigiyena tadbirlari asosiy hisoblanadi. Muassasada nafas yo'llari infeksiyasi belgilari bor yoki SARS-CoV-2 bilan yaqin aloqada bo'lgan shaxs niqob taqadi, nafas yo'li ajralmalari bilan aloqadan keyin qo'lini tozalaydi [8, 9].",
+    "Milliy tartibda nafas yo'llari infeksiyasi bilan davolanayotgan bemorlar xonasiga qarindoshlar kiritilmaydi, xodimlar niqobni har 3-4 soatda almashtiradi, qabul bo'limida har bir bemor alohida ko'rikdan o'tadi. Ikki va undan ortiq bemor faqat bir xil infeksiya bilan birga kutadi, shuningdek bir martalik niqoblar 4 soatdan keyin utilizatsiya qilinadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Joriy va profilaktik dezinfeksiya",
+   "content": [
+    "Nafas yo'li infeksiyalari o'chog'ida bemor balg'ami quruq xlorli ohak bilan 1:5 nisbatda sepilib, 1 soat saqlanadi, idish-tovoq 15 daqiqa qaynatiladi. Palatalar, yo'laklar va eshik tutqichlari kuniga kamida ikki marta yuvish vositasi va 0,5 foizli xlorli eritma bilan tozalanadi, tuvaklar 1 foizli eritmada 1 soat ivitiladi [2].",
+    "Profilaktik dezinfeksiya jamoat binolarida oyda bir marta o'tkaziladi, epidemik kasalliklar mavsumida davriyligi oshiriladi, ishlovdan keyin yuzalar nam mato bilan artiladi va xonalar shamollatiladi. III-IV xavf sinfidagi vositalar qo'llanadi, ta'lim tashkilotlarida faqat IV sinf ishlatiladi, yakuniy dezinfeksiya majburiy ro'yxatida koronavirus yo'q, ishlov o'tkazilishi haqida xodimlar bir kun oldin ogohlantiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Koronavirus infeksiyalari asosan havo orqali, ifloslangan yuzalar orqali esa qo'shimcha yo'l bilan yuqadi, belgisiz va belgilar paydo bo'lishidan oldin ham tarqaladi. Shu bois emlash, niqob, qo'l gigienasi, shamollatish, bemorni ajratish, PZR va antigen tekshiruvi hamda joriy va profilaktik dezinfeksiya birgalikda qo'llanadi, nazorat esa shtablar va haftalik hisobotlar orqali olib boriladi [1, 3, 7, 8]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN № 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2024-yil 10-sentabrdagi 292-son buyrug'i. Gripp va o'tkir hamda og'ir o'tkir respirator infeksiyalar mavsumida aholi o'rtasida epidemik barqarorlikni ta'minlash borasida amalga oshiriladigan chora-tadbirlar to'g'risida. Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 2751.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2023-yil 25-sentabrdagi 236-son buyrug'i. Gripp va o'tkir respirator infeksiyalar mavsumiga tayyorgarlik ko'rish choralarini kuchaytirish to'g'risida. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 371.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining buyrug'iga 9-ilova. Gripp va O'RVIga polimeraza zanjir reaksiyasi (PZR) usulida tekshiruvlarni amalga oshirish bo'yicha uslubiy ko'rsatma. Toshkent, 2015. xayrullokomilov.uz/kutubxona, material ID 1450.",
+  "Mirtazaev O.M., Zueva L.P., Matnazarova G.S. Epidemiologiya (darslik). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 2356.",
+  "World Health Organization. Coronavirus disease (COVID-19). Fact sheet. Geneva: WHO, 2025. https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)",
+  "World Health Organization. Infection prevention and control in the context of COVID-19: a guideline, 21 December 2023. Geneva: WHO, 2023. https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-guideline-2023.4",
+  "Centers for Disease Control and Prevention. Preventing transmission of viral respiratory pathogens in healthcare settings. Atlanta: CDC, 2025. https://www.cdc.gov/infectioncontrol/guidelines/viral/prevent-viral.html"
+ ]
+}

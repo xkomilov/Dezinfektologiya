@@ -1,0 +1,111 @@
+{
+ "number": 52,
+ "title": "52. VGE ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli gepatit E qo'zg'atuvchisi bemor najasi bilan tashqi muhitga chiqadi va ichak orqali odam organizmiga kiradi. Yuqish najas-og'iz mexanizmi bilan amalga oshadi, ammo VGA dan farqli ravishda asosiy omil virus bilan ifloslangan ichimlik suvi hisoblanadi, shuning uchun epidemiyaga qarshi tadbirlar suv ta'minoti tizimiga ayniqsa katta e'tibor qaratadi [2, 5].",
+    "Ushbu mavzuda yuqish yo'llari, qo'zg'atuvchining xususiyatlari, infeksiya manbai, homilador ayollar uchun xavf, epidemiologik nazorat, suv ta'minoti va sanitariya choralari, o'choqni tekshirish, karantin, joriy va yakuniy dezinfeksiya hamda guruhli kasallanishni tekshirish ketma-ket ko'rib chiqiladi. Yakunda emlash imkoniyatlari va xalqaro yondashuv amaldagi sanitariya qoidalari bilan solishtirib yoritiladi [1, 2, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi va omillari",
+   "content": [
+    "Virus najas bilan chiqariladi va ichak orqali kiradi, shu sababli yuqish mexanizmi najas-og'iz hisoblanadi. VGE da bu mexanizm asosan virus bilan ifloslangan suvni ichish orqali ro'yobga chiqadi, kontakt va oziq-ovqat yo'llari esa epidemik jarayonni qo'llab-quvvatlashda ancha kamroq ahamiyatga ega bo'ladi, shu bois tadbirlar asosan suv manbalariga yo'naltiriladi [2, 5].",
+    "Ifloslangan ichimlik suvi bir necha yuzdan minglab kishini qamrab oluvchi yirik epidemiyalarni keltirib chiqaradi. Bunday epidemiyalar sanitariya va toza suv ta'minoti qiyin bo'lgan joylarda, qochoqlar va ko'chirilgan aholi lagerlarida ko'proq uchraydi, shu sababli suv omiliga qarshi tadbirlar birinchi o'ringa qo'yiladi va doimiy nazoratda saqlanadi [5]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi va uning chidamliligi",
+   "content": [
+    "Qo'zg'atuvchi musbat qutbli bir zanjirli RNK genomiga ega kichik virus bo'lib, kamida to'rt genotipi mavjud. Birinchi va ikkinchi genotiplar faqat odamda topiladi, uchinchi va to'rtinchi genotiplar cho'chqa, yovvoyi cho'chqa va bug'u kabi hayvonlar orasida aylanadi hamda odamni faqat kamdan-kam hollarda zararlaydi, shu sababli odamlar orasidagi epidemiyalarni asosan birinchi va ikkinchi genotiplar keltirib chiqaradi [2, 5].",
+    "Virus xlorga past va o'rtacha darajada chidamli, ichimlik suvini tayyorlashda odatda qo'llanadigan doza va kontakt vaqti uni yetarli darajada faolsizlantiradi. Suvda E. coli aniqlanishi virus bo'lishi mumkinligining mos ko'rsatkichi hisoblanadi, ammo E. coli yo'qligi virus yo'qligini kafolatlamaydi, chunki virus ancha kichik, filtrlash jarayonida ajratilishi qiyin va tashqi muhitda uzoq saqlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai va yashirin davr",
+   "content": [
+    "Infeksiya manbai bemorlar bo'lib, ular ayniqsa kasallikning dastlabki kunlarida, sariqlik paydo bo'lishidan oldin eng xavfli hisoblanadi. Uy mollari, cho'chqalar va kemiruvchilar ham manba bo'lishi mumkin, tabiiy sharoitda virus kalamush, mushuk, cho'chqa, tovuq va qo'yni zararlay oladi, shu sababli hayvonlar bilan aloqa ham nazoratga olinadi [2].",
+    "Yashirin davr o'rtacha 40 kun bo'lib, 15 kundan 60 kungacha davom etadi, bemorlarning 10–15 foizida kasallik cho'zilib ketadi va ular epidemik jarayonni ushlab turishi mumkin. Surunkali tashuvchilik aniqlanmagan, infeksiya odatda o'z-o'zidan 2–6 haftada tugaydi, shuning uchun muloqotdagilarni 35 kun davomida kuzatish ularning holatini baholash uchun yetarli hisoblanadi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Moyillik va homilador ayollar uchun xavf",
+   "content": [
+    "Aholi moyilligi umumiy, antitanasi bo'lmagan har qanday kishi kasallanishi mumkin. Epidemiologik jihatdan sariqsiz shakllar sariqli shakllardan ko'p, endemik hududlarda ularning nisbati 1:2,6 dan 1:7 gacha bo'ladi, kasallik asosan yengil (taxminan 60 foiz) yoki o'rtacha og'ir (40 foiz) kechadi, og'ir shakl esa 1 foizdan oshmaydi [2].",
+    "Eng og'ir kechishi homilador ayollarda, ayniqsa homiladorlikning ikkinchi yarmida kuzatiladi: yengil shakl atigi 4 foiz, og'ir shakl 30 foizgacha uchraydi. O'lim umumiy hisobda taxminan 0,4 foiz, homiladorlarda esa 20–25 foizga yetadi, ona o'limi bilan bog'liq chaqaloq o'limi 30 foizdan oshadi, homiladorlikda muddatidan oldin tug'ruq ham ko'p uchraydi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Profilaktik va epidemiyaga qarshi tadbirlar epidemiologik nazorat tizimiga tayanadi. Nazorat kasallanish va o'lim ko'lamini, dinamikasini, xavf hududlari, xavf guruhlari va xavf omillarini aniqlaydi, shuningdek o'tkazilayotgan tadbirlarning sifati va samaradorligini baholab, boshqaruv qarorlari va bashoratlar uchun mustahkam asos yaratadi, ya'ni tadbirlar rejasini aniq maqsadga yo'naltiradi [2].",
+    "Hududiy sanitariya-epidemiologiya markazlarida retrospektiv va operativ tahlil o'tkaziladi: birinchisi xavf hududi, guruhi, vaqti va omillarini ko'rsatadi, ikkinchisi kasallanishga ijtimoiy, tabiiy va sanitariya-gigiyenik omillar ta'sirini hamda tadbirlar samarasini baholashga imkon beradi. Natijalar asosida epidemiologik vaziyat oldindan bashorat qilinadi, hududlar xavf darajasiga qarab tabaqalanadi va tadbirlar vaqtida tuzatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti va sanitariya choralari",
+   "content": [
+    "Hozirgi sharoitda VGE profilaktikasida hal qiluvchi o'rinni epidemik jarayonning ikkinchi bo'g'iniga ta'sir, ya'ni qo'zg'atuvchi yuqish mexanizmini uzish egallaydi. Bu suv manbalarini ifloslanishdan himoya qilish, suv ta'minoti va kanalizatsiyani yaxshilash, aholini yetarli miqdorda sifatli ichimlik suvi bilan ta'minlash hamda ommaviy ovqatlanishni takomillashtirishni o'z ichiga oladi [2].",
+    "Endemik hududga aloqasi bo'lmagan bemorlar paydo bo'lsa, ro'yxatga olishdan oldingi bir yarim oy uchun ichimlik suvi sifati ko'rsatkichlari chuqur baholanadi, zarur bo'lsa suv ta'minoti to'liq tekshiriladi. Xalqaro tavsiya ham jamoat suv ta'minotida sifat talablarini saqlash va najasni to'g'ri chiqarishni asosiy chora deb biladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "O'choqni tekshirish va kuzatuv",
+   "content": [
+    "Har bir VGE holati epidemiolog tomonidan tekshiriladi, epidemik avj olish paytida istisno tariqasida epidemiolog yordamchisi ham ishtirok etadi. Har bir bemor uchun epidemiologik tekshiruv kartasi to'ldiriladi, unda muloqotdagi shaxslar aniqlanadi va ularga nisbatan tibbiy kuzatuv boshlanadi, bu o'choqning chegarasini belgilashga va xavf ostidagi shaxslarni to'liq qamrab olishga yordam beradi [2].",
+    "Muloqotdagilar infeksiya manbai ajratilgandan keyin 35 kun davomida kuzatiladi: har kuni so'rov, teri, sklera va shilliq qavat ko'rigi, termometriya, haftada bir marta esa jigar va taloq o'lchami aniqlanadigan chuqur ko'rik o'tkaziladi. Homilador ayollar va maktabgacha muassasa bolalari har kuni kuzatuvga olinadi, bu guruhlarda kasallik og'ir kechishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Bolalar muassasalarida karantin",
+   "content": [
+    "VGE o'chog'i bolalar ta'lim muassasasida paydo bo'lsa, karantin e'lon qilinadi, uning muddati oxirgi bemor ajratilgandan keyin 35 kunni tashkil qiladi. Bu muddatda bolalarni guruhdan guruhga o'tkazish, yangi bolalarni qabul qilish, karantindagi guruhning jamoaviy tadbirlarda qatnashishi hamda rejali emlash o'tkazilishi taqiqlanadi, chunki cheklov davrida yangi aloqalar xavfni oshiradi [2].",
+    "Muassasa rahbari, shifokor va bosh hamshira dezinfeksiya tadbirlarining bajarilishi uchun shaxsan javobgar bo'ladi. Bu javobgarlik nazorat tizimining mustahkamligini ta'minlaydi, chunki talablar bajarilmasa mansabdor shaxslar intizomiy, ma'muriy va jinoiy javobgarlikka tortiladi, yakuniy ishlovni esa dezinfeksiya bo'limi mutaxassislari yo'llanmasi bilan, belgilangan hajmda va to'liq qamrov bilan o'tkaziladi [2]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya",
+   "content": [
+    "Joriy dezinfeksiya bemor ajratilgan paytdan boshlab o'tkaziladi: unga alohida xona, yotoq anjomlari, sochiq, idish-tovoq va gigiena buyumlari ajratiladi. Ajralmalar quruq xlorli ohak yoki kalsiy gipoxlorid bilan 200 g/kg miqdorda 30 daqiqa aralashtiriladi, ajralma idishlari esa 0,5 foizli xlor eritmasida 30 daqiqa saqlanadi, so'ng suv bilan yuviladi [2, 3].",
+    "Kiyim-kechak sovunli-sodali eritmada 15 daqiqa qaynatiladi, idish-tovoq va o'yinchoqlar 2 foizli soda eritmasida 15 daqiqa qaynatiladi, pollar issiq sovunli yoki sodali eritma bilan artiladi. Deraza va havo darchalari to'rlanadi, pashshalarga qarshi yopishqoq lentalar va insektitsidlar qo'llanadi, chunki pashsha mexanik tashuvchi bo'lishi mumkin va ovqatga qo'nib, qo'zg'atuvchini tarqatadi [2]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "A va E virusli gepatitlar o'choqlarida yakuniy dezinfeksiya majburiy bo'lib, u bemor evakuatsiya qilingach, vafot etgach yoki boshqa bo'limga o'tkazilgach amalga oshiriladi. Ish bemor shifoxonaga yotqizilgandan yoki jamoadan ajratilgandan keyin 24 soat ichida va kamida 95 foiz qamrov bilan bajarilishi kerak, aks holda o'choq xavfli bo'lib qoladi [1, 2].",
+    "Dezinfeksiya o'choqqa kirish eshigidan boshlab belgilangan ketma-ketlikda olib boriladi: pol, ajralmalar, idishlar, yumshoq buyumlar, 2 metr balandlikkacha jihoz va devorlar, oshxona, hammom va hojatxona. Yumshoq buyumlar kameraga yig'iladi, ishchilar maxsus kiyim kiyadi, ish yakunida kiyimlar zararsizlantiriladi va xodimlar sanitar ishlovdan o'tadi, bu ishchilarning o'zi tashuvchi bo'lib qolishining oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Guruhli kasallanish va suv epidemiyalari",
+   "content": [
+    "Guruhli kasallanish yoki epidemiya paytida o'choq chegarasi va xavf ostidagi shaxslar doirasi aniqlanadi, ularga 35 kunlik tibbiy kuzatuv o'rnatiladi, bemorlar kasalxonaga yotqiziladi. Atrof-muhit obyektlaridan virusologik tekshiruv uchun namuna olinadi, suv ta'minoti, oziq-ovqat va bolalar muassasalari ustida nazorat kuchaytiriladi, zarur bo'lsa tezkor shtab tuziladi [2, 3].",
+    "Epidemiyada homilador ayollar orasida o'limning yuqoriligi VGE ni aniqlash uchun tashxis belgisi sifatida qaraladi. Suv orqali tarqaladigan VGE epidemiyalarini aniqlash, tekshirish va bartaraf etish uchun 2014-yilda maxsus texnik ishlanma ham tayyorlangan, shu sababli har bir epidemiya suv ta'minoti tizimi va yuqish zanjirini to'liq o'rganishni talab qiladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Emlash va xalqaro yondashuv",
+   "content": [
+    "Respublikaning profilaktik emlash taqvimida VGE ga qarshi vaksina yo'q, shuning uchun epidemiyaga qarshi kurash sanitariya choralariga tayanadi. Xalqaro amaliyotda VGE profilaktikasi asosan suv, sanitariya va gigiyena choralariga, ya'ni sifatli jamoat suv ta'minoti va najasni xavfsiz chiqarishga asoslanadi, shaxsiy darajada esa noma'lum suv va muzdan voz kechish tavsiya etiladi [4, 5].",
+    "Ayrim mamlakatlarda 16 yoshdan katta sog'lom kattalar uchun HEV 239 vaksinasi ro'yxatdan o'tgan, u 0, 1 va 6 oyda uch marta mushak ichiga kiritiladi. Vaksina epidemiyaga javob chorasi sifatida Janubiy Sudanda qo'llangan, bunda homilador ayollar ham emlangan va dastlabki natijalar bu usulni epidemiyada qo'llash imkonini ko'rsatdi [5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "VGE o'choqlarida epidemiyaga qarshi tadbirlar najas-og'iz mexanizmini, birinchi navbatda suv omilini nazorat qilishga qaratiladi: epidemiologik tekshiruv, 35 kunlik kuzatuv, karantin, joriy va yakuniy dezinfeksiya hamda suv ta'minoti ustidan nazorat. Homilador ayollar alohida himoyaga muhtoj, chunki ular orasida o'lim 20–25 foizga yetadi, shu sababli ularga ayniqsa kuchaytirilgan kuzatuv zarur [1, 2, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2018-yil 27-avgustdagi 542-son buyrug'i. O'zbekiston Respublikasida virusli gepatitlarning tashxisoti, davosi va profilaktikasi bo'yicha chora-tadbirlarni yanada takomillashtirish to'g'risida (1-ilova «Virusli gepatitlar epidemiologiyasi, profilaktik va epidemiyaga qarshi tadbirlarni tashkil etish»; 2-ilova «Virusli gepatitlarda dezinfeksiya tadbirlarini tashkil etish va o'tkazish»). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 484.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (15-jadval «Virusli gepatitlarda dezinfeksiya tadbirlari»). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanQvaM 0239-07/3. O'zbekiston Respublikasida yuqumli kasalliklar immunoprofilaktikasi (profilaktik emlash kalendari). Toshkent, 2017 (lex.uz/docs/5524039). xayrullokomilov.uz/kutubxona, material ID 814.",
+  "World Health Organization. Hepatitis E. Fact sheet. Geneva: WHO, 2026. https://www.who.int/news-room/fact-sheets/detail/hepatitis-e",
+  "World Health Organization. Guidelines for drinking-water quality: fourth edition incorporating the first, second and third addenda (chapter 11, microbial fact sheets: hepatitis E virus). Geneva: WHO, 2026. https://www.who.int/publications/i/item/9789240121225"
+ ]
+}
