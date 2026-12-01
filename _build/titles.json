@@ -1,0 +1,747 @@
+{
+ "1": {
+  "asl": "Asboblarni dezinfektsiya qilish uchun eritma necha foiz boʻlishi kerak?",
+  "yangi": "Asboblarni dezinfeksiya qilish uchun eritma necha foiz bo'lishi kerak?",
+  "sarlavha": "1. Asboblarni dezinfeksiya qilish uchun eritma necha foiz bo'lishi kerak?"
+ },
+ "2": {
+  "asl": "Zararkunandalarga qarshi kurash qanchalik tez-tez amalga oshirilishi kerak?",
+  "yangi": "Zararkunandalarga qarshi kurash qanchalik tez-tez amalga oshirilishi kerak?",
+  "sarlavha": "2. Zararkunandalarga qarshi kurash qanchalik tez-tez amalga oshirilishi kerak?"
+ },
+ "3": {
+  "asl": "Zararkunandalarga qarshi kurashni kim amalga oshirishi kerak?",
+  "yangi": "Zararkunandalarga qarshi kurashni kim amalga oshirishi kerak?",
+  "sarlavha": "3. Zararkunandalarga qarshi kurashni kim amalga oshirishi kerak?"
+ },
+ "4": {
+  "asl": "Asboblarni dezinfektsiyalash uchun eritma ishlatiladi va u qanday nomlanadi?",
+  "yangi": "Asboblarni dezinfeksiyalash uchun eritma ishlatiladi va u qanday nomlanadi?",
+  "sarlavha": "4. Asboblarni dezinfeksiyalash uchun eritma ishlatiladi va u qanday nomlanadi?"
+ },
+ "5": {
+  "asl": "Asboblarni dezinfektsiya qilish uchun necha daqiqa kerak?",
+  "yangi": "Asboblarni dezinfeksiya qilish uchun necha daqiqa kerak?",
+  "sarlavha": "5. Asboblarni dezinfeksiya qilish uchun necha daqiqa kerak?"
+ },
+ "6": {
+  "asl": "Ambulator qabul xonalarini (somatik) kvartslash qancha vaqt olishi kerak?",
+  "yangi": "Ambulator qabul xonalarini (somatik) kvartslash qancha vaqt olishi kerak?",
+  "sarlavha": "6. Ambulator qabul xonalarini (somatik) kvartslash qancha vaqt olishi kerak?"
+ },
+ "7": {
+  "asl": "Ob'ektlarni dezinfektsiya qilishda qanday dezinfektsiya rejimini tanlash kerak?",
+  "yangi": "Ob'ektlarni dezinfeksiya qilishda qanday dezinfeksiya rejimini tanlash kerak?",
+  "sarlavha": "7. Ob'ektlarni dezinfeksiya qilishda qanday dezinfeksiya rejimini tanlash kerak?"
+ },
+ "8": {
+  "asl": "Dezinfektsiyalash vositalarini qanday qilib toʻg'ri saqlash kerak va buni qanday hujjat tartibga soladi?",
+  "yangi": "Dezinfeksiyalash vositalarini qanday qilib to'g'ri saqlash kerak va buni qanday hujjat tartibga soladi?",
+  "sarlavha": "8. Dezinfeksiyalash vositalarini qanday qilib to'g'ri saqlash kerak va buni qanday hujjat tartibga soladi?"
+ },
+ "9": {
+  "asl": "Qancha dezinfektsiyalash vositalaridan foydalanish kerak (masalan: bitta dezinfektsiyalash vositasi bilan muntazam tozalash, boshqasi bilan umumiy tozalash) va ularni qachon almashtirish kerak (ya'ni, bir kun yoki hafta ichida)?",
+  "yangi": "Qancha dezinfeksiyalash vositalaridan foydalanish kerak (masalan: bitta dezinfeksiyalash vositasi bilan muntazam tozalash, boshqasi bilan umumiy tozalash) va ularni qachon almashtirish kerak (ya'ni, bir kun yoki hafta ichida)?",
+  "sarlavha": "9. Qancha dezinfeksiyalash vositalaridan foydalanish kerak (masalan: bitta dezinfeksiyalash vositasi bilan muntazam tozalash, boshqasi bilan umumiy tozalash) va ularni qachon almashtirish kerak (ya'ni, bir kun yoki hafta ichida)?"
+ },
+ "10": {
+  "asl": "Stetoskoplar, oʻlchov lentalari, turniketlar va hokazolarni har safar tungi stol va bu narsalar qayta ishlansa, alohida qoplarga oʻrash kerakmi?",
+  "yangi": "Stetoskoplar, o'lchov lentalari, turniketlar va hokazolarni har safar tungi stol va bu narsalar qayta ishlansa, alohida qoplarga o'rash kerakmi?",
+  "sarlavha": "10. Stetoskoplar, o'lchov lentalari, turniketlar va hokazolarni har safar tungi stol va bu narsalar qayta ishlansa, alohida qoplarga o'rash kerakmi?"
+ },
+ "11": {
+  "asl": "Bemorni behushlik boshlanishidan oldin rejalashtirilgan (toza) operatsiyaga tayyorlashda operatsiya stolida bemor tomonidan beixtiyor harakati sodir boʻlgan taqdirda, operatsiya boʻlimi xodimlari uchun protsedura qanday?",
+  "yangi": "Bemorni behushlik boshlanishidan oldin rejalashtirilgan (toza) operatsiyaga tayyorlashda operatsiya stolida bemor tomonidan beixtiyor harakati sodir bo'lgan taqdirda, operatsiya bo'limi xodimlari uchun protsedura qanday?",
+  "sarlavha": "11. Bemorni behushlik boshlanishidan oldin rejalashtirilgan (toza) operatsiyaga tayyorlashda operatsiya stolida bemor tomonidan beixtiyor harakati sodir bo'lgan taqdirda, operatsiya bo'limi xodimlari uchun protsedura qanday?"
+ },
+ "12": {
+  "asl": "Eritmalardagi faol moddaning minimal kontsentratsiyasi qiymatiga qarab dezinfektsiyalash vositasini qanday tanlash mumkin?",
+  "yangi": "Eritmalardagi faol moddaning minimal konsentratsiyasi qiymatiga qarab dezinfeksiyalash vositasini qanday tanlash mumkin?",
+  "sarlavha": "12. Eritmalardagi faol moddaning minimal konsentratsiyasi qiymatiga qarab dezinfeksiyalash vositasini qanday tanlash mumkin?"
+ },
+ "13": {
+  "asl": "Qaysi hollarda va qanday sharoitlarda binolarni umumiy tozalash turlari boʻyicha amalga oshiriladi",
+  "yangi": "Qaysi hollarda va qanday sharoitlarda binolarni umumiy tozalash turlari bo'yicha amalga oshiriladi",
+  "sarlavha": "13. Qaysi hollarda va qanday sharoitlarda binolarni umumiy tozalash turlari bo'yicha amalga oshiriladi"
+ },
+ "14": {
+  "asl": "Dezinfektsiya va sterilizatsiya uskunalari, inventar va dezinfektsiyalash vositalarining toʻg'ri yetkazib beruvchisini qanday tanlash mumkin?",
+  "yangi": "Dezinfeksiya va sterilizatsiya uskunalari, inventar va dezinfeksiyalash vositalarining to'g'ri yetkazib beruvchisini qanday tanlash mumkin?",
+  "sarlavha": "14. Dezinfeksiya va sterilizatsiya uskunalari, inventar va dezinfeksiyalash vositalarining to'g'ri yetkazib beruvchisini qanday tanlash mumkin?"
+ },
+ "15": {
+  "asl": "Sirtlarni dezinfektsiyalash uchun ishlatiladigan dezinfektsiyalash vositalari qanday xususiyatlarga ega boʻlishi kerak?",
+  "yangi": "Sirtlarni dezinfeksiyalash uchun ishlatiladigan dezinfeksiyalash vositalari qanday xususiyatlarga ega bo'lishi kerak?",
+  "sarlavha": "15. Sirtlarni dezinfeksiyalash uchun ishlatiladigan dezinfeksiyalash vositalari qanday xususiyatlarga ega bo'lishi kerak?"
+ },
+ "16": {
+  "asl": "Steril endoskopik aralashuvlar uchun gastroskoplarni HLDdan keyin 72 soat ichida steril mato qoplamalarida saqlash joizmi, agar gastroskop tuzilishida faqat vilkalar (qopqoqlar) olinadigan qismlar boʻlsa yoki 3 soat saqlanganidan keyin HLDni oʻtkazish kerakmi? Endoskopga vilkalar (qopqoqlar) biriktirilishi endoskopning yig'ilgan turi hisoblanadimi?",
+  "yangi": "Steril endoskopik aralashuvlar uchun gastroskoplarni HLDdan keyin 72 soat ichida steril mato qoplamalarida saqlash joizmi, agar gastroskop tuzilishida faqat vilkalar (qopqoqlar) olinadigan qismlar bo'lsa yoki 3 soat saqlanganidan keyin HLDni o'tkazish kerakmi? Endoskopga vilkalar (qopqoqlar) biriktirilishi endoskopning yig'ilgan turi hisoblanadimi?",
+  "sarlavha": "16. Steril endoskopik aralashuvlar uchun gastroskoplarni HLDdan keyin 72 soat ichida steril mato qoplamalarida saqlash joizmi, agar gastroskop tuzilishida faqat vilkalar (qopqoqlar) olinadigan qismlar bo'lsa yoki 3 soat saqlanganidan keyin HLDni o'tkazish kerakmi? Endoskopga vilkalar (qopqoqlar) biriktirilishi endoskopning yig'ilgan turi hisoblanadimi?"
+ },
+ "17": {
+  "asl": "Endoskoplarni davolash uchun shifoxonada distiller tomonidan tayyorlangan distillangan suvdan foydalanish mumkinmi yoki suv asl qadoqda boʻlishi kerakmi?",
+  "yangi": "Endoskoplarni davolash uchun shifoxonada distiller tomonidan tayyorlangan distillangan suvdan foydalanish mumkinmi yoki suv asl qadoqda bo'lishi kerakmi?",
+  "sarlavha": "17. Endoskoplarni davolash uchun shifoxonada distiller tomonidan tayyorlangan distillangan suvdan foydalanish mumkinmi yoki suv asl qadoqda bo'lishi kerakmi?"
+ },
+ "18": {
+  "asl": "Ishlab chiqarish nazorati paytida tamponlarni olish soni va chastotasi qanday aniqlanadi va qanday normativ hujjatlar bilan tartibga solinadi?",
+  "yangi": "Ishlab chiqarish nazorati paytida tamponlarni olish soni va chastotasi qanday aniqlanadi va qanday normativ hujjatlar bilan tartibga solinadi?",
+  "sarlavha": "18. Ishlab chiqarish nazorati paytida tamponlarni olish soni va chastotasi qanday aniqlanadi va qanday normativ hujjatlar bilan tartibga solinadi?"
+ },
+ "19": {
+  "asl": "Endoskopni tozalash uchun idishni koʻp miqdorda dezinfektsiyali eritma bilan namlangan latta yordamida dezinfektsiyalash mumkinmi?",
+  "yangi": "Endoskopni tozalash uchun idishni ko'p miqdorda dezinfeksiyali eritma bilan namlangan latta yordamida dezinfeksiyalash mumkinmi?",
+  "sarlavha": "19. Endoskopni tozalash uchun idishni ko'p miqdorda dezinfeksiyali eritma bilan namlangan latta yordamida dezinfeksiyalash mumkinmi?"
+ },
+ "20": {
+  "asl": "Pulni tejash uchun biz teriga antiseptiklarni katta idishlarda sotib olamiz va davolash va kiyinish xonalarida foydalanish uchun buzadigan amallar bilan kichik shishalar talab qilinadi. Agar mahsulot nomi bir xil boʻlsa, antiseptikni katta shishadan kichik idishga quyish mumkinmi?",
+  "yangi": "Pulni tejash uchun biz teriga antiseptiklarni katta idishlarda sotib olamiz va davolash va kiyinish xonalarida foydalanish uchun buzadigan amallar bilan kichik shishalar talab qilinadi. Agar mahsulot nomi bir xil bo'lsa, antiseptikni katta shishadan kichik idishga quyish mumkinmi?",
+  "sarlavha": "20. Pulni tejash uchun biz teriga antiseptiklarni katta idishlarda sotib olamiz va davolash va kiyinish xonalarida foydalanish uchun buzadigan amallar bilan kichik shishalar talab qilinadi. Agar mahsulot nomi bir xil bo'lsa, antiseptikni katta shishadan kichik idishga quyish mumkinmi?"
+ },
+ "21": {
+  "asl": "Etil spirtining 60% oʻz ichiga olgan dezinfektsiyali salfetkalardan foydalansa buladima? Ularni sotib olishda cheklovlar bormi?",
+  "yangi": "Etil spirtining 60% o'z ichiga olgan dezinfeksiyali salfetkalardan foydalansa bo'ladimi? Ularni sotib olishda cheklovlar bormi?",
+  "sarlavha": "21. Etil spirtining 60% o'z ichiga olgan dezinfeksiyali salfetkalardan foydalansa bo'ladimi? Ularni sotib olishda cheklovlar bormi?"
+ },
+ "22": {
+  "asl": "Mahalliy ishlab chiqarishning bug' havo dezinfektsiya kameralarining harorat rejimlarini nazorat qilish uchun termal sensorlar (termojuftlar) dan foydalanishni qanday me'yoriy hujjatlar tartibga soladi?",
+  "yangi": "Mahalliy ishlab chiqarishning bug' havo dezinfeksiya kameralarining harorat rejimlarini nazorat qilish uchun termal sensorlar (termojuftlar) dan foydalanishni qanday me'yoriy hujjatlar tartibga soladi?",
+  "sarlavha": "22. Mahalliy ishlab chiqarishning bug' havo dezinfeksiya kameralarining harorat rejimlarini nazorat qilish uchun termal sensorlar (termojuftlar) dan foydalanishni qanday me'yoriy hujjatlar tartibga soladi?"
+ },
+ "23": {
+  "asl": "Qaysi me'yoriy hujjatda ish yuzalarini, turli xil manipulyatsiyalarni va qoʻlda ishlov berishni davolash uchun etil spirtini iste'mol qilish koʻrsatilgan?",
+  "yangi": "Qaysi me'yoriy hujjatda ish yuzalarini, turli xil manipulyatsiyalarni va qo'lda ishlov berishni davolash uchun etil spirtini iste'mol qilish ko'rsatilgan?",
+  "sarlavha": "23. Qaysi me'yoriy hujjatda ish yuzalarini, turli xil manipulyatsiyalarni va qo'lda ishlov berishni davolash uchun etil spirtini iste'mol qilish ko'rsatilgan?"
+ },
+ "24": {
+  "asl": "Tibbiy tashkilotda dezinfektsiyalash vositalariga boʻlgan ehtiyojni mustaqil ravishda hisoblash huquqiga egami va bu holda gigiena va epidemiologiya markazlarining hisob-kitoblarining toʻg'riligini tasdiqlash kerakmi?",
+  "yangi": "Tibbiy tashkilotda dezinfeksiyalash vositalariga bo'lgan ehtiyojni mustaqil ravishda hisoblash huquqiga egami va bu holda gigiena va epidemiologiya markazlarining hisob-kitoblarining to'g'riligini tasdiqlash kerakmi?",
+  "sarlavha": "24. Tibbiy tashkilotda dezinfeksiyalash vositalariga bo'lgan ehtiyojni mustaqil ravishda hisoblash huquqiga egami va bu holda gigiena va epidemiologiya markazlarining hisob-kitoblarining to'g'riligini tasdiqlash kerakmi?"
+ },
+ "25": {
+  "asl": "Suv oʻchirilgan taqdirda, mutaxassis 30 kvadrat metr maydonga mavjudiga qoʻshimcha ravishda 2 ta zaxira avtoklavni oʻrnatishni tavsiya qiladi. Binolar maydoni va ularga oʻrnatilgan avtoklavlar soniga talablar bormi?",
+  "yangi": "Suv o'chirilgan taqdirda, mutaxassis 30 kvadrat metr maydonga mavjudiga qo'shimcha ravishda 2 ta zaxira avtoklavni o'rnatishni tavsiya qiladi. Binolar maydoni va ularga o'rnatilgan avtoklavlar soniga talablar bormi?",
+  "sarlavha": "25. Suv o'chirilgan taqdirda, mutaxassis 30 kvadrat metr maydonga mavjudiga qo'shimcha ravishda 2 ta zaxira avtoklavni o'rnatishni tavsiya qiladi. Binolar maydoni va ularga o'rnatilgan avtoklavlar soniga talablar bormi?"
+ },
+ "26": {
+  "asl": "Inektsiya maydonini alkogolli salfetkalar bilan tozalash. Inektsiya maydonini tozalash uchun alohida sumkalardagi salfetkalar \"steril\" deb ulardan foydalanish mumkinmi?",
+  "yangi": "Inyeksiya maydonini alkogolli salfetkalar bilan tozalash. Inyeksiya maydonini tozalash uchun alohida sumkalardagi salfetkalar «steril» deb ulardan foydalanish mumkinmi?",
+  "sarlavha": "26. Inyeksiya maydonini alkogolli salfetkalar bilan tozalash. Inyeksiya maydonini tozalash uchun alohida sumkalardagi salfetkalar «steril» deb ulardan foydalanish mumkinmi?"
+ },
+ "27": {
+  "asl": "Yilda yoki oyda necha marta ishlab chiqarish nazorati doirasida ultrabinafsha bakterittsid nurlanishi IKBK (IKBO) - \"Medtest\" kimyoviy koʻrsatkichlari bilan nazorat qilinadi?",
+  "yangi": "Yilda yoki oyda necha marta ishlab chiqarish nazorati doirasida ultrabinafsha bakterittsid nurlanishi IKBK (IKBO) - «Medtest» kimyoviy ko'rsatkichlari bilan nazorat qilinadi?",
+  "sarlavha": "27. Yilda yoki oyda necha marta ishlab chiqarish nazorati doirasida ultrabinafsha bakterittsid nurlanishi IKBK (IKBO) - «Medtest» kimyoviy ko'rsatkichlari bilan nazorat qilinadi?"
+ },
+ "28": {
+  "asl": "Bizning ishimizda biz roʻyxatga olish guvohnomasiga ega boʻlgan va ulardan foydalanish boʻyicha koʻrsatmalarga koʻra sporittsid xususiyatlarga ega boʻlgan guanidinlar va peroksid birikmalarini oʻz ichiga olgan dezinfektsiyalash vositalaridan foydalanamiz. Qaysi asosda biz ularni sotib olmasligimiz kerak?",
+  "yangi": "Bizning ishimizda biz ro'yxatga olish guvohnomasiga ega bo'lgan va ulardan foydalanish bo'yicha ko'rsatmalarga ko'ra sporittsid xususiyatlarga ega bo'lgan guanidinlar va peroksid birikmalarini o'z ichiga olgan dezinfeksiyalash vositalaridan foydalanamiz. Qaysi asosda biz ularni sotib olmasligimiz kerak?",
+  "sarlavha": "28. Bizning ishimizda biz ro'yxatga olish guvohnomasiga ega bo'lgan va ulardan foydalanish bo'yicha ko'rsatmalarga ko'ra sporittsid xususiyatlarga ega bo'lgan guanidinlar va peroksid birikmalarini o'z ichiga olgan dezinfeksiyalash vositalaridan foydalanamiz. Qaysi asosda biz ularni sotib olmasligimiz kerak?"
+ },
+ "29": {
+  "asl": "Ishlaydigan dezinfektsiyali eritmalarning kontsentratsiyasini nazorat qilish uchun indikator chiziqlaridan foydalanish majburiymi va uni qanday me'yoriy hujjat tartibga soladi?",
+  "yangi": "Ishlaydigan dezinfeksiyali eritmalarning konsentratsiyasini nazorat qilish uchun indikator chiziqlaridan foydalanish majburiymi va uni qanday me'yoriy hujjat tartibga soladi?",
+  "sarlavha": "29. Ishlaydigan dezinfeksiyali eritmalarning konsentratsiyasini nazorat qilish uchun indikator chiziqlaridan foydalanish majburiymi va uni qanday me'yoriy hujjat tartibga soladi?"
+ },
+ "30": {
+  "asl": "Opportunistik mikroflorani (OPM) yuvishning salbiy natijalari bilan dezinfektsiyalash vositalarining (DS) aylanishi talab qilinmaydi ushbu DS qaysi davrda ishlatilishi mumkin?",
+  "yangi": "Opportunistik mikroflorani (OPM) yuvishning salbiy natijalari bilan dezinfeksiyalash vositalarining (DS) aylanishi talab qilinmaydi ushbu DS qaysi davrda ishlatilishi mumkin?",
+  "sarlavha": "30. Opportunistik mikroflorani (OPM) yuvishning salbiy natijalari bilan dezinfeksiyalash vositalarining (DS) aylanishi talab qilinmaydi ushbu DS qaysi davrda ishlatilishi mumkin?"
+ },
+ "31": {
+  "asl": "Sterilizatsiyadan oldingi tozalash bilan birgalikda dezinfektsiyalash vositalaridan foydalanilsa, fenolftalein testini oʻtkazish kerakmi?",
+  "yangi": "Sterilizatsiyadan oldingi tozalash bilan birgalikda dezinfeksiyalash vositalaridan foydalanilsa, fenolftalein testini o'tkazish kerakmi?",
+  "sarlavha": "31. Sterilizatsiyadan oldingi tozalash bilan birgalikda dezinfeksiyalash vositalaridan foydalanilsa, fenolftalein testini o'tkazish kerakmi?"
+ },
+ "32": {
+  "asl": "Laboratoriya idishlarini sterilizatsiya qilishdan oldin tozalash uchun yuvish eritmasi (suv, vodorod periks 3% - tayyor eritmasi) ishlatiladi, harorat 45 daraja kasalxonada vodorod periks eritmasiga ruxsat beriladimi?",
+  "yangi": "Laboratoriya idishlarini sterilizatsiya qilishdan oldin tozalash uchun yuvish eritmasi (suv, vodorod peroksid 3% - tayyor eritmasi) ishlatiladi, harorat 45 daraja kasalxonada vodorod peroksid eritmasiga ruxsat beriladimi?",
+  "sarlavha": "32. Laboratoriya idishlarini sterilizatsiya qilishdan oldin tozalash uchun yuvish eritmasi (suv, vodorod peroksid 3% - tayyor eritmasi) ishlatiladi, harorat 45 daraja kasalxonada vodorod peroksid eritmasiga ruxsat beriladimi?"
+ },
+ "33": {
+  "asl": "Agar dezinfektsiyalash vositasidan foydalanish boʻyicha koʻrsatmalarda organik ifloslantiruvchi moddalarni tuzatmasligi koʻrsatilgan boʻlsa, tibbiy asboblarni oldindan tozalash kerakmi?",
+  "yangi": "Agar dezinfeksiyalash vositasidan foydalanish bo'yicha ko'rsatmalarda organik ifloslantiruvchi moddalarni tuzatmasligi ko'rsatilgan bo'lsa, tibbiy asboblarni oldindan tozalash kerakmi?",
+  "sarlavha": "33. Agar dezinfeksiyalash vositasidan foydalanish bo'yicha ko'rsatmalarda organik ifloslantiruvchi moddalarni tuzatmasligi ko'rsatilgan bo'lsa, tibbiy asboblarni oldindan tozalash kerakmi?"
+ },
+ "34": {
+  "asl": "F-366 / y log ustunini toʻldirish usuli qanday: ishlov berish usuli ustunida - PSO qanday usulda amalga oshirilgan (qoʻlda / mexanik) yoki kimyoviy yozish kerakmi, ustunda agent ishlatilgan - qanday notoʻg'ri ma'lumot. PSO PSO yordamida amalga oshirildi yoki bu holda azopiram qanday vositalar bilan boshqariladi?",
+  "yangi": "F-366 / y log ustunini to'ldirish usuli qanday: ishlov berish usuli ustunida - PSO qanday usulda amalga oshirilgan (qo'lda / mexanik) yoki kimyoviy yozish kerakmi, ustunda agent ishlatilgan - qanday noto'g'ri ma'lumot. PSO PSO yordamida amalga oshirildi yoki bu holda azopiram qanday vositalar bilan boshqariladi?",
+  "sarlavha": "34. F-366 / y log ustunini to'ldirish usuli qanday: ishlov berish usuli ustunida - PSO qanday usulda amalga oshirilgan (qo'lda / mexanik) yoki kimyoviy yozish kerakmi, ustunda agent ishlatilgan - qanday noto'g'ri ma'lumot. PSO PSO yordamida amalga oshirildi yoki bu holda azopiram qanday vositalar bilan boshqariladi?"
+ },
+ "35": {
+  "asl": "Kasalxona ichi infektsiyalarning oldini olish komissiyasida ishtirok etuvchi bosh hamshira qanday vazifalarni bajaradi?",
+  "yangi": "Kasalxona ichi infeksiyalarning oldini olish komissiyasida ishtirok etuvchi bosh hamshira qanday vazifalarni bajaradi?",
+  "sarlavha": "35. Kasalxona ichi infeksiyalarning oldini olish komissiyasida ishtirok etuvchi bosh hamshira qanday vazifalarni bajaradi?"
+ },
+ "36": {
+  "asl": "Sterilizatsiya usullari: qaynatish, bug', havo bosimi bilan, kimyoviy (gaz va suyuqliklar bilan) usullar yordamida sterilizatsiya qilish?",
+  "yangi": "Sterilizatsiya usullari: qaynatish, bug', havo bosimi bilan, kimyoviy (gaz va suyuqliklar bilan) usullar yordamida sterilizatsiya qilish?",
+  "sarlavha": "36. Sterilizatsiya usullari: qaynatish, bug', havo bosimi bilan, kimyoviy (gaz va suyuqliklar bilan) usullar yordamida sterilizatsiya qilish?"
+ },
+ "37": {
+  "asl": "Markazlashgan sterilizatsiya boʻlimida sterillash va sterilizatsiyadan oldingi ishlov sifatini tekshirish?",
+  "yangi": "Markazlashgan sterilizatsiya bo'limida sterillash va sterilizatsiyadan oldingi ishlov sifatini tekshirish?",
+  "sarlavha": "37. Markazlashgan sterilizatsiya bo'limida sterillash va sterilizatsiyadan oldingi ishlov sifatini tekshirish?"
+ },
+ "38": {
+  "asl": "Yuqumli kasalliklar oʻchoqlarida joriy va yakuniy dezinfektsiya oʻtkazish va ularning samaradorligini aniqlashga qoʻyiladigan talablar.",
+  "yangi": "Yuqumli kasalliklar o'choqlarida joriy va yakuniy dezinfeksiya o'tkazish va ularning samaradorligini aniqlashga qo'yiladigan talablar.",
+  "sarlavha": "38. Yuqumli kasalliklar o'choqlarida joriy va yakuniy dezinfeksiya o'tkazish va ularning samaradorligini aniqlashga qo'yiladigan talablar."
+ },
+ "39": {
+  "asl": "Fekal-oral yoʻli bilan ichak infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yoʻnalishlarini sanab oʻting.",
+  "yangi": "Fekal-oral yo'li bilan ichak infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+  "sarlavha": "39. Fekal-oral yo'li bilan ichak infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting."
+ },
+ "40": {
+  "asl": "Nafas yoʻllari infeksiyalarini havo-tomchi yo`li orqali yuqish mexanizmida dezinfeksiya tadbirlarining asosiy yoʻnalishlarini sanab oʻting.",
+  "yangi": "Nafas yo'llari infeksiyalarini havo-tomchi yo'li orqali yuqish mexanizmida dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+  "sarlavha": "40. Nafas yo'llari infeksiyalarini havo-tomchi yo'li orqali yuqish mexanizmida dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting."
+ },
+ "41": {
+  "asl": "Transmissiv mexanizm orqali qon infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yoʻnalishlarini sanab oʻting.",
+  "yangi": "Transmissiv mexanizm orqali qon infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+  "sarlavha": "41. Transmissiv mexanizm orqali qon infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting."
+ },
+ "42": {
+  "asl": "Kontakt mexanizmi bilan tashqi teri infeksiyalari uchun dezinfeksiya chora tadbirlarining asosiy yoʻnalishlarini sanab oʻting.",
+  "yangi": "Kontakt mexanizmi bilan tashqi teri infeksiyalari uchun dezinfeksiya chora tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+  "sarlavha": "42. Kontakt mexanizmi bilan tashqi teri infeksiyalari uchun dezinfeksiya chora tadbirlarining asosiy yo'nalishlarini sanab o'ting."
+ },
+ "43": {
+  "asl": "Sun'iy yuqish yoʻllari bilan shifoxona ichi infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yoʻnalishlarini sanab oʻting.",
+  "yangi": "Sun'iy yuqish yo'llari bilan shifoxona ichi infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+  "sarlavha": "43. Sun'iy yuqish yo'llari bilan shifoxona ichi infeksiyalari uchun dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting."
+ },
+ "44": {
+  "asl": "Joriy dezinfeksiya, qachon, qayerda va kim tomonidan oʻtkaziladi.",
+  "yangi": "Joriy dezinfeksiya, qachon, qayerda va kim tomonidan o'tkaziladi.",
+  "sarlavha": "44. Joriy dezinfeksiya, qachon, qayerda va kim tomonidan o'tkaziladi."
+ },
+ "45": {
+  "asl": "Yakuniy dezinfeksiya qachon, qayerda va kim tomonidan o`tkaziladi.",
+  "yangi": "Yakuniy dezinfeksiya qachon, qayerda va kim tomonidan o'tkaziladi.",
+  "sarlavha": "45. Yakuniy dezinfeksiya qachon, qayerda va kim tomonidan o'tkaziladi."
+ },
+ "46": {
+  "asl": "Shigellyozning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Shigellyozning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "46. Shigellyozning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "47": {
+  "asl": "Ichak esherixiozida yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Ichak esherixiozida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "47. Ichak esherixiozida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "48": {
+  "asl": "Qorin tifi va paratifning A va B kasalliklarida yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Qorin tifi va paratifning A va B kasalliklarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "48. Qorin tifi va paratifning A va B kasalliklarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "49": {
+  "asl": "Vaboning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Vaboning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "49. Vaboning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "50": {
+  "asl": "Rotavirusli gastroenteritning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Rotavirusli gastroenteritning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "50. Rotavirusli gastroenteritning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "51": {
+  "asl": "VGA ning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGA ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "51. VGA ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "52": {
+  "asl": "VGE ning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGE ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "52. VGE ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "53": {
+  "asl": "Protozoyli ichak infeksiyalarida yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Protozoyli ichak infeksiyalarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "53. Protozoyli ichak infeksiyalarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "54": {
+  "asl": "Ichak gelmintozida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Ichak gelmintozida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "54. Ichak gelmintozida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "55": {
+  "asl": "Havo-tomchi yo`li orqali yuqish mexanizmiga qarshi epidemik qarshi chora tadbirlar.",
+  "yangi": "Havo-tomchi yo'li orqali yuqish mexanizmiga qarshi epidemik qarshi chora tadbirlar.",
+  "sarlavha": "55. Havo-tomchi yo'li orqali yuqish mexanizmiga qarshi epidemik qarshi chora tadbirlar."
+ },
+ "56": {
+  "asl": "Difteriyaning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Difteriyaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "56. Difteriyaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "57": {
+  "asl": "Koʻk yoʻtalda yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Ko'k yo'talda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "57. Ko'k yo'talda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "58": {
+  "asl": "Streptokokkozda yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Streptokokkozda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "58. Streptokokkozda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "59": {
+  "asl": "Meningit infeksiyasining yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Meningit infeksiyasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "59. Meningit infeksiyasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "60": {
+  "asl": "Sil kasalligining yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Sil kasalligining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "60. Sil kasalligining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "61": {
+  "asl": "Grippning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Grippning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "61. Grippning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "62": {
+  "asl": "Paragrippoz infeksiyalarida yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Paragrippoz infeksiyalarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "62. Paragrippoz infeksiyalarida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "63": {
+  "asl": "Koronavirus infeksiyalarining yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Koronavirus infeksiyalarining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "63. Koronavirus infeksiyalarining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "64": {
+  "asl": "Qizamiqning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Qizamiqning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "64. Qizamiqning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "65": {
+  "asl": "Parotitning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Parotitning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "65. Parotitning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "66": {
+  "asl": "Qizilchaning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Qizilchaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "66. Qizilchaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "67": {
+  "asl": "OITSning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "OITSning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "67. OITSning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "68": {
+  "asl": "VGB ning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGB ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "68. VGB ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "69": {
+  "asl": "VGC ning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGC ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "69. VGC ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "70": {
+  "asl": "VGG ning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGG ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "70. VGG ning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "71": {
+  "asl": "VGD yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "VGD yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "71. VGD yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "72": {
+  "asl": "Zaxm kasalligining yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Zaxm kasalligining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "72. Zaxm kasalligining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "73": {
+  "asl": "Gonoreyaning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Gonoreyaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "73. Gonoreyaning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "74": {
+  "asl": "Qoʻtirda yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Qo'tirda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "74. Qo'tirda yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "75": {
+  "asl": "Tif kasalligida yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Tif kasalligida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "75. Tif kasalligida yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "76": {
+  "asl": "Molyariyada yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Malyariyada yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "76. Malyariyada yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "77": {
+  "asl": "Transmissiv gelmintozlarda yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Transmissiv gelmintozlarda yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "77. Transmissiv gelmintozlarda yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "78": {
+  "asl": "Salmonellyozning yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Salmonellyozning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "78. Salmonellyozning yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "79": {
+  "asl": "Kuydirgining yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Kuydirgining yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "79. Kuydirgining yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "80": {
+  "asl": "Brutsellyozning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Brutsellyozning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "80. Brutsellyozning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "81": {
+  "asl": "Tulyaremiyaning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Tulyaremiyaning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "81. Tulyaremiyaning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "82": {
+  "asl": "Kana ensefalitida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Kana ensefalitida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "82. Kana ensefalitida yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "83": {
+  "asl": "Qrim gemorragik isitmasining yuqish mexanizmi boʻyicha epidemik qarshi chora tadbirlar.",
+  "yangi": "Qrim gemorragik isitmasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar.",
+  "sarlavha": "83. Qrim gemorragik isitmasining yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar."
+ },
+ "84": {
+  "asl": "Quturishning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "Quturishning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "84. Quturishning yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "85": {
+  "asl": "KU-isitmasi yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "yangi": "KU-isitmasi yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar.",
+  "sarlavha": "85. KU-isitmasi yuqish mexanizmiga oid epidemik qarshi chora-tadbirlar."
+ },
+ "86": {
+  "asl": "Epidemik o`choqdaki qarshi chora-tadbirlar.",
+  "yangi": "Epidemik o'choqdagi qarshi chora-tadbirlar.",
+  "sarlavha": "86. Epidemik o'choqdagi qarshi chora-tadbirlar."
+ },
+ "87": {
+  "asl": "Yakuniy dezinfeksiya paytida qanday belgilar hisobga olinadi.",
+  "yangi": "Yakuniy dezinfeksiya paytida qanday belgilar hisobga olinadi.",
+  "sarlavha": "87. Yakuniy dezinfeksiya paytida qanday belgilar hisobga olinadi."
+ },
+ "88": {
+  "asl": "Kemiruvchilarni tutish uchun qanday mexanik vositalar qoʻllaniladi.",
+  "yangi": "Kemiruvchilarni tutish uchun qanday mexanik vositalar qo'llaniladi.",
+  "sarlavha": "88. Kemiruvchilarni tutish uchun qanday mexanik vositalar qo'llaniladi."
+ },
+ "89": {
+  "asl": "Dezinfeksiyaning eng toʻg'ri ta'rifi qanday?",
+  "yangi": "Dezinfeksiyaning eng to'g'ri ta'rifi qanday?",
+  "sarlavha": "89. Dezinfeksiyaning eng to'g'ri ta'rifi qanday?"
+ },
+ "90": {
+  "asl": "Qaysi infeksiyalar uchun deratizatsiya yakuniy dezinfeksiya bilan bir vaqtda amalga oshirilishi kerak?",
+  "yangi": "Qaysi infeksiyalar uchun deratizatsiya yakuniy dezinfeksiya bilan bir vaqtda amalga oshirilishi kerak?",
+  "sarlavha": "90. Qaysi infeksiyalar uchun deratizatsiya yakuniy dezinfeksiya bilan bir vaqtda amalga oshirilishi kerak?"
+ },
+ "91": {
+  "asl": "Oʻchoqli dezinfektsiya qanday hollarda amalga oshiriladi.",
+  "yangi": "O'choqli dezinfeksiya qanday hollarda amalga oshiriladi.",
+  "sarlavha": "91. O'choqli dezinfeksiya qanday hollarda amalga oshiriladi."
+ },
+ "92": {
+  "asl": "Epidemiya oʻchog'ida yakuniy dezinfektsiya qanday xollarda oʻtkaziladi.",
+  "yangi": "Epidemiya o'chog'ida yakuniy dezinfeksiya qanday hollarda o'tkaziladi.",
+  "sarlavha": "92. Epidemiya o'chog'ida yakuniy dezinfeksiya qanday hollarda o'tkaziladi."
+ },
+ "93": {
+  "asl": "Oʻtkir ichak infektsiyasi bilan og'rigan bemorning kvartirasida joriy dezinfektsiya qilish uchun qanday usullarini tavsiya qilish kerak?",
+  "yangi": "O'tkir ichak infeksiyasi bilan og'rigan bemorning kvartirasida joriy dezinfeksiya qilish uchun qanday usullarini tavsiya qilish kerak?",
+  "sarlavha": "93. O'tkir ichak infeksiyasi bilan og'rigan bemorning kvartirasida joriy dezinfeksiya qilish uchun qanday usullarini tavsiya qilish kerak?"
+ },
+ "94": {
+  "asl": "Kimyoviy dezinfektsiyalash vositalari qanday talablarga javob berishi kerak?",
+  "yangi": "Kimyoviy dezinfeksiyalash vositalari qanday talablarga javob berishi kerak?",
+  "sarlavha": "94. Kimyoviy dezinfeksiyalash vositalari qanday talablarga javob berishi kerak?"
+ },
+ "95": {
+  "asl": "Xlor oʻz ichiga olgan dorilarning mikroblarga qarshi faolligini oshirish usullari qanday.",
+  "yangi": "Xlor o'z ichiga olgan dorilarning mikroblarga qarshi faolligini oshirish usullari qanday.",
+  "sarlavha": "95. Xlor o'z ichiga olgan dorilarning mikroblarga qarshi faolligini oshirish usullari qanday."
+ },
+ "96": {
+  "asl": "Turar-joy binolarini tozalash uchun tavsiya etilgan xlor oʻz ichiga oladigan preparatlar.",
+  "yangi": "Turar-joy binolarini tozalash uchun tavsiya etilgan xlor o'z ichiga oladigan preparatlar.",
+  "sarlavha": "96. Turar-joy binolarini tozalash uchun tavsiya etilgan xlor o'z ichiga oladigan preparatlar."
+ },
+ "97": {
+  "asl": "Tibbiy asboblardan qon qoldiqlarini aniqlash uchun eng sezgir test qaysi?",
+  "yangi": "Tibbiy asboblardan qon qoldiqlarini aniqlash uchun eng sezgir test qaysi?",
+  "sarlavha": "97. Tibbiy asboblardan qon qoldiqlarini aniqlash uchun eng sezgir test qaysi?"
+ },
+ "98": {
+  "asl": "Shahar sharoitida bemor kasalxonaga yotqizilganidan keyin necha soatdan keyin yakuniy dezinfektsiya qilish mumkin?",
+  "yangi": "Shahar sharoitida bemor kasalxonaga yotqizilganidan keyin necha soatdan keyin yakuniy dezinfeksiya qilish mumkin?",
+  "sarlavha": "98. Shahar sharoitida bemor kasalxonaga yotqizilganidan keyin necha soatdan keyin yakuniy dezinfeksiya qilish mumkin?"
+ },
+ "99": {
+  "asl": "Birinchi darajali dezinfektsiya boʻlimini tashkil qilish uchun qancha odam kerak?",
+  "yangi": "Birinchi darajali dezinfeksiya bo'limini tashkil qilish uchun qancha odam kerak?",
+  "sarlavha": "99. Birinchi darajali dezinfeksiya bo'limini tashkil qilish uchun qancha odam kerak?"
+ },
+ "100": {
+  "asl": "Qanday kasalliklarida deratizatsiya yakuniy dezinfektsiya bilan bir vaqtda oʻtkazilishi kerak?",
+  "yangi": "Qanday kasalliklarda deratizatsiya yakuniy dezinfeksiya bilan bir vaqtda o'tkazilishi kerak?",
+  "sarlavha": "100. Qanday kasalliklarda deratizatsiya yakuniy dezinfeksiya bilan bir vaqtda o'tkazilishi kerak?"
+ },
+ "101": {
+  "asl": "Profilaktika va epidemiyaga qarshi tadbirlar.",
+  "yangi": "Profilaktika va epidemiyaga qarshi tadbirlar.",
+  "sarlavha": "101. Profilaktika va epidemiyaga qarshi tadbirlar."
+ },
+ "102": {
+  "asl": "Infeksiya manbasiga nisbatan ko'rilgan choralar.",
+  "yangi": "Infeksiya manbasiga nisbatan ko'rilgan choralar.",
+  "sarlavha": "102. Infeksiya manbasiga nisbatan ko'rilgan choralar."
+ },
+ "103": {
+  "asl": "Infektsiya manbalari sifatida kemiruvchilarning umumiy tasnifi.",
+  "yangi": "Infeksiya manbalari sifatida kemiruvchilarning umumiy tasnifi.",
+  "sarlavha": "103. Infeksiya manbalari sifatida kemiruvchilarning umumiy tasnifi."
+ },
+ "104": {
+  "asl": "Sinantrop kemiruvchilarning xarakterli biologik va epidemiologik belgilari.",
+  "yangi": "Sinantrop kemiruvchilarning xarakterli biologik va epidemiologik belgilari.",
+  "sarlavha": "104. Sinantrop kemiruvchilarning xarakterli biologik va epidemiologik belgilari."
+ },
+ "105": {
+  "asl": "DDD usullari (mexanik, kimyoviy, biologik, fizik)",
+  "yangi": "DDD usullari (mexanik, kimyoviy, biologik, fizik)",
+  "sarlavha": "105. DDD usullari (mexanik, kimyoviy, biologik, fizik)"
+ },
+ "106": {
+  "asl": "Infektsiya o'chog'ida amalga oshiriladigan joriy va yakuniy dezinfeksiya.",
+  "yangi": "Infeksiya o'chog'ida amalga oshiriladigan joriy va yakuniy dezinfeksiya.",
+  "sarlavha": "106. Infeksiya o'chog'ida amalga oshiriladigan joriy va yakuniy dezinfeksiya."
+ },
+ "107": {
+  "asl": "Sterilizatsiya, sterilizatsiya haqida umumiy tushuncha.",
+  "yangi": "Sterilizatsiya, sterilizatsiya haqida umumiy tushuncha.",
+  "sarlavha": "107. Sterilizatsiya, sterilizatsiya haqida umumiy tushuncha."
+ },
+ "108": {
+  "asl": "DDD uchun ishlatiladigan dorilar",
+  "yangi": "DDD uchun ishlatiladigan dorilar",
+  "sarlavha": "108. DDD uchun ishlatiladigan dorilar"
+ },
+ "109": {
+  "asl": "Bezgakning etiologiyasi, epidemiologiyasi va profilaktikasi, laboratoriya diagnostikasi.",
+  "yangi": "Bezgakning etiologiyasi, epidemiologiyasi va profilaktikasi, laboratoriya diagnostikasi.",
+  "sarlavha": "109. Bezgakning etiologiyasi, epidemiologiyasi va profilaktikasi, laboratoriya diagnostikasi."
+ },
+ "110": {
+  "asl": "Gelmintozlarning epidemiologik tasnifi",
+  "yangi": "Gelmintozlarning epidemiologik tasnifi",
+  "sarlavha": "110. Gelmintozlarning epidemiologik tasnifi"
+ },
+ "111": {
+  "asl": "Geogelmintozlarning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Geogelmintozlarning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "111. Geogelmintozlarning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "112": {
+  "asl": "Biogelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Biogelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "112. Biogelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "113": {
+  "asl": "Kontaktli gelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Kontaktli gelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "113. Kontaktli gelmintozlar etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "114": {
+  "asl": "Enterobiozning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Enterobiozning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "114. Enterobiozning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "115": {
+  "asl": "Askaridozning oldini olish chora-tadbirlar rejasini tuzing.",
+  "yangi": "Askaridozning oldini olish chora-tadbirlar rejasini tuzing.",
+  "sarlavha": "115. Askaridozning oldini olish chora-tadbirlar rejasini tuzing."
+ },
+ "116": {
+  "asl": "Tifo va paratif kasalliklarining etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Tifo va paratif kasalliklarining etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "116. Tifo va paratif kasalliklarining etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "117": {
+  "asl": "Shigellozning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Shigellyozning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "117. Shigellyozning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "118": {
+  "asl": "Salmonellyozning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Salmonellyozning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "118. Salmonellyozning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "119": {
+  "asl": "Ichak yersiniozining etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Ichak yersiniozining etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "119. Ichak yersiniozining etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "120": {
+  "asl": "Poliomielitning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Poliomielitning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "120. Poliomielitning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "121": {
+  "asl": "Virusli gepatitlarning tasnifi",
+  "yangi": "Virusli gepatitlarning tasnifi",
+  "sarlavha": "121. Virusli gepatitlarning tasnifi"
+ },
+ "122": {
+  "asl": "Virusli gepatit A ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Virusli gepatit A ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "122. Virusli gepatit A ning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "123": {
+  "asl": "Virusli gepatit E ning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Virusli gepatit E ning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "123. Virusli gepatit E ning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "124": {
+  "asl": "Virusli gepatit B ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Virusli gepatit B ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "124. Virusli gepatit B ning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "125": {
+  "asl": "Virusli gepatit C ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Virusli gepatit C ning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "125. Virusli gepatit C ning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "126": {
+  "asl": "Grippning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Grippning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "126. Grippning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "127": {
+  "asl": "Gripp virusining serologik turlari va ularning epidemik ahamiyati.",
+  "yangi": "Gripp virusining serologik turlari va ularning epidemik ahamiyati.",
+  "sarlavha": "127. Gripp virusining serologik turlari va ularning epidemik ahamiyati."
+ },
+ "128": {
+  "asl": "O'tkir respiratorli infektsiyalarning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "O'tkir respiratorli infeksiyalarning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "128. O'tkir respiratorli infeksiyalarning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "129": {
+  "asl": "Difteriya etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Difteriya etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "129. Difteriya etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "130": {
+  "asl": "Ko'k yo'talning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Ko'k yo'talning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "130. Ko'k yo'talning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "131": {
+  "asl": "Qizamiqning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "yangi": "Qizamiqning etiologiyasi, epidemiologiyasi va profilaktikasi",
+  "sarlavha": "131. Qizamiqning etiologiyasi, epidemiologiyasi va profilaktikasi"
+ },
+ "132": {
+  "asl": "Meningokokk infeksiyasining etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Meningokokk infeksiyasining etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "132. Meningokokk infeksiyasining etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "133": {
+  "asl": "Parotitning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Parotitning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "133. Parotitning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "134": {
+  "asl": "Qizilchaning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Qizilchaning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "134. Qizilchaning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "135": {
+  "asl": "Vaboning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Vaboning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "135. Vaboning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "136": {
+  "asl": "Gemorragik isitmaning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "yangi": "Gemorragik isitmaning etiologiyasi, epidemiologiyasi va profilaktikasi.",
+  "sarlavha": "136. Gemorragik isitmaning etiologiyasi, epidemiologiyasi va profilaktikasi."
+ },
+ "137": {
+  "asl": "Zararkunandalarga qarshi kurash turlari va usullari.",
+  "yangi": "Zararkunandalarga qarshi kurash turlari va usullari.",
+  "sarlavha": "137. Zararkunandalarga qarshi kurash turlari va usullari."
+ },
+ "138": {
+  "asl": "Dezinfektsiya kameralari, kameralar turlari. Qurilmaning va ish tartibi.",
+  "yangi": "Dezinfeksiya kameralari, kameralar turlari. Qurilmaning va ish tartibi.",
+  "sarlavha": "138. Dezinfeksiya kameralari, kameralar turlari. Qurilmaning va ish tartibi."
+ },
+ "139": {
+  "asl": "Sterilizatsiya tushunchasi va uning usullari.",
+  "yangi": "Sterilizatsiya tushunchasi va uning usullari.",
+  "sarlavha": "139. Sterilizatsiya tushunchasi va uning usullari."
+ },
+ "140": {
+  "asl": "Kimyoviy dezinfektsiyalash vositalari, ularning xususiyatlari, usullari va foydalanish shartlari. Dezinfektsiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish.",
+  "yangi": "Kimyoviy dezinfeksiyalash vositalari, ularning xususiyatlari, usullari va foydalanish shartlari. Dezinfeksiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish.",
+  "sarlavha": "140. Kimyoviy dezinfeksiyalash vositalari, ularning xususiyatlari, usullari va foydalanish shartlari. Dezinfeksiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish."
+ },
+ "141": {
+  "asl": "Dezinfektsiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish.",
+  "yangi": "Dezinfeksiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish.",
+  "sarlavha": "141. Dezinfeksiyalash uskunalari. Dezinfeksiya sifatini nazorat qilish."
+ },
+ "142": {
+  "asl": "Infektsiya manbalariga qarshi olib boriladigan asosiy epidemiologik chora-tadbirlar.",
+  "yangi": "Infeksiya manbalariga qarshi olib boriladigan asosiy epidemiologik chora-tadbirlar.",
+  "sarlavha": "142. Infeksiya manbalariga qarshi olib boriladigan asosiy epidemiologik chora-tadbirlar."
+ },
+ "143": {
+  "asl": "Infektsiya manbalariga nisbatan olib boriladigan asosiy profilaktika choralari.",
+  "yangi": "Infeksiya manbalariga nisbatan olib boriladigan asosiy profilaktika choralari.",
+  "sarlavha": "143. Infeksiya manbalariga nisbatan olib boriladigan asosiy profilaktika choralari."
+ },
+ "144": {
+  "asl": "Yuqish mexanizmiga nisbatan olib boriladigan asosiy epidemiologiyaga qarshi chora-tadbirlar.",
+  "yangi": "Yuqish mexanizmiga nisbatan olib boriladigan asosiy epidemiologiyaga qarshi chora-tadbirlar.",
+  "sarlavha": "144. Yuqish mexanizmiga nisbatan olib boriladigan asosiy epidemiologiyaga qarshi chora-tadbirlar."
+ },
+ "145": {
+  "asl": "Transmissiya mexanizmiga nisbatan olib boriladigan asosiy profilaktika choralari.",
+  "yangi": "Transmissiya mexanizmiga nisbatan olib boriladigan asosiy profilaktika choralari.",
+  "sarlavha": "145. Transmissiya mexanizmiga nisbatan olib boriladigan asosiy profilaktika choralari."
+ },
+ "146": {
+  "asl": "Epidemiyaga qarshi asosiy chora-tadbirlar",
+  "yangi": "Epidemiyaga qarshi asosiy chora-tadbirlar",
+  "sarlavha": "146. Epidemiyaga qarshi asosiy chora-tadbirlar"
+ },
+ "147": {
+  "asl": "Kollektiv qabul qilish bilan bog'liq holda amalga oshiriladigan faoliyat",
+  "yangi": "Kollektiv qabul qilish bilan bog'liq holda amalga oshiriladigan faoliyat",
+  "sarlavha": "147. Kollektiv qabul qilish bilan bog'liq holda amalga oshiriladigan faoliyat"
+ },
+ "148": {
+  "asl": "Sanitariya va veterinariya tadbirlari.",
+  "yangi": "Sanitariya va veterinariya tadbirlari.",
+  "sarlavha": "148. Sanitariya va veterinariya tadbirlari."
+ },
+ "149": {
+  "asl": "Dezinseksiya va deratizatsiya. Ularning usullari (mexanik, kimyoviy, biologik, fizik)",
+  "yangi": "Dezinseksiya va deratizatsiya. Ularning usullari (mexanik, kimyoviy, biologik, fizik)",
+  "sarlavha": "149. Dezinseksiya va deratizatsiya. Ularning usullari (mexanik, kimyoviy, biologik, fizik)"
+ }
+}
