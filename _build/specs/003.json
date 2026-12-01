@@ -87,6 +87,20 @@
    ]
   },
   {
+   "heading": "Xavfsizlik uchun mas'uliyat va o'qitish",
+   "content": [
+    "Pestitsid qo'llashga ruxsat beruvchi tashkilot ishlovning tegishli nazorat ostida o'tishini ta'minlashi shart. Ishlovchilar sog'lig'i uchun yakuniy javobgarlik shifokorda, kundalik xavfsiz texnika uchun javobgarlik esa vakolatli dala xodimida bo'ladi. Guruh rahbari va ishchilar dozalash bo'yicha ko'rsatma oladi, shunda har bir ishlov to'g'ri miqdorda o'tadi. Bu javobgarlik taqsimotini aniqlashtiradi [4].",
+    "Zaharli vosita ishlatilguncha xodimlar o'qitiladi, himoya kiyimida mashq qiladi va ishning xavfini biladi. Mutaxassislar zaharlanish belgilarini tanishi, ishchilar esa dastlabki yordamni bilishi kerak. Zaharlanish alomatlari haqida xabar berish yo'li ochiq qoldiriladi, tibbiy kuzatuv esa doimiy yuritiladi, bunda har bir xodimning vazifasi oldindan aniq bo'ladi. Shunday qilib xavfsizlik tizimli yuritiladi [4]."
+   ]
+  },
+  {
+   "heading": "Davolash muassasasida ixtisoslashgan mutaxassis",
+   "content": [
+    "Davolash muassasasida zararkunandalarga qarshi tadbirlarni vakolatli mutaxassis o'tkazadi, u muassasa ehtiyojiga mos reja tuzadi va ruxsat etilgan kimyoviy yoki jismoniy usullardan foydalanadi. Reja oshxona, kir yuvish xonasi, sterilizatsiya bo'limi, operatsiya xonalari va yuk tushiriladigan joylarga alohida e'tibor qaratadi, chunki hasharotlar aynan shu yerlarda to'planadi. Shu tariqa ishlov muassasa ehtiyojiga moslanadi [5].",
+    "Mehnat gigienasi mutaxassisi bemor va xodimlarda pestitsidga nojo'ya reaksiya xavfini baholab, muqobil usullarni taklif qiladi. Laboratoriyada fiksatsiyalangan balg'am surtmalari kechasi yopiq idishda saqlanadi, chunki tarakanlar ularni yeydi. Shu tariqa mas'uliyat tashkilot, muassasa rahbariyati va laboratoriya xodimlari o'rtasida aniq taqsimlanadi. Shu bois xodimlar o'z vazifasini bilib, ishni xavfsiz bajaradi va nazorat qilish ham osonlashadi [5]."
+   ]
+  },
+  {
    "heading": "Xulosa",
    "content": [
     "Zararkunandalarga qarshi kurashni tashkil etish va nazorat qilish sanitariya-epidemiologik xizmatning dezinfeksiya bo'limlari zimmasida, ishlovni esa sanitariya talablariga javob beruvchi dezinfeksiya xizmati tashkilotlari va davolash muassasalarida ixtisoslashgan tashkilotlar bajaradi. Xodimlar tibbiy ko'rik, instruktaj va himoya vositalari bilan ta'minlanadi, natija esa qayd etilib baholanadi [1, 2, 3]."
@@ -96,6 +110,8 @@
  "references": [
   "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
   "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
-  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 23-dekabrdagi 79-son buyrug'iga 17 va 17-a ilovalar. Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalarining hamda tuman (shahar) bo'limlarining dezinfeksiya bo'limlari to'g'risida namunaviy nizom. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 310."
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 23-dekabrdagi 79-son buyrug'iga 17 va 17-a ilovalar. Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalarining hamda tuman (shahar) bo'limlarining dezinfeksiya bo'limlari to'g'risida namunaviy nizom. Toshkent, 2023. xayrullokomilov.uz/kutubxona, material ID 310.",
+  "World Health Organization. Pesticides and their application for the control of vectors and pests of public health importance, 6th ed. (WHO/CDS/NTD/WHOPES/GCDPP/2006.1). Geneva: World Health Organization, 2006. URL: https://www.who.int/publications/i/item/WHO-CDS-NTD-WHOPES-GCDPP-2006.1",
+  "Centers for Disease Control and Prevention, HICPAC. Guidelines for Environmental Infection Control in Health-Care Facilities (2003, so'nggi yangilanish: iyul 2019). Atlanta: Centers for Disease Control and Prevention, 2019. URL: https://stacks.cdc.gov/view/cdc/134940"
  ]
 }

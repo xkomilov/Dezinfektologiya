@@ -1,0 +1,105 @@
+{
+ "number": 40,
+ "title": "40. Nafas yo'llari infeksiyalarini havo-tomchi yo'li orqali yuqish mexanizmida dezinfeksiya tadbirlarining asosiy yo'nalishlarini sanab o'ting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo-tomchi mexanizmida qo'zg'atuvchi yo'talish, aksirish va gapirish paytida chiqadigan mayda tomchilar orqali havoga tarqaladi va nafas yo'llari bilan qabul qilinadi. Tomchilar qisman yuzalarga, kiyim-kechak va idishlarga cho'kadi. Shu sababli dezinfeksiya havoni, ajralmalarni va ifloslangan buyumlarni zararsizlantirishga qaratiladi. Bunday yo'l bilan yuqadigan infeksiyalar yopiq va gavjum joylarda tez tarqaladi [1, 2].",
+    "Ushbu mavzuda dezinfeksiya tadbirlarining asosiy yo'nalishlari ketma-ket ko'rib chiqiladi: bemorni ajratish, niqob va himoya, havoni zararsizlantirish, shamollatish, nam tozalash, balg'am va ajralmalar, kir va idish-tovoq, yakuniy dezinfeksiya, sil muassasalari va xalqaro yondashuv. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan. Bayon amaldagi sanitariya qoidalariga tayanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Yo'nalishlarning umumiy ro'yxati",
+   "content": [
+    "Nafas yo'llari infeksiyalarida dezinfeksiyaning asosiy yo'nalishlari: bemorni ajratish va izolyatsiya qilish; xodimlar uchun niqob va himoya vositalari; havoni ultrabinafsha nurlari bilan zararsizlantirish; xonalarni shamollatish; yuzalarni nam usulda dezinfeksiya qilish; balg'amni zararsizlantirish; kir, to'shak anjomlari va idish-tovoqni ishlash. Bu yo'nalishlar bir-birini to'ldiradi va birgalikda qo'llanganda yuqori samara beradi [1, 2].",
+    "Ularga kamerali dezinfeksiya, tozalash asbob-anjomlarini ishlash, transport va yakuniy dezinfeksiya, shuningdek sil muassasalarida qo'shimcha havo tozalash tadbirlari qo'shiladi. Har bir yo'nalish kasallik turiga, bemor yotgan joyga va muassasa profiliga qarab belgilangan rejimlar bilan amalga oshiriladi. Shu bois dezinfeksiya rejalashtirilganda har bir yo'nalish alohida baholanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Bemorni ajratish va izolyatsiya",
+   "content": [
+    "Shoshilinch operatsiyaga yotqizilgan bemorda havo-tomchi infeksiyasi, masalan gripp yoki boshqa respirator infeksiya bo'lsa, ajratish tizimi qo'llanadi: yuqish yo'llarini hisobga olgan holda alohida palata ajratiladi va u bemor yotgan vaqtda izolyator vazifasini bajaradi. Xodim shaxsiy himoya vositalarida ishlaydi. Bu tartib boshqa bemorlarga infeksiya o'tish xavfini kamaytiradi [1].",
+    "Infeksion shifoxonalarda yuqish yo'llari har xil bo'lgan bemorlar o'zaro ajratiladi, har bir bo'lim boshqasidan qat'iy izolyatsiya qilinadi. Umumiy xizmat ko'rsatuvchi xodim bo'lsa, u avval transmissiv, so'ng ichak, keyin virusli gepatit bemorlarini, eng oxirida nafas yo'llari infeksiyalarini ko'radi. Shu tarzda bo'limlar o'rtasida o'zaro yuqish ehtimoli minimal bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Niqob va himoya vositalari",
+   "content": [
+    "Nafas yo'llari infeksiyali bemorlar palatasiga kirganda, shuningdek gripp va boshqa respirator infeksiyalar bo'yicha noqulay davrda barcha palatalarda xodim burun va og'izni to'liq yopadigan to'rt qavatli niqob taqadi. Niqob har 4 soatda almashtiriladi. Bir niqobda 4 soatdan ortiq ishlashga yo'l qo'yilmaydi. Niqobning to'g'ri taqilishi va muddatida almashtirilishi muhim ahamiyatga ega [1].",
+    "Ishlatilgan niqoblar maxsus belgilangan qopqoqli idishga yig'iladi, bo'limda navbatchi hamshira tomonidan yuviladi va toza niqoblar yopiq belgilangan idishlarda saqlanadi. Har bir xodim uchun bo'limda ikki kunlik niqob zaxirasi bo'ladi. Niqob, xalat va qalpoqchalarning o'z vaqtida almashtirilishi uchun buyruq bilan tayinlangan katta hamshira javob beradi [1]."
+   ]
+  },
+  {
+   "heading": "Havoni ultrabinafsha nurlari bilan zararsizlantirish",
+   "content": [
+    "Sil bilan kasallanish xavfi yuqori bo'lgan xonalar odamlar mavjud bo'lganda ham havoni zararsizlantirish uchun xonaning yuqori qismida ishlovchi ekranlangan ultrabinafsha bakteritsid nurlatgichlari bilan jihozlanadi. Hisob-kitob 20 kvadrat metr maydonga nominal quvvati 30 vatt bo'lgan bitta nurlatgich bo'yicha olinadi. Bunday sxema xodimlar va bemorlar uchun havoni bevosita tozalaydi [2].",
+    "Nurlatgichlarni o'rnatish va xizmat ko'rsatishni malakali xodim bajaradi, yuqori (shift ostidagi) va pastki (yashash) zonalarda nurlanish darajasi UV-C radiometr va 254 nm datchik yordamida o'lchanadi. Operatsiya xonalarida havo kvarslash joriy yoki umumiy tozalash yoxud yakuniy dezinfeksiyadan keyin va operatsiyadan oldin o'tkaziladi. Shu tadbir nurlatgichning haqiqiy samarasini tasdiqlaydi [2]."
+   ]
+  },
+  {
+   "heading": "Shamollatish",
+   "content": [
+    "Joriy tozalash boshlanishidan oldin xonalar 20 daqiqa shamollatiladi, har bir tozalashdan keyin bakteritsid lampa yoqiladi. Umumiy tozalashda xona kamida 20 daqiqa shamollatiladi, barcha yuzalar yuvuvchi-dezinfeksiyalovchi eritma bilan artiladi, so'ng toza suvli lattada artilib, 30 daqiqa kvarslanadi. Shamollatish xona havosidagi qo'zg'atuvchilar konsentratsiyasini kamaytiradi [1].",
+    "Sil muassasalarida yuqumli bemorlar uchun mo'ljallangan boks va yarim bokslarda kirish-chiqish yoki tabiiy shamollatish bo'lishi shart. Bemor palatalarida manfiy bosim, xodimlar xonalarida musbat bosim saqlanadi, palataga havo oqimi soatiga kamida 6 marta almashinuv yoki bir kattaga 80 kub metr bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Yuzalarni nam usulda dezinfeksiya qilish",
+   "content": [
+    "Difteriya, skarlatina, meningokokk infeksiyasi, gripp va o'tkir respirator virusli infeksiyalarda guruh xonalari, palatalar, yo'laklar, jihozlar va eshik tutqichlari kuniga kamida ikki marta yuvish vositalari va xlor saqlovchi vositalarning 0,5 foizli eritmasi bilan tozalanadi. Ishchi eritmalar tindirilgan 5 foizli ona eritmadan tayyorlanadi. Bunday tozalash qo'zg'atuvchi cho'kkan yuzalarni zararsizlantiradi [1].",
+    "Dezinfeksiyalovchi eritma sarfi 1 m2 yuzaga 100 ml. Infeksion, sil va teri-tanosil stasionarlarida joriy tozalash kuniga uch marta, shu jumladan bir marta dezinfeksiya vositalari bilan o'tkaziladi. Tozalash asbob-anjomlari alohida belgilanadi va 1 foizli xlorli eritmada 1 soat saqlanib dezinfeksiya qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Balg'am va ajralmalarni zararsizlantirish",
+   "content": [
+    "Bemorning balg'ami quruq xlorli ohak yoki kalsiy gipoxlorid bilan 1:5 nisbatda aralashtirilib, 1 soat saqlanadi. Oziq-ovqat qoldiqlari ham xlor saqlovchi preparatlar bilan 1:5 nisbatda zararsizlantiriladi. Tuvaklar 1 foizli xlor saqlovchi eritmada 1 soat ivitiladi. Bu tadbirlar qo'zg'atuvchining tashqi muhitga tushishini cheklaydi. Balg'am qo'zg'atuvchining asosiy manbalaridan biri hisoblanadi [1].",
+    "Sil muassasalarida balg'am yig'iladigan kabina odamlar to'plangan joydan kamida 20 metr uzoqlikda, tibbiyot xodimi bevosita kuzata oladigan, imkon qadar tabiiy shamollatiladigan joyda tashkil etiladi. Bo'limda balg'am yig'ish xonasi palatalardan va shifokor xonasidan uzoq, ajratilgan joyda joylashadi. Bunday joylashuv boshqa bemor va xodimlarning infeksiya olish xavfini kamaytiradi [2]."
+   ]
+  },
+  {
+   "heading": "Kir, to'shak anjomlari va idish-tovoq",
+   "content": [
+    "Bemorning choyshab, ichki kiyim va sochiqlari, shuningdek parvarish qiluvchilarning xalat va sochiqlari 2 foizli sovunli-soda eritmasida 15 daqiqa qaynatiladi yoki xlor saqlovchi vositaning 1 foizli eritmasida ivitiladi. Choy va ovqat idishlari, o'yinchoqlar oziq-ovqat qoldig'idan tozalanib, 2 foizli sovunli-soda eritmasida 15 daqiqa qaynatiladi [1].",
+    "Ko'rpa, matras, yostiq va ustki kiyim dezinfeksiya kamerasida zararsizlantiriladi; ichak va tomchi infeksiyalarida kamerada 80-90 daraja haroratda 10-20 daqiqa ishlanadi, silda esa 30 daqiqa. Bemorning narsalari qizamiq, parotit, suvchechak, ko'k yo'tal va gripp kabi kasalliklarda yuqish omili bo'lmagani uchun kameradan o'tkazilmay berilishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yakuniy dezinfeksiya",
+   "content": [
+    "Difteriya va boshqa infeksiya o'choqlarida bemor evakuatsiya qilingandan, vafot etganidan yoki boshqa bo'limga ko'chirilganidan keyin yakuniy dezinfeksiya o'tkaziladi. U bemor yotqizilgan paytdan 24 soat ichida, kamida 95 foiz qamrov bilan bajariladi. Dezinfeksiya sifati surtmalar, ekspress-test va eritma tahlillari bo'yicha 5 foiz chegarasi bilan baholanadi [3].",
+    "Silda yakuniy dezinfeksiya uchun bitta o'choqqa 3 foizli natriy gipoxlorid yoki septodez eritmasidan 1 litr yoki 600 g kalsiy gipoxlorid sarflanadi. Sil, difteriya va boshqa kasalliklarda kamerali dezinfeksiya, shu jumladan kiyim, to'shak anjomlari, kitob, gilam, yumshoq o'yinchoq uchun, o'tkaziladi. Dezinfeksiyadan keyin xona shamollatilib, nam tozalanadi [3]."
+   ]
+  },
+  {
+   "heading": "Sil muassasalarida qo'shimcha talablar",
+   "content": [
+    "Sil bo'limlarida nam tozalash kuniga kamida ikki marta, shundan bir marta dezinfeksiya vositasi bilan, umumiy tozalash haftada bir marta o'tkaziladi. Havo xonaning yuqori qismida doimiy ultrabinafsha nurlari bilan zararsizlantiriladi, nurlatgich bo'lmasa, kvarslash har kuni ish boshlanishidan oldin va smena oxirida o'tkaziladi. Bu usullar bir-biri bilan birgalikda ishlatiladi [2].",
+    "Sil bemorlarining narsalari uchun dezinfeksiya kamera blokiga ehtiyoj bor, uning tarkibi va maydoni ishlov beriladigan to'shak anjomlari soniga bog'liq. Bunday blok bo'lmasa, to'shak anjomlari boshqa dezinfeksiya bo'limlarida yoki hududiy markazlarda dezinfeksiya qilinadi. Shu sababli kamerali ishlov sil bo'limlarida alohida o'rin tutadi. Bu choralar o'tkazilmasa, ifloslangan to'shak anjomlari ikkilamchi manba bo'lib qoladi [2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro amaliyotda ma'lum yoki gumon qilingan infeksiyali, qo'shimcha nazorat choralarini talab qiluvchi bemorlar uchun yuqish yo'liga asoslangan ehtiyot choralari qo'llanadi. Havo orqali yuqishda xonalar maxsus yoki tabiiy shamollatish bilan loyihalanadi, bu tavsiya mayda tomchilar yoki tomchi yadrolari orqali yuqadigan kasalliklarga taalluqli [4, 6].",
+    "Gumon qilingan yoki tasdiqlangan sil bemori mavjud bo'lsa, u havo orqali yuqishdan himoyalangan xonaga yoki eshigi yopiq alohida xonaga joylashtiriladi va kutish xonasiga qo'yilmaydi. Epidemik va pandemik xavfli o'tkir respirator infeksiyalar bo'yicha xalqaro yo'l-yo'riq 2009 yildagi pandemiya tajribasi asosida yangilangan [5, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo-tomchi infeksiyalarida dezinfeksiya bemorni ajratish, niqob taqish, havoni ultrabinafsha nurlari bilan zararsizlantirish va shamollatish, yuzalarni kuniga kamida ikki marta 0,5 foizli xlorli eritma bilan nam tozalash, balg'am, kir va idish-tovoqni zararsizlantirish hamda yakuniy dezinfeksiyadan iborat. Yakuniy dezinfeksiya 24 soat ichida, kamida 95 foiz qamrov bilan o'tkaziladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "СанПиН № 0314-14. Санитарные нормы и правила по организации противотуберкулезных лечебных учреждений. Ташкент, 2014 (28.08.2014). xayrullokomilov.uz/kutubxona, material ID 717.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "World Health Organization. Natural ventilation for infection control in health-care settings. Geneva: WHO, 2009. https://www.who.int/publications/i/item/9789241547857",
+  "World Health Organization. Infection prevention and control of epidemic- and pandemic-prone acute respiratory infections in health care. Geneva: WHO, 2014. https://www.who.int/publications/i/item/infection-prevention-and-control-of-epidemic-and-pandemic-prone-acute-respiratory-infections-in-health-care",
+  "Siegel J.D. va boshq., HICPAC. 2007 Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings. Atlanta: CDC, 2007. https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+  "Centers for Disease Control and Prevention. Guidelines for Preventing the Transmission of Mycobacterium tuberculosis in Health-Care Settings, 2005. MMWR 2005;54(RR-17). Atlanta: CDC, 2005. https://www.cdc.gov/mmwr/pdf/rr/rr5417.pdf"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "number": 22,
+ "title": "22. Mahalliy ishlab chiqarishning bug' havo dezinfeksiya kameralarining harorat rejimlarini nazorat qilish uchun termal sensorlar (termojuftlar) dan foydalanishni qanday me'yoriy hujjatlar tartibga soladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bug'-havo dezinfeksiya kameralari kiyim, ko'rpa-to'shak va boshqa yumshoq buyumlarni yuqori harorat ta'sirida zararsizlantirish uchun ishlatiladi. Kamera ichidagi harorat va ushlab turish vaqti dezinfeksiya natijasini belgilaydi, shuning uchun haroratni o'lchash vositalari ishonchli bo'lishi zarur. Mahalliy ishlab chiqarilgan kameralar uchun bu masala alohida ahamiyatga ega [1, 3].",
+    "Ushbu mavzuda kamerali dezinfeksiyaning sanitariya qoidalaridagi usullari, harorat va vaqt rejimlari, parametrlarni nazorat qilish vositalari, metrologik tekshiruv va kimyoviy indikatorlar ko'rib chiqiladi. Shuningdek, termojuftlardan foydalanishni to'g'ridan-to'g'ri tartibga soluvchi qoidaning mavjudligi masalasi yoritiladi, kamera sifatini baholash mezonlari va xalqaro amaliyot bayon etiladi [1, 3, 4, 5, 6]."
+   ]
+  },
+  {
+   "heading": "Kamerali dezinfeksiyaning vazifasi",
+   "content": [
+    "Kamerali dezinfeksiya o'ta xavfli yuqumli kasalliklarda, shuningdek sil, difteriya, virusli gepatit, qichima va zamburug'li kasalliklarda qo'llanadi. U bakteriyalar, viruslar, zamburug'lar, parazit hasharotlar, gelmintlar, ularning tuxumlari va sporalarini yo'q qilishga qaratiladi. Kamerada kiyim, ko'rpa-to'shak, matras, yostiq, gilam, kitob va yumshoq o'yinchoqlar ishlanadi, o'lat va kuydirgida to'shak anjomlari kameraga yuboriladi [1].",
+    "Katta hajmli, polga mahkamlangan buyumlar uchun katta gabaritli statsionar kameralar, epidemik o'choqlarda esa avtotirkamalarga o'rnatilgan ko'chma kameralar ishlatiladi. Buyumlar kameraga joylanishidan oldin tarkibiy materialiga qarab bug'li, issiq havoli, bug'-formalinli va gazli usullarga mos ravishda saralanadi. Bunday saralash har bir buyum uchun mos rejimni tanlash imkonini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Kamerali usullar va harorat oralig'i",
+   "content": [
+    "Kamerali dezinfeksiya to'rt usulda o'tkaziladi. Bug'li usulda kiyim, ko'rpa-to'shak va jihozlar harorati 100-110 °C bo'lgan issiq bug' bilan ishlanadi. Issiq havoli usulda yuqori haroratga chidamli buyumlar 80 dan 180 °C gacha qizdirilgan quruq havo bilan zararsizlantiriladi. Usulni tanlash buyumning materialiga va infeksiya turiga bog'liq bo'ladi [1].",
+    "Bug'-formalinli usul poyabzal, rezina, charm, ipak, mo'yna, duxoba, kapron buyumlar, kleyonka, yostiq va to'shaklar uchun bug' va formaldegid bilan bajariladi. Gazli usulda qog'oz va qog'oz mahsulotlari ozon shkafi yoki etilen oksidi kamerasida, etilen oksidi, ozon, uglerod sulfid yoki oltingugurt angidrid bilan ishlanadi. Har bir usul uchun yuklama normasi 5-ilovada beriladi [1]."
+   ]
+  },
+  {
+   "heading": "Bug'-havo usulining rejimi",
+   "content": [
+    "Vabo o'chog'idagi yakuniy dezinfeksiyada sintetik matodan tayyorlangan mahsulotlar bug'-havo usuli bo'yicha kamerada ishlanadi. Paroformalin kameralarida rejim 80-90 °C haroratda 30 daqiqa, bug' kameralarida esa 110 °C haroratda 30 daqiqa davom etadi. Bu qiymatlar kamera ichidagi haroratning shu oraliqda ushlanishini va uning ishonchli o'lchanishini talab qiladi [1].",
+    "Issiq havoli usulda qorin tifi va paratifda oddiy kiyimlar 80-90 °C haroratda 10 daqiqa, ko'rpa-to'shaklar 80-90 °C haroratda 20 daqiqa saqlanadi. Kuydirgi, gazli gangrena va qoqshol uchun harorat 97-98 °C gacha ko'tariladi, ushlab turish vaqti 40 daqiqani tashkil etadi. Infeksiya turi harorat va vaqtni birgalikda o'zgartiradi [1]."
+   ]
+  },
+  {
+   "heading": "Tibbiy buyumlar uchun fizik rejimlar",
+   "content": [
+    "Tibbiy buyumlarni fizik usulda dezinfeksiya qilishda bug' usuli 0,05 MPa bosimda 110 °C haroratda 20 daqiqa, havo usuli 120 °C haroratda 45 daqiqa o'tkaziladi. Harorat uchun yo'l qo'yiladigan og'ish bug' usulida ± 2 °C, havo usulida ± 4 °C bo'lib, vaqt uchun qo'shimcha 5 daqiqa ruxsat etiladi. Bug' usuli dezinfeksiya kameralarida ham bajariladi [3].",
+    "Bu og'ish chegaralari kamera ichidagi haroratni o'lchaydigan asbobning aniqligiga talab qo'yadi. O'lchagich ko'rsatkichi ± 2 °C ichida ishonchli bo'lmasa, rejim bajarilganini tasdiqlab bo'lmaydi. Shu sababli sensor va ko'rsatuvchi qurilma metrologik jihatdan tekshirilgan bo'lishi, natijalar esa ish jurnaliga yozib borilishi kerak. Kimyoviy rejimlar bu talabga kirmaydi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Parametrlarni o'lchash vositalari",
+   "content": [
+    "Sterilizatsiya va dezinfeksiya rejimlarining parametrlari fizik usulda, ya'ni termometr va manovakuummetr kabi nazorat-o'lchov asboblari yordamida, shuningdek kimyoviy indikatorlar bilan nazorat qilinadi. Bug' sterilizatorining manometri muhrlangan bo'lishi, tekshiruv muddati o'tmagan va oynasi butun bo'lishi kerak, aks holda uni ishlatishga ruxsat etilmaydi. Har bir bug' va havo sterilizatori uchun tasdiqlangan shakldagi pasport yuritiladi [3].",
+    "Xalqaro amaliyotda sterilizatorning har bir yuklamasi mexanik parametrlar, ya'ni vaqt, harorat va bosim hamda kimyoviy indikatorlar bilan nazorat qilinadi. Indikatorlar yetarli ishlov bo'lmaganini ko'rsatsa, qayta ishlangan buyumlar ishlatilmaydi. Bu tartib haroratni o'lchaydigan sensorning to'g'ri va ishonchli ishlashiga bevosita tayanadi. Biologik indikatorlar esa sterilizatorning ishlashini kamida haftasiga bir marta tekshiradi [5]."
+   ]
+  },
+  {
+   "heading": "Termojuftlar bo'yicha qoidalar",
+   "content": [
+    "Amaldagi sanitariya qoidalarida haroratni o'lchash asbobi sifatida termometr va manovakuummetr nomlanadi, termojuftlar (termoparalar) esa alohida eslatilmaydi. Shu sababli bug'-havo kameralarida termojuft sensorlarini qo'llashni to'g'ridan-to'g'ri tartibga soluvchi sanitariya qoidasi topilmadi. Kamerali dezinfeksiya jadvallari faqat harorat qiymatlari va ushlab turish vaqtini beradi, sensor turini aniqlamaydi [1, 3].",
+    "Termojuft, simobli yoki raqamli termometrdan qaysi birini tanlash masalasi sanitariya qoidalarida ko'rib chiqilmagan. Qoidalar harorat rejimining kamerada ta'minlanishini, o'lchash asboblarining tekshirilganligini va parametrlarning qayd etilishini talab qiladi. Metrologiya sohasidagi umumiy talablar bo'yicha aniq band tasdiqlanmadi, shu sababli bu jihat alohida o'rganilishi lozim va hisobotda qayd etiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Metrologik tekshiruv",
+   "content": [
+    "Davolash-profilaktika muassasalarida sanitariya-epidemiologik tekshiruv paytida markazlashtirilgan sterilizatsiya bo'limidagi har bir avtoklavning markasi, ishlab chiqarilgan yili hamda oxirgi metrologik va gidravlik tekshiruv sanasi qayd etiladi. Quritish shkaflari uchun ham ishlab chiqarilgan yili va oxirgi metrologik tekshiruv sanasi yoziladi, distillyator markasi ham ko'rsatiladi. Bu ma'lumotlar tekshiruv varaqasiga kiritiladi [4].",
+    "Hajmi va bosimi kichik bug' sterilizatorlari har yili ichki ko'rik va gidravlik sinovdan o'tkaziladi, ularning manometri tekshiruv muddati o'tgan bo'lsa ishlatilmaydi. Dezinfeksiya kamerasining harorat sensori uchun tekshiruv davriyligi sanitariya qoidalarida ko'rsatilmagan, shu sababli bu muddat alohida tasdiqlashni talab qiladi. Sterilizator pasportga ega bo'lishi va uning ishlash jurnali yuritilishi talab etiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy indikatorlar",
+   "content": [
+    "Bug' sterilizatorlarida indikatorlarni har bir sterilizatsiya siklida qo'llash tavsiya etiladi: kamera hajmi 100 litrgacha bo'lsa 5 nuqtaga, 100 dan 750 litrgacha bo'lsa 11 nuqtaga indikator joylashtiriladi. Har bir nuqtada kamida bitta indikator bo'ladi, ularni joylashtirish, olish va natijani baholashni sterilizatsiya o'tkazuvchi xodim bajaradi. Indikatorlar 5 dan 40 °C gacha haroratda saqlanadi [2].",
+    "Tashqi indikatorlar buyumlar qadog'iga, ichki indikatorlar qadoq markaziga yoki sterilizatsiya qilish qiyin joyga qo'yiladi. Natijalar sterilizator ishlash jurnaliga yopishtiriladi. Bunday indikatorlar bug' va havo sterilizatorlari uchun mo'ljallangan, dezinfeksiya kameralari uchun ularni qo'llash tartibi esa alohida yozilmagan, shu sababli bu masala ishlab chiqaruvchi bilan kelishiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Paroformalin kameralari",
+   "content": [
+    "Paroformalin kameralarida sterilizatsiya dezinfeksiya va sterilizatsiyaoldi tozalashdan keyin, faqat zavodda tayyorlangan, tegishli pasportga ega va formaldegid bug'ining konsentratsiyasini boshqaradigan kameralarda ruxsat etiladi. Bunday kameralar maxsus ajratilgan, tegishli ventilyatsiyaga ega xonalarga o'rnatiladi. Pasportsiz yoki qo'lbola tayyorlangan kamera sterilizatsiya uchun ishlatilmaydi, chunki konsentratsiyani boshqarish imkoniyati bo'lmaydi [2].",
+    "Kamerada ishlov berishdan oldin buyumlar tarkibiy materialiga qarab saralanadi, yuklama normalari 5-ilovadagi jadvallarga mos bo'lishi kerak. Dezinfeksiya va sterilizatsiya samarasi buyumlarning joylashish zichligiga bog'liq, shuning uchun yuklama normasidan oshirib yuborish rejim ko'rsatkichlarini va natijani yomonlashtirishi mumkin. Bug'-formalinli rejim uchun yuklama, bosim va formalin miqdori 5-ilovaning 2-jadvalida beriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kamerali dezinfeksiya sifati",
+   "content": [
+    "O'choqli dezinfeksiya yuqumli kasallik o'chog'ida kamida 95 foiz qamrov bilan, bemor shifoxonaga yotqizilgan yoki jamoadan ajratilgan paytdan boshlab 24 soat ichida o'tkazilishi lozim. Kamerali dezinfeksiya ham talab qilingan hajmda, kamida 95 foizni qamrab olgan holda bajariladi. Bu ko'rsatkichlar kamera ishining samaradorligini baholashda asos bo'ladi [1].",
+    "Bajarilgan ishlar F.323/U shaklida qayd etiladi. Sifat patogen bo'lmagan mikroflora, dezinfeksiya vositasining qoldiq miqdori va dezinfeksiyali eritmalarning qoniqarsiz tahlillari soni bo'yicha baholanadi, har bir ko'rsatkich 5 foizdan oshmasligi kerak. Qoniqarsiz natija chiqsa, o'choqli dezinfeksiya qaytadan o'tkaziladi. Vositaning qoldiq miqdori manfiy ekspress test natijasi bilan aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Tibbiy buyumlarni dekontaminatsiya va sterilizatsiyaga qayta ishlash uchun zarur infratuzilma, ishchi jarayonlar va nazorat tartibi xalqaro amaliyotda bir butun tizim sifatida ko'riladi. Bu yondashuv zararsizlantirish uskunasi uchun jarayon parametrlarini kuzatishni asosiy shart deb hisoblaydi, chunki natija faqat parametrlar bajarilganda ishonchli bo'ladi. Bu yondashuv sog'liqni saqlash rahbarlari va xodimlari uchun muhim vosita hisoblanadi [6].",
+    "Har bir yuklama mexanik va kimyoviy ko'rsatkichlar bilan baholanadi, sterilizatorning samaradorligi esa haftasiga kamida bir marta biologik indikator bilan tekshiriladi. Yetarli ishlov bo'lmaganini ko'rsatgan yuklamadagi buyumlar ishlatilmaydi. Bu tamoyil kamera haroratini o'lchash natijalarini qayd etishning ahamiyatini tasdiqlaydi. Bug' sterilizatorlari uchun Geobacillus stearothermophilus sporalari ishlatiladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bug'-havo dezinfeksiya kameralarining harorat rejimi kamera uslubida 80-90 °C va 110 °C, tibbiy buyumlar uchun esa 110 ± 2 °C va 120 ± 4 °C bo'lib, bu qiymatlar o'lchanishi va qayd etilishi shart. Termojuftlarni nomlab tartibga soluvchi qoida topilmadi, o'lchash vositalari esa metrologik tekshiruvdan o'tgan va jurnalga qayd etilgan bo'lishi kerak [1, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanPiN № 0278-09. Davolash-profilaktika muassasalarida dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish sanitariya qoidalari va normativlari. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2024-yil 15-yanvardagi 9-son buyrug'i bilan tasdiqlangan Davolash-profilaktika muassasalarida sanitariya-epidemiologik tekshiruvlar o'tkazish tartibi to'g'risidagi nizom va uning ilovalari. Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 292.",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities. CDC, 2008 (yangilanishlar bilan). https://stacks.cdc.gov/view/cdc/11560",
+  "World Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851"
+ ]
+}

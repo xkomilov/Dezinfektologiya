@@ -87,6 +87,20 @@
    ]
   },
   {
+   "heading": "Kimyoviy bo'lmagan choralar va chidamlilik monitoringi",
+   "content": [
+    "Hasharot va kemiruvchilarga qarshi kurashda kimyoviy bo'lmagan choralar birinchi o'rinda turadi, pestitsid esa zarur bo'lgandagina qo'llanadi. Ishlov nishon turning biologiyasi va xatti-harakatini bilishga tayanadi, kimyoviy usul esa sanitariya tadbirlarining qo'shimchasi hisoblanadi. Shu sababli takroriy ishlov kuzatuv natijasiga bog'lanadi va ortiqcha ishlovdan qochiladi. Shu tariqa ortiqcha ishlov va xarajat kamayadi [3].",
+    "Pestitsidga chidamlilik monitoringi rejalashtirish va baholashning ajralmas qismi bo'lishi kerak. Standart sinov to'plamlari va farqlovchi konsentratsiyalar qo'llanganda turli joylardan olingan ma'lumotlarni solishtirish mumkin bo'ladi. Chidamlilik aniqlansa, vosita almashtiriladi va ishlov samaradorligi qayta baholanadi, shunda keyingi ishlov davriyligi ham aniqlashtiriladi. Shu bois monitoring natijasi ishlov davriyligini qayta ko'rishga asos bo'lib, samarasiz vositani keraksiz takrorlashdan saqlaydi [3]."
+   ]
+  },
+  {
+   "heading": "Davolash muassasalarida hasharotlar xavfi",
+   "content": [
+    "Davolash muassasalarida tarakan, pashsha, chumoli, chivin va sichqon uchraydi, ular iliq, nam va oziq qoldig'i bor joylarda ko'payadi. Tarakan va chumolilar kir yuvish xonasi, markaziy sterilizatsiya bo'limi, lavabo sifonlari va yuk tushiriladigan joylarda ko'p topiladi, chumolilar steril paketlarga ham kirib oladi. Bunday joylar ishlov rejasiga birinchi kiritiladi [4].",
+    "Zamonaviy tartib uchta yo'nalishga tayanadi: oziq manbalari va yashash joylarini yo'qotish, hasharotlarning binoga kirishini to'sish va pestitsidni zarur bo'lganda qo'llash. Ochiladigan derazalarga o'rnatilgan to'rlar soz holatda saqlanadi, asosiy e'tibor esa oshxona, kir yuvish xonasi va operatsiya xonalariga qaratiladi, chunki bu joylarda xavf yuqoriroq. Bu choralar hasharotlar sonini boshidanoq kamaytiradi [4]."
+   ]
+  },
+  {
    "heading": "Xulosa",
    "content": [
     "Profilaktik dezinfeksiya va jamoat binolarida dezinseksiya oyda bir marta, boshqa sanoat obyektlarida dezinseksiya har uch oyda bir marta, chiqindi idishlarida deratizatsiya oyda bir marta o'tkaziladi. Muddatlar mavsumga, entomologik ko'rsatkichlarga va takroriy ishlov mezonlariga qarab aniqlashtiriladi, samaradorlik esa aniq sanaladigan ko'rsatkichlar bilan baholanadi. Bu tartib obyekt xavfsizligini ta'minlaydi [1, 2]."
@@ -95,6 +109,8 @@
  ],
  "references": [
   "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
-  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729."
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "World Health Organization. Pesticides and their application for the control of vectors and pests of public health importance, 6th ed. (WHO/CDS/NTD/WHOPES/GCDPP/2006.1). Geneva: World Health Organization, 2006. URL: https://www.who.int/publications/i/item/WHO-CDS-NTD-WHOPES-GCDPP-2006.1",
+  "Centers for Disease Control and Prevention, HICPAC. Guidelines for Environmental Infection Control in Health-Care Facilities (2003, so'nggi yangilanish: iyul 2019). Atlanta: Centers for Disease Control and Prevention, 2019. URL: https://stacks.cdc.gov/view/cdc/134940"
  ]
 }

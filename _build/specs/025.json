@@ -1,0 +1,103 @@
+{
+ "number": 25,
+ "title": "25. Suv o'chirilgan taqdirda, mutaxassis 30 kvadrat metr maydonga mavjudiga qo'shimcha ravishda 2 ta zaxira avtoklavni o'rnatishni tavsiya qiladi. Binolar maydoni va ularga o'rnatilgan avtoklavlar soniga talablar bormi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Avtoklav markazlashtirilgan sterilizatsiya bo'limining asosiy jihozi bo'lib, jarrohlik asboblari, bog'lov materiallari, kiyim-kechak va rezina buyumlarning sterilligi uning uzluksiz ishlashiga bog'liq. Shu sababli avtoklavlar soni, ular o'rnatiladigan xona maydoni va suv bilan ta'minot sharoiti sanitariya qoidalari bilan alohida tartibga solinadi, bu bemorlar xavfsizligini ta'minlaydi [1, 2, 3].",
+    "Ushbu mavzuda sterilizatsiya bo'limi va markazlari uchun maydon talablari, avtoklav o'rnatiladigan xonaga qo'yiladigan shartlar, avtoklavlar orasidagi masofa, suv uzilgan holatdagi tadbirlar hamda zaxira avtoklavlar masalasi ko'rib chiqiladi. Shuningdek, 30 kvadrat metrli maydon uchun hisob-kitob hamda xalqaro amaliyot bayon etiladi, ularning amaliy ahamiyati ko'rsatiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Bo'lim vazifasi va zonalari",
+   "content": [
+    "Markazlashtirilgan sterilizatsiya bo'limi maxsus uskunalar bilan jihozlangan, ketma-ketlik qoidalariga rioya etilgan xonalar majmuasi bo'lib, jarrohlik asboblari, bog'lov materiallari, ko'p marta ishlatiladigan tibbiy asboblar va rezina buyumlarni sterilizatsiya qiladi va bo'linmalarni steril buyumlar bilan ta'minlaydi. Texnologik jarayon va rejalashtirish sxemasi notoza, toza va steril hududlarga bo'linadi [1, 2].",
+    "Steril hududga sterilizatsiya xonasining steril qismi, steril materiallar ombori va ekspeditsiya kiradi, toza hududga qadoqlash, komplektatsiya va sterilizatorlarga yuklash xonalari kiradi, qolgan barcha xonalar notoza hududga tegishli. Bo'lim kasalxonada operatsiya blokiga qulay joylashtiriladi, chunki steril materialning 60-70 foizi shu blokda ishlatiladi. Zonalar o'rtasidagi o'tish shlyuzlar orqali bajariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Avtoklavning majburiy mavjudligi",
+   "content": [
+    "Bo'limni jihozlashning asosiy shartlaridan biri avtoklav bilan ta'minlashdir. Bug'li sterilizator, ya'ni avtoklav sterilizatsiya qiluvchi agent sifatida yuqori bosim ostidagi suv bug'idan foydalanadi. Bug' usuli bilan jarrohlik asboblari, korroziyaga chidamli metall va shisha buyumlar, jarrohlik kiyim-kechagi, bog'lov va tikuv materiallari, rezina buyumlar sterilizatsiya qilinadi [1, 2, 3].",
+    "Sterilizatsiya markazlarida jihozlar orasida to'siq turdagi, forvakuumli, B sinfiga oid bug'li sterilizator talab etiladi. Shuningdek, markaz tarkibida gaz formaldegidli sterilizator va yuvuvchi-dezinfeksiyalovchi mashina ko'zda tutiladi. Sterilizatorlarning aniq soni ishlov beriladigan asboblar soni va hajmiga bog'liq bo'ladi, shu sababli har bir muassasa uchun alohida hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Muassasa bo'limi uchun maydon normasi",
+   "content": [
+    "Markazlashtirilgan sterilizatsiya bo'limi xonalarining tarkibi va maydoni 15-jadvalda berilgan. Yotoq soni 50 dan ortiq statsionarda sterilizatsiya xonasi uchun bitta avtoklavga 9 kvadrat metr, qatnovi 101 va undan ko'p poliklinikada esa bitta avtoklavga 9 kvadrat metr ajratiladi, ammo xonaning umumiy maydoni 12 kvadrat metrdan kam bo'lmasligi kerak [1, 3].",
+    "Yotoq soni 50 dan kam statsionarda va qatnovi 100 gacha poliklinikada sterilizatsiya xonasi maydoni avtoklav hajmidan kelib chiqadi: 75 litrdan kam hajmli avtoklav uchun kamida 4 kvadrat metr, 75 dan 100 litrgacha bo'lsa kamida 6 kvadrat metr, 100 litrdan ortiq bo'lsa kamida 9 kvadrat metr. [1]."
+   ]
+  },
+  {
+   "heading": "Sterilizatsiya markazlari uchun maydon",
+   "content": [
+    "Alohida sterilizatsiya markazlarida xonalarning tarkibi va tavsiya etilgan maydoni bir kunda sterilizatsiya qilinadigan idishlar soniga qarab uch toifaga bo'linadi: 2000 gacha, 2000-4000 va 4000 dan ortiq. Barcha toifalarda sterilizatsiya xonasi uchun bitta sterilizatorga kamida 15 kvadrat metr, har bir qo'shimcha sterilizator uchun kamida 5 kvadrat metr ajratiladi [2].",
+    "Markazning tarkibi va maydoni zararsizlantirishga tushadigan tibbiy asboblar soniga va hajmiga bog'liq. Toza zonadagi asboblarni yuvish xonasi toifaga qarab kamida 100, 150 yoki 200 kvadrat metr, ekspeditsiya xonasi esa kamida 40, 60 yoki 100 kvadrat metr bo'lishi kerak. Bu qiymatlar muassasa bo'limi uchun emas, mustaqil markaz uchun qo'llanadi [2]."
+   ]
+  },
+  {
+   "heading": "30 kvadrat metr uchun hisob-kitob",
+   "content": [
+    "Agar sterilizatsiya xonasida bitta ishlaydigan avtoklav bo'lsa va unga ikkita zaxira avtoklav qo'shilsa, jami uchta avtoklav bo'ladi. Muassasa bo'limi uchun bitta avtoklavga 9 kvadrat metrdan hisoblanganda ularning maydoni 27 kvadrat metrni tashkil qiladi, bu qiymat 30 kvadrat metrdan oshmaydi va 12 kvadrat metrlik eng kam talabdan katta [1].",
+    "Sterilizatsiya markazi uchun hisob boshqacha: birinchi sterilizatorga 15, qo'shimcha ikkitasiga 5 dan, jami 25 kvadrat metr kerak. Mavjud avtoklavlar soni ikkita bo'lib, ikkitasi qo'shilsa, jami to'rtta bo'ladi: muassasa bo'limi uchun 36, markaz uchun 30 kvadrat metr talab qilinadi. Shu sababli avtoklavlarning dastlabki soni aniqlanishi shart [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zaxira avtoklavlar masalasi",
+   "content": [
+    "Sanitariya qoidalarida zaxira avtoklavlarning majburiy soni to'g'risida aniq talab topilmadi. Maydon va avtoklav soni o'rtasidagi bog'liqlik faqat o'rnatilgan har bir avtoklav uchun ajratiladigan maydon bilan ifodalanadi. Shu sababli zaxira avtoklav qo'yish qarori ishlov hajmi, ishlash rejimi va uzilish xavfiga qarab muassasa tomonidan qabul qilinadi [1, 2].",
+    "Zaxira avtoklav o'rnatilganda ham u sterilizatsiya xonasi maydoni, havo almashinuvi va elektr xavfsizligi bo'yicha bitta ishlaydigan qurilma kabi talablarga bo'ysunadi. Zaxira qurilma ham o'z pasportiga ega bo'lib, ishlash jurnaliga kiritiladi. Avtoklav soni ortganda maydon, avtoklavlar orasidagi masofa va ventilyatsiya talablari qayta tekshiriladi va tasdiqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Avtoklav o'rnatiladigan xona",
+   "content": [
+    "Bug'li sterilizatorlar tabiiy va sun'iy yoritilgan, deraza framugasi yoki fortochkasi hamda kirish-chiqish ventilyatsiyasiga ega xonalarga o'rnatiladi. Xona eshigi tashqariga ochiladi, hatto bitta avtoklav ishlayotganda ham qulflanmaydi va oynali bo'lmaydi. Pol suv o'tkazmaydigan qattiq materialdan, devor va shiplar tozalashga chidamli qilib ishlanadi va yoqimsiz hid hamda zaharli modda chiqarmasligi kerak [2, 3].",
+    "Avtoklavlar o'rnatiladigan xonalar faqat o'z vazifasi uchun ishlatiladi, ularda begona ishlar bajarilmaydi va keraksiz buyumlar saqlanmaydi. Ishlash vaqtida xonaga faqat xizmat ko'rsatuvchi xodimlar va maxsus ruxsat berilgan shaxslar kiradi. Elektr simlari amaldagi qoidalarga muvofiq o'tkaziladi, avtoklav esa pasportga muvofiq erga ulanadi. Tayanch yuza tekis va gorizontal bo'lishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Avtoklavlar orasidagi masofa va xavfsizlik",
+   "content": [
+    "Sterilizatsiya uskunalarini o'rnatishda devordan 0,60 va 0,75 metr masofa saqlanadi, avtoklavlar orasidagi masofa 1,5 metr bo'ladi. Yopiq turdagi rubilnik o'rnatiladi, dielektrik gilamchalar bo'lishi shart. Oqim ketma-ketligi uchun ikki tomonlama, o'tish turidagi sterilizatorlar o'rnatilishi, ular bo'lmasa bir tomonlama sterilizatorlar qo'llanishi ko'zda tutiladi. Bu masofalar xizmat ko'rsatish va xavfsiz ishlash uchun zarur [3].",
+    "Har bir bug'li sterilizator muhrlangan manometr bilan jihozlanadi, manometr tekshiruv muddati o'tgan yoki shishasi singan bo'lsa ishlatilmaydi. Hajmi va bosimi kichik sterilizatorlar o'rnatilgandan keyin hamda har yili ichki ko'rik va gidravlik sinovdan o'tadi. Yer ulagich sifatida suv, isitish va gaz quvurlaridan foydalanish taqiqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv o'chirilgan holatdagi tadbirlar",
+   "content": [
+    "Muassasa rahbarlari sterilizatsiya bo'limini to'xtovsiz suv bilan ta'minlashi shart. Favqulodda holatlar uchun suv sig'imlari o'rnatiladi, ularning hajmi kamida 1000 litr bo'lishi kerak. Elektr energiyasi uzilganda foydalanish uchun generatorlar o'rnatiladi. Bu tadbirlar avtoklavlar sonidan qat'i nazar, bo'limning uzluksiz ishlashini ta'minlashga qaratilgan. Suv sig'imlari favqulodda ehtiyojni hisobga olib tanlanadi [3].",
+    "Sterilizatsiya markazlari markazlashtirilgan suv ta'minoti, kanalizatsiya va issiq suv bilan ta'minlanishi lozim, yangi va qayta qurilayotgan markazlarda issiq suv tizimi buzilganda yoki profilaktik ta'mirlanganda ishlatiladigan zaxira issiq suv ko'zda tutiladi. Demak, suv uzilishi xavfi suv sig'imi va zaxira issiq suv bilan kamaytiriladi, avtoklav sonini ko'paytirish bu tadbirlarning o'rnini bosmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sterilizatorlar ishini nazorat qilish",
+   "content": [
+    "Vakuumli bug'li sterilizatorlarning kameradan havoni to'liq chiqarishi Bovi-Dik test paketlari bilan nazorat qilinadi. Test sterilizatorlar o'rnatilgandan va ta'mirlangandan keyin, ishlatish davomida har hafta, shuningdek jismoniy va kimyoviy nazoratda qoniqarsiz natija yoki bakteriologik tekshiruvda nosteril namuna aniqlanganda o'tkaziladi. Natijani xodim, montaj va ta'mirdan keyingi tekshiruvni xizmat tashkiloti baholaydi [2].",
+    "Test paketi bir marta ishlatiladi, bo'sh kamerada 134 °C haroratda 3,5 daqiqalik siklda sinaladi. Xalqaro amaliyotda har bir yuklama vaqt, harorat, bosim va kimyoviy indikatorlar bilan nazorat qilinadi, biologik indikator esa kamida haftasiga bir marta qo'llanadi. Zaxira avtoklav ham xuddi shunday nazoratdan o'tadi va uning natijalari alohida qayd etiladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Tibbiy buyumlarni dekontaminatsiya va sterilizatsiyaga qayta ishlash uchun zarur infratuzilma va ishchi jarayonlar xalqaro amaliyotda bir tizim sifatida ko'riladi. Issiqqa chidamli kritik buyumlar uchun bug' bilan sterilizatsiya afzal usul hisoblanadi, issiqqa chidamsiz buyumlar uchun esa gaz plazma va suyuq kimyoviy sterilantlar qo'llanadi, ularning samarasi har bir bosqich bajarilishiga bog'liq [4, 5].",
+    "Suyuq kimyoviy sterilantlar sterillikni faqat tozalash oldin o'tkazilgan va konsentratsiya, ta'sir muddati, harorat hamda pH talablariga rioya qilingan holda ta'minlaydi. Shu sababli kimyoviy usul issiqqa chidamsiz buyumlar uchun va belgilangan shartlar bajarilganda qo'llanadi, avtoklav ishlamay qolgan hollarda uni to'liq almashtirmaydi. Rejim har safar nazorat qilinadi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bino maydoni va avtoklavlar soniga talablar mavjud: bo'limda bitta avtoklavga 9 kvadrat metr (xona kamida 12 kvadrat metr), sterilizatsiya markazida birinchi sterilizatorga 15 va har bir qo'shimchasiga 5 kvadrat metr. Zaxira avtoklavlarning majburiy soni topilmadi, suv uzilishi esa kamida 1000 litrli suv sig'imi va zaxira issiq suv bilan hal qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0020-22. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari (Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 21-yanvardagi qarori; kuchga kirgan sana 04.03.2022). Toshkent, 2022. xayrullokomilov.uz/kutubxona, material ID 678.",
+  "SanQvaM № 0365-19. Tibbiy asbob-anjomlar va buyumlarni sterilizatsiya qilish markazlarini loyihalashtirish, qurish va ekspluatatsiya qilish sanitariya qoidalari va me'yorlari (Bosh davlat sanitariya vrachi tomonidan 2019-yil 14-mayda tasdiqlangan). Toshkent, 2019. xayrullokomilov.uz/kutubxona, material ID 760.",
+  "SanPiN № 0278-09. Davolash-profilaktika muassasalarida dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish sanitariya qoidalari va normativlari. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+  "World Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities. CDC, 2008 (yangilanishlar bilan). https://stacks.cdc.gov/view/cdc/11560"
+ ]
+}

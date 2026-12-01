@@ -21,10 +21,12 @@ Dezinfektolog mutaxassis-o'qituvchi. Matn ilmiy maqola ohangida, shaxsiy ovozsiz
 | ID | Hujjat | Holat |
 |---|---|---|
 | 660 | SanQvaN 0090-25. Dezinfeksiya tadbirlarini o'tkazish ... dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanish (SEOJSQ qo'mitasi qarori 05.05.2025 №8, kuchga kirgan 04.09.2025) | kuchda, ENG ASOSIY |
-| 852 | SanPiN 0278-09. Dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish | kutubxonada kuchda deb belgilangan; 0090-25 bilan zid bo'lsa 0090-25 tanlanadi |
+| 852 | SanPiN 0278-09 (2009). Dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish | kutubxonada kuchda deb belgilangan; 0090-25 bilan zid bo'lsa 0090-25 tanlanadi |
 | 853 | SanPiN 0280-09. Epidemik o'choqlarda yakuniy va joriy dezinfeksiya | **0090-25 bilan kuchini yo'qotgan** — me'yor manbai sifatida ISHLATILMAYDI |
 | 2729 | SanPiN 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (10.01.2017) | kuchda |
-| 695 (+692–694) | SanPiN 0292-11. DPM loyihalash, qurish va ekspluatatsiya | kuchda |
+| 695 (+692–694) | SanPiN 0292-11. DPM loyihalash | **0020-22 (ID 678) bilan kuchini yo'qotgan** — ishlatilmaydi |
+| 678 | SanQvaN 0020-22. DPM loyihalash, qurish va ekspluatatsiya (asosiy matn) | kuchda |
+| 743 | SanPiN 0342-17 ning o'zbekcha matni | kuchda |
 | 641 | SanQvaN 0020-22 (o'zgartirish). DPM loyihalash, qurish va ekspluatatsiya | kuchda |
 | 1652 | OST 42-21-2-85. Tibbiy buyumlarni sterilizatsiya va dezinfeksiya qilish | kuchda (kutubxona bo'yicha) |
 | 1655, 1653 | Sterilizatsiyani kimyoviy indikatorlar bilan nazorat qilish | uslubiy |
@@ -35,6 +37,13 @@ Dezinfektolog mutaxassis-o'qituvchi. Matn ilmiy maqola ohangida, shaxsiy ovozsiz
 | 395/528, 484, 337, 462 | Vabo (№25 2012), virusli gepatitlar (№542 2018), O'RI (№31 2023, №242 2014) buyruqlari | |
 | 2338–2340 | Руководство по эпидемиологии инфекционных болезней (darslik, B daraja) | |
 Boshqa mavzular uchun `royxat.tsv` va `qidir` dan foydalaning. Kerak bo'lsa lex.uz va JSST/CDC (WebSearch/WebFetch). DOI faqat tekshirilgan bo'lsa.
+
+## Adabiyotlar soni va xalqaro manbalar (foydalanuvchi qarori, 2026-12-01)
+- Adabiyotlar soni qat'iy emas: mavzuga tegishli, haqiqatda ishlatilgan manbalar qancha bo'lsa, shuncha (odatda 4–8). Mavzuga aloqasiz manba to'ldirish uchun qo'shilmaydi.
+- Har mavzuda milliy hujjatlardan tashqari mos **JSST (WHO) va/yoki CDC** manbalari qo'shiladi (masalan: CDC Guideline for Disinfection and Sterilization in Healthcare Facilities 2008 (yangilanishlar bilan); WHO Decontamination and Reprocessing of Medical Devices for Health-care Facilities 2016; WHO Guidelines on Hand Hygiene in Health Care 2009; WHO/CDC kasallik bo'yicha fact sheet va qo'llanmalar; CDC Pinkbook; WHO Core components for IPC 2016). Nomi, yili va URL WebSearch/WebFetch orqali tekshiriladi; tekshirilmasa qo'shilmaydi.
+- Xalqaro manba milliy me'yorga zid bo'lsa, raqamli me'yor milliy hujjatdan olinadi (SKILL 3.6); xalqaro manba umumiy tamoyil, mexanizm, epidemiologiya uchun ishlatiladi.
+- Sohaviy darsliklar (masalan 2338–2340 «Руководство по эпидемиологии инфекционных болезней») yili faylda yoki ishonchli manbada aniqlansa ishlatiladi.
+- So'z hisobi: sarlavha va adabiyotlar ro'yxati hisobga kirmaydi (tasdiqlangan).
 
 ## Ish tartibi (har bir mavzu)
 1. Kutubxonada qidiring (kirill+lotin), me'yoriy hujjatdagi aniq bandni o'qing.
@@ -51,3 +60,12 @@ Bir xil savol bo'lsa javob matni bir xil; o'xshash bo'lsa savol kontekstiga qara
 
 ## Qaytariladigan hisobot (qisqa)
 Har fayl: raqam, so'z soni, manbalar soni, ishlatilgan sanitariya hujjati, tasdiqlanmagan faktlar soni. check_outputs natijasi.
+
+## Oldingi partiyalardan kelishilgan qarorlar (izchillik uchun)
+- Jurnal shakli: 366/U (2729 dagi «377/U» emas).
+- Steril buyum filtrsiz o'ramda saqlash muddati: 2729 bo'yicha 3 sutka (852 dagi 20 sutka filtrli quti uchun; zid bo'lsa 2729 yangisi).
+- Fenolftalein/azopiram uchun spirt: 2729 bo'yicha 97%.
+- Bronxoskop chayish suvi: 2729 (steril/qaynatilgan/filtrlangan).
+- cdc.gov to'g'ridan-to'g'ri 403 berishi mumkin: tools.cdc.gov yoki stacks.cdc.gov nusxasidan o'qing; faqat o'qilgan matndagi faktni yozing.
+- Yuqumli kasallik mavzularida (41–149) kasallik bo'yicha amaldagi SSV buyruqlari va SanQvaN ni avval kutubxonadan qidiring (qidir-sayt + bitta): vabo №25 2012 (395/528), gepatitlar №542 2018 (484), O'RI/gripp №31 2023, №242 2014, №224 2023, №236 2023, OITS, sil, bezgak, parazitar kasalliklar, OXYuK. Kasallik bo'yicha JSST fact sheet va CDC sahifalari qo'shiladi.
+- Takror mazmun: bir kasallik ikki mavzuda (masalan «...yuqish mexanizmi bo'yicha epidemik qarshi chora tadbirlar» va «...etiologiyasi, epidemiologiyasi va profilaktikasi») uchrasa, raqamlar (inkubatsiya, kuzatuv muddati, dispanser muddati) bir xil bo'lishi kerak: oldin yozilgan specs/NNN.json ni tekshiring.

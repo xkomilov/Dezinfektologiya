@@ -87,6 +87,20 @@
    ]
   },
   {
+   "heading": "Xavf toifalari bo'yicha rejim tanlash",
+   "content": [
+    "Rejim tanlashning asosiy mezoni buyumning infeksiya yuqtirish xavfidir. Steril to'qimaga kiradigan yuqori xavfli buyumlar sterilizatsiya qilinadi, shilliq qavat va shikastlangan teriga tegadigan o'rta xavfli buyumlar yuqori darajali dezinfeksiyadan o'tadi, butun teriga tegadigan past xavfli buyumlar esa tozalash va past darajali dezinfeksiya bilan cheklanadi. Past xavfli buyumlarning ko'pi ishlatilgan joyida tozalanadi [3, 4].",
+    "Dezinfeksiya vaqtini eng chidamli mikroorganizm guruhi belgilaydi. Bakteriya sporalari kimyoviy vositalarga eng chidamli, mikobakteriyalarda esa mumsimon hujayra devori vositaning kirishiga to'sqinlik qiladi. Shu sababli rejim shu guruhlarga nisbatan tanlanganda, sezgirroq mikroorganizmlar ham yo'qoladi va ishlov ishonchli bo'ladi, rejim esa muassasa turiga mos qoladi. Shu bois mikobakteriyalarga faol vosita sil muassasalarida alohida ahamiyatli [3]."
+   ]
+  },
+  {
+   "heading": "Yuzalar uchun rejim xususiyatlari",
+   "content": [
+    "Yuzalar bemor terisi bilan bevosita tegmagani uchun past xavfli hisoblanadi. Uy-ro'zg'or yuzalari va tibbiy jihoz yuzalari uchun vositalar guruhi o'xshash bo'lishi mumkin, ammo ishlov chastotasi farqlanadi. Qon bilan ifloslangan yuzalarda tuberkulotsid faollikka ega vosita yoki gipoxlorit eritmasi qo'llanadi, shunda qon orqali yuqadigan infeksiyalar xavfi kamayadi [3].",
+    "Paqirdagi suv va dezinfektant aralashmasi muntazam almashtirilmasa, artish ifloslikni butun muassasaga tarqatishi mumkin, masalan, aralashma har uch-to'rt xonadan keyin yangilanadi. Lattalar tez-tez, masalan, har kuni yuviladi. Bir martalik dezinfektantli salfetkalar esa alohida ifloslangan yuzalarni tez tozalash uchun mos keladi. Shu bois ishlov chastotasi ifloslanish turiga qarab tanlanadi [3]."
+   ]
+  },
+  {
    "heading": "Xulosa",
    "content": [
     "Dezinfeksiya rejimi dezinfeksiya turi, obyekt, infeksiya, buyum materiali va eng chidamli mikroorganizmga qarab tanlanadi. Vosita III-IV xavf sinfidan bo'lishi, uning konsentratsiyasi, ekspozitsiyasi va sarfi tegishli jadvallarga mos kelishi, natija esa surtma, qoldiq va tahlil ko'rsatkichlari bilan baholanishi kerak. Shu tamoyillar rejimni asosli tanlash imkonini beradi [1, 2]."
@@ -95,6 +109,8 @@
  ],
  "references": [
   "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
-  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729."
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+  "World Health Organization. Decontamination and reprocessing of medical devices for health-care facilities: aide-memoire (WHO/UHL/IHS/IPC/2022.4). Geneva: World Health Organization, 2022. URL: https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2022.4"
  ]
 }

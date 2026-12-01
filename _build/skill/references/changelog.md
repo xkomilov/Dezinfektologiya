@@ -278,3 +278,4 @@ Qoida: sessiya davomida foydalanuvchi kiritgan har bir o'zgartirish (matn, tarti
 
 - 2026-12-01: Sarlavha formati `N. sarlavha` (raqam, nuqta, bo'shliq). Mavzular soni 149 (1-qator rol sarlavhasi). Imlo tuzatishlari `_build/titles.json` da. Natija: natija-oliy/.
 - 2026-12-01: Partiya 1 (001–010) tayyor, check_outputs: XATO yo'q. 006, 010 da bo'lim nomi «Sanitariya qoidalarida aniq ko'rsatilmagan jihatlar» -> «Amaldagi tartibning qamrovi» (3.2).
+- 2026-12-01: Foydalanuvchi qarori: adabiyotlar soni mavzuga tegishli manbalar soniga qarab; har mavzuga JSST/CDC manbalari qo'shiladi (tekshirilgan URL bilan); so'z hisobi qoidasi tasdiqlandi. 001–010 ham shu qoida bo'yicha to'ldiriladi.

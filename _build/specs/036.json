@@ -1,0 +1,109 @@
+{
+ "number": 36,
+ "title": "36. Sterilizatsiya usullari: qaynatish, bug', havo bosimi bilan, kimyoviy (gaz va suyuqliklar bilan) usullar yordamida sterilizatsiya qilish?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sterilizatsiya jonsiz buyumlardagi barcha mikroorganizmlarni, jumladan bakteriyalar, zamburug'lar, parazitlar va bakteriya sporalarini yo'qotish jarayonidir. U yuqori bosimli bug', quruq issiq havo yoki kimyoviy usul bilan amalga oshiriladi. Usul tanlovi buyumning materialiga va vazifasiga bog'liq bo'lib, noto'g'ri tanlov sterilizatsiyaning ishonchliligini yo'qotadi. Shu bois sterilizatsiya tibbiy buyumlarni qayta ishlashning yakuniy va eng ishonchli bosqichi hisoblanadi [1, 2].",
+    "Ushbu mavzuda sterilizatsiyaga muhtoj buyumlar, usullar tasnifi, qaynatishning o'rni, bug' usuli, quruq issiq havo usuli, kimyoviy sterilizatsiya, gaz usuli, qadoqlash va saqlash muddatlari hamda endoskoplar uchun alohida talablar ko'rib chiqiladi. Raqamli ko'rsatkichlar amaldagi sanitariya qoidalaridan olingan. Shuningdek, nazorat va xalqaro yondashuv yoritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sterilizatsiyaga muhtoj buyumlar",
+   "content": [
+    "Sterilizatsiya jarohat yuzasi bilan tegadigan, bemor qoni bilan aloqada bo'ladigan yoki unga yuboriladigan buyumlar, inyeksiya preparatlari hamda ishlatish jarayonida shilliq qavat bilan aloqa qilib, uni shikastlashi mumkin bo'lgan buyumlar uchun majburiy. Mikroorganizmlarni buyumda yoki buyum ichida yo'qotish uning maqsadidir. Bunday buyumlar steril bo'lmasa, infeksiya bevosita to'qimaga o'tishi mumkin [1].",
+    "Sterilizatsiyadan oldin ko'p marta ishlatiladigan buyumlar dezinfeksiya qilinadi va sterilizatsiyadan oldingi tozalashdan o'tkaziladi. Bu tozalash faqat markazlashtirilgan sterilizatsiya bo'limida bajariladi. Tozalanmagan buyum sterilizatsiya natijasini kafolatlamaydi, shu sababli sterilizatsiya tozalash va dezinfeksiya bosqichlaridan keyin keladi. Bu ketma-ketlik jarayonning samarali bo'lishi uchun zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usullar tasnifi",
+   "content": [
+    "Sterilizatsiya jismoniy va kimyoviy usullar bilan amalga oshiriladi. Jismoniy usullarga bug', havo va isitilgan sharchalar muhitida sterilizatsiya, kimyoviy usullarga kimyoviy vosita eritmalari va gaz bilan sterilizatsiya kiradi. Har bir usul uchun alohida rejim jadvali mavjud va unga rioya qilinishi shart. Rejim parametrlari buyum va usul turiga qarab farqlanadi [1, 2].",
+    "Usul tanlovi buyumning xususiyatlariga bog'liq: issiqlikka chidamli metall, shisha va to'qimalar bug' yoki havo bilan, issiqlikka chidamsiz materiallar esa kimyoviy usul bilan sterilizatsiya qilinadi. Odatda buyumlar sterilizatsiya o'rami ichida sterilizatsiya qilinadi, faqat havo usulida va ba'zan boshqa usullarda ochiq lotoklarda ham mumkin. Tanlovni markazlashtirilgan sterilizatsiya bo'limi mutaxassislari amalga oshiradi [2]."
+   ]
+  },
+  {
+   "heading": "Qaynatishning o'rni",
+   "content": [
+    "Qaynatish sterilizatsiya usullari ro'yxatiga kiritilmagan: sterilizatsiyaning jismoniy usullari bug', havo va isitilgan sharchalar hisoblanadi. Qaynatish dezinfeksiya va ishlov bosqichlarida qo'llanadi. Masalan, infeksion, sil va teri-tanosil muassasalaridagi asboblar sterilizatsiya bo'limida avval ichimlik suvida 15 daqiqa qaynatiladi, so'ngra tozalanadi. Bunday ishlovdan keyin asbob steril hisoblanmaydi [1, 2].",
+    "Anaerob infeksiya bo'limida asboblar qaynash boshlangandan keyin 20 daqiqa qaynatiladi yoki vodorod peroksid eritmasida ushlab turiladi, bunday ishlov dezinfeksiya rejimi sanaladi. Shu sababli qaynatilgan asbob steril hisoblanmaydi va jarohat yuzasi bilan tegadigan buyum uchun keyinchalik sterilizatsiya qo'llanadi. Spora hosil qiluvchi qo'zg'atuvchilar uchun alohida qat'iy rejim talab qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Bug' usuli",
+   "content": [
+    "Bug' usulida sterilizatsiya vositasi 0,05-0,21 MPa ortiqcha bosim ostidagi suv bug'i bo'lib, harorat 110-135 daraja oralig'ida bo'ladi va autoklavlarda amalga oshiriladi. Bu usul umumiy va maxsus jarrohlik asboblarini, korroziyaga chidamli metall, shisha, jarrohlik ichki kiyimi, bog'lov va chok materialini, rezina va ayrim plastmassa buyumlarni sterilizatsiya qiladi [1, 2].",
+    "Asosiy rejimlar: 0,20 MPa bosim, 132 daraja va 20 daqiqa; 0,11 MPa bosim, 120 daraja va 45 daqiqa; 0,05 MPa bosim, 110 daraja va 180 daqiqa. Yangi avlod sterilizatorlarida 0,21 MPa, 134 daraja va 5 daqiqalik rejim qo'llanishi mumkin. Aniq vaqt sterilizator pasportida yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Bug' usulida yuklash va saqlash",
+   "content": [
+    "Rezina qo'lqoplar va boshqa rezina buyumlar bug' ta'siridan kamroq zarar ko'rishi uchun 120-122 daraja haroratda sterilizatsiya qilinadi, ular ichi va tashqarisidan talk bilan sepiladi. Jarrohlik ichki kiyimi va bog'lov materiali sterilizatsiya qutisiga bug' harakatiga parallel, zich bo'lmagan holda joylanadi. Vakuumsiz sterilizatorlarda yuklama normasi uch marta kamaytiriladi [1, 2].",
+    "Chok materiali bilan ishlashda kapron iplar faqat 120-122 darajada, boshqa turlari qo'shimcha ravishda 130-134 darajada sterilizatsiya qilinadi. Sterilizatsiyadan keyin buyumlar aravachada 1,5-2 soat to'liq sovitiladi, sovimagan material berilmaydi. Qutida filtrsiz, ikki qavat yumshoq o'ramda sterilizatsiya qilingan buyumlar 3 sutka saqlanadi. Sterilizatsiya qilingan chok materiali saqlash muddati tugasa, faqat bir marta qayta sterilizatsiya qilinishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quruq issiq havo usuli",
+   "content": [
+    "Havo usulida sterilizatsiya vositasi 160 yoki 180 daraja haroratli quruq issiq havo bo'lib, havo sterilizatorlarida amalga oshiriladi. 160 daraja uchun ushlab turish vaqti 150 daqiqa, 180 daraja uchun 60 daqiqa. Bu usul jarrohlik, ginekologik va stomatologik asboblarni, korroziyaga chidamsiz metall detallarni, silikon rezinadan buyumlarni sterilizatsiya qiladi [1, 2].",
+    "Sterilizatsiyadan oldin buyumlar tozalashdan keyin 85 daraja haroratli quritish shkafida ko'zga ko'rinadigan namlik yo'qolguncha quritiladi. Buyumlar bir tekis, to'kib yuborilmasdan, kassetalar yivlariga ko'ndalang qo'yiladi, shamollatish oynalari berkitilmaydi. Sterilizatsiyadan keyin eshik 15-20 daqiqaga ochib qo'yilib, sovitiladi. Quritish bosqichi issiq havoda bug'lanishni oldini oladi va sterilizatsiya bir xil o'tishini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Isitilgan sharchalar va bakteritsid kameralar",
+   "content": [
+    "Stomatologik muassasalarda isitilgan shisha sharchalar muhitida ishlaydigan sterilizatorlarga ruxsat beriladi, ularda turli burg'ular va boshqa mayda asboblar to'liq botirilgan holda sterilizatsiya qilinadi. Bu usul yirikroq stomatologik asboblarning ishchi qismlari uchun tavsiya etilmaydi, chunki ularni sharchalar muhitiga to'liq botirish imkoni yo'q. Sterilizatsiyadan keyin asboblar o'ramsiz holda darhol ishlatiladi [1].",
+    "Ultrabinafsha lampali bakteritsid kameralar faqat asboblarni saqlash uchun, ya'ni ikkilamchi ifloslanish xavfini kamaytirish maqsadida ishlatiladi. Ularni dezinfeksiya yoki sterilizatsiya maqsadida qo'llash taqiqlanadi. Shu sababli ultrabinafsha nuri sterilizatsiya usullari qatoriga kirmaydi va uning o'rniga boshqa usullar qo'llanadi. Shu cheklov kameradagi asboblarning haqiqiy sterilligi haqidagi noto'g'ri tasavvurning oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy vositalar eritmalari bilan sterilizatsiya",
+   "content": [
+    "Eritmalar bilan kimyoviy sterilizatsiya ko'pincha issiqlikka chidamsiz materiallardan tayyorlangan buyumlar uchun, ya'ni boshqa usullar qo'llanishi mumkin bo'lmaganda ishlatiladi. Sporalarga qarshi faol aldegid, kislorod va ayrim xlor saqlovchi vositalar qo'llanadi. Bu usul yordamchi hisoblanadi, chunki buyumni o'ramda sterilizatsiya qilib bo'lmaydi. Usulning chegaralari tufayli u boshqa usullar mumkin bo'lmagan hollarda tanlanadi [1, 2].",
+    "Eritma harorati aldegid tutuvchi vositalar uchun kamida 20 daraja, boshqalari uchun kamida 18 daraja bo'ladi. Buyum eritmaga to'liq botiriladi, kanal va bo'shliqlar to'ldiriladi, buyumlar quruq bo'lishi kerak. Keyin buyum steril suyuqlikda yuviladi va darhol ishlatiladi yoki steril qutida ko'pi bilan 3 sutka saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Gaz usuli",
+   "content": [
+    "Gaz usulida OB aralashmasi, etilen oksidi, etil spirtidagi formaldegid eritmasi bug'lari va ozon qo'llanadi. OB aralashmasi va etilen oksidi xona haroratida, kamida 18 daraja, yoki 35 va 55 darajada, formaldegid bug'lari esa 80 daraja haroratda ishlatiladi. Sterilizatsiya statsionar gaz sterilizatorlarida yoki portativ apparatlarda o'tkaziladi [2].",
+    "Formaldegid bug'lari bilan polimer buyumlar 80 daraja, metall va shisha buyumlar 120 daraja haroratda sterilizatsiya qilinadi; qon bilan tegadigan rezina va plastmassa buyumlar ikki sutka xona sharoitida gazdan tozalanadi. Portativ apparat ishlov tugagach tortma shkafda ochiladi va 5 soat ushlab turiladi. Ozon sterilizatori oddiy shakldagi asboblar uchun ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Endoskoplar va murakkab asboblar",
+   "content": [
+    "Endoskoplar va ularga mo'ljallangan asboblarni sterilizatsiya qilish uchun bug', gaz va plazma usullari hamda aldegid, kislorod faol va ayrim xlor saqlovchi vositalarning sporalarga qarshi konsentratsiyali eritmalari qo'llanadi. Endoskoplar va ularning asboblarini sterilizatsiya qilishda ozon sterilizatorlari ishlatilmaydi. Usul buyum ishlab chiqaruvchisining materialga ta'sir haqidagi ko'rsatmalari hisobga olinib tanlanadi [1].",
+    "Qo'l usulida eritma bilan sterilizatsiya qilishda vosita faol moddasi miqdori oyda bir marta nazorat qilinadi, qiymat belgilangandan pasayganda yoki ifloslik belgisi paydo bo'lganda eritma almashtiriladi. Eritma idishlari qopqoqli bo'lishi va ustida nomi, konsentratsiyasi, tayyorlangan sana va yaroqlilik muddati yozilgan bo'lishi shart. Bu nazorat vositaning haqiqiy faolligini kafolatlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Qadoqlash, saqlash va nazorat",
+   "content": [
+    "Bug', havo va gaz usullarida buyumlar odatda o'ralgan holda sterilizatsiya qilinadi. O'ram sifatida bir martalik materiallar yoki filtrli sterilizatsiya qutilari ishlatiladi, saqlash muddati o'ramning turi bilan belgilanadi. Muddati tugagan sterilizatsiya qilingan buyumlardan foydalanish mumkin emas, sterilizatsiya hisobi esa maxsus jurnalda yuritiladi. O'ramning yaxlitligi va muddati sterillikni saqlashning asosiy sharti hisoblanadi [1].",
+    "Sterilizatsiya rejimi parametrlari termometr va manovakuumetr kabi o'lchov asboblari bilan, kimyoviy indikatorlar bilan esa kimyoviy usulda nazorat qilinadi. Sterilizatsiya qilinadigan uskuna har yili davlat tekshiruvidan (poverkadan) o'tadi va uning texnik pasportida tegishli yozuv bo'ladi. Samaradorlik sterilizatsiya qilingan buyumlar steril ekanini tekshirish natijasida baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro yondashuv",
+   "content": [
+    "Xalqaro amaliyotda buyumlar infeksiya xavfiga qarab kritik, yarim kritik va nokritik guruhlarga bo'linadi, sterilizatsiya esa eng yuqori xavfli, to'qimaga kiruvchi buyumlar uchun talab qilinadi. Sterilizatsiya usullari va dezinfeksiya darajalari shu xavf darajasiga mos jadvalda keltiriladi. Bu tasnif amaliyotda sterilizatsiya zarurligini aniqlashga yordam beradi [4].",
+    "Qayta ishlash aylanishi ifloslangan buyumlarni yig'ish va tashish, tozalash, ko'zdan kechirish, yig'ish, o'rash, yuqori darajadagi dezinfeksiya yoki sterilizatsiya va saqlash bosqichlaridan iborat. Sterilizatsiyaning ishonchliligi operator malakasi, tozalash, o'rash, yuklash va nazorat sifatidan iborat butun dasturga bog'liq. Shuning uchun har bir bosqichdagi xato sterilizatsiya natijasiga ta'sir qiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sterilizatsiya jismoniy usullar, ya'ni bug', quruq issiq havo va isitilgan sharchalar, hamda kimyoviy usullar, ya'ni eritmalar va gaz bilan o'tkaziladi, qaynatish esa sterilizatsiya emas, dezinfeksiya usuli hisoblanadi. Usul buyum materialiga qarab tanlanadi, rejim parametrlari jadvalga muvofiq saqlanadi, o'ram va saqlash muddatlariga rioya etiladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "СанПиН РУз № 0278-09. Санитарные правила и нормативы организации и контролю дезинфекционных и стерилизационных мероприятий в лечебно-профилактических учреждениях. Ташкент, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+  "World Health Organization, Pan American Health Organization. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549851",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (2019 yangilanishi bilan). Atlanta: CDC, 2008. https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf"
+ ]
+}

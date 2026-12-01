@@ -1,0 +1,116 @@
+{
+ "number": 16,
+ "title": "16. Steril endoskopik aralashuvlar uchun gastroskoplarni HLDdan keyin 72 soat ichida steril mato qoplamalarida saqlash joizmi, agar gastroskop tuzilishida faqat vilkalar (qopqoqlar) olinadigan qismlar bo'lsa yoki 3 soat saqlanganidan keyin HLDni o'tkazish kerakmi? Endoskopga vilkalar (qopqoqlar) biriktirilishi endoskopning yig'ilgan turi hisoblanadimi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gastroskoplarni qayta ishlashdan keyin saqlash muddati va usuli endoskopiyadagi infeksion xavfsizlikning muhim qismi hisoblanadi. Qayta ishlangan endoskop saqlash vaqtida qayta ifloslanishi mumkin, shu sababli muddat tugagach yuqori darajali dezinfeksiya (YuDD) yoki sterilizatsiya takrorlanadi. Muddatni aniqlash endoskopning qo'llanish maqsadi va holatiga bog'liq. Tartib nosteril va steril aralashuvlar uchun farq qiladi [1, 2].",
+    "Ushbu mavzuda endoskoplarning nosteril va steril aralashuvlar uchun qayta ishlash ketma-ketligi, smena ichida va smenalar orasida saqlash muddatlari, sterilizatsiyadan keyingi muddat, endoskopning yig'ilgan va ajratilgan holati, klapan va qopqoqlarning o'rni, saqlash shkafi, nazorat hamda xalqaro amaliyot ko'rib chiqiladi. Aniqlanmagan jihatlar ochiq aytiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Endoskoplarning ikki toifasi",
+   "content": [
+    "Endoskoplar nosteril va steril aralashuvlar uchun alohida toifalarga bo'linadi. Nosteril aralashuvlar uchun mo'ljallangan endoskoplar va ularga mo'ljallangan buyumlar (klapanlar, tiqinlar, qopqoqlar) foydalanishdan keyin ketma-ket oldindan tozalash, yakuniy tozalash (dezinfeksiya bilan birga bo'lishi mumkin), YuDD va qayta ifloslanmaydigan sharoitda saqlashdan o'tadi. Barcha kanallar, aralashuvda ishlatilgan yoki ishlatilmaganidan qat'i nazar, ishlovdan o'tadi [1].",
+    "Steril aralashuvlar uchun ishlatiladigan endoskop va jihozlar oldindan tozalash, sterilizatsiyadan oldingi tozalash (dezinfeksiya bilan birga), sterilizatsiya hamda qayta ifloslanishni istisno etuvchi saqlashdan o'tadi. Shunday qilib, YuDD nosteril aralashuvlar uchun mo'ljallangan bosqich, steril aralashuvlar uchun esa sterilizatsiya talab etiladi. Sterilizatsiya keyingi smenaga qoldirilishi mumkin, agar tozalash darhol bajarilgan bo'lsa [1]."
+   ]
+  },
+  {
+   "heading": "Nosteril aralashuvlar uchun tartib",
+   "content": [
+    "Nosteril aralashuv uchun gastroskopni qayta ishlash tashqi sirtlarni oldindan tozalash va kanallarni yuvishdan boshlanadi. So'ngra ko'rik va germetiklik tekshiruvi o'tkaziladi, germetik bo'lmagan endoskop keyingi ishlov va foydalanishga yaramaydi. Undan keyin yakuniy tozalash, azopiram va fenolftalein sinamalari bilan sifat nazorati amalga oshiriladi. Qayta ishlash foydalanishdan keyin darhol boshlanadi [1].",
+    "Qo'lda YuDD jarayonida endoskop eritmaga to'liq botiriladi, barcha kanallar majburan eritma bilan to'ldiriladi, tashqi yuzadan havo pufakchalari olib tashlanadi. Gastrointestinal tekshiruvlar uchun endoskoplar ichimlik sifatidagi suv bilan chayiladi, chayish suvi bir marta ishlatiladi. Keyin namlik steril material va havo bilan olib tashlanadi. Mexanizatsiyalashgan usul uskuna ko'rsatmasiga muvofiq qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Steril aralashuvlar uchun tartib",
+   "content": [
+    "Steril endoskopik aralashuvlar operatsiya xonalarida, kichik operatsiya xonalarida yoki endoskopik kabinetlarda o'tkaziladi. Egiluvchan endoskoplar kimyoviy vositalar eritmasida qo'lda yoki past haroratli sterilizatorlarda sterillanadi, bunda sterilizator muayyan endoskop modeli bo'yicha materiallar, kanal soni, uzunligi va diametriga cheklov qo'ymasligi kerak. Ozonli sterilizatorlardan foydalanish taqiqlanadi. Sterillangan buyumlar aseptik sharoitda saqlanadi [1].",
+    "Sterilizatsiya qo'lda o'tkazilganda endoskop eritmaga to'liq botiriladi, kanallar adapter orqali majburan to'ldiriladi, so'ng steril suv bilan chayiladi. Tashqi yuzalar steril salfetka, kanallar esa bosim ostidagi havo yoki aspiratsiya bilan quritiladi, spirt qo'shimcha ishlatilmaydi. Quritilgan buyumlar steril mato bilan qoplangan steril qutiga joylanadi. Sterilizatsiyadan keyingi saqlash muddati 72 soatdan oshmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Yuqori darajali dezinfeksiya va sterilizatsiya",
+   "content": [
+    "Yuqori darajali dezinfeksiya uchun qo'llanadigan vositalar virusitsid, bakteritsid, tuberkulotsid va fungitsid ta'sirdan tashqari sporotsid (sterilizatsiyalovchi) ta'sirga ham ega bo'lishi kerak. Sterilizatsiya esa bakterial sporalarni ham o'z ichiga olgan barcha mikroorganizmlarni jonsiz buyumlardan to'liq yo'qotish jarayoni hisoblanadi. Shu sababli bu ikki bosqich o'zaro almashtirilmaydi [1, 2].",
+    "Yuqori darajali dezinfeksiya uchun aldegid saqlovchi, kislorod faol va ba'zi xlor saqlovchi vositalarning sporotsid konsentratsiyadagi eritmalari qo'llanadi. Sterilizatsiya uchun esa bug', gaz va plazma usullari yoki shu eritmalar ishlatiladi. Steril aralashuv uchun yuqori darajali dezinfeksiyani yetarli deb hisoblash amaldagi tartibda nazarda tutilmagan. Eritmalar ishlab chiqaruvchi ko'rsatmasiga muvofiq qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Smena ichida saqlash",
+   "content": [
+    "Ish smenasi davomida qayta ishlangan, yig'ilgan va steril materialga o'ralgan endoskop keyingi foydalanishgacha eng ko'pi bilan 3 soat saqlanishi mumkin. Shu muddat ichida foydalanilmagan endoskop YuDDdan qayta o'tkaziladi. Bu cheklov saqlash vaqtida mikroblar ko'payishi va qayta ifloslanish xavfi ortishini hisobga oladi. Bunda endoskop steril material ichida turadi [1].",
+    "Shunday qilib, nosteril aralashuv uchun YuDDdan keyin endoskopni uch soatdan ortiq saqlash kerak bo'lsa, ishlov takrorlanadi. Endoskop shu muddat ichida foydalanilsa, uni qayta ishlash shart emas. Bu talab nosteril aralashuvlar uchun qayta ishlash tartibining bir qismi hisoblanadi, muddat o'tgach esa YuDDning yangi sikli boshlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Smenalar orasida saqlash",
+   "content": [
+    "Ish smenalari orasida endoskop ajratilgan holda, steril materialga o'ralgan yoki o'ralmagan holda, aseptik muhitli quritish va saqlash shkafida saqlanadi. Shkafda saqlash muddati shkaf ekspluatatsiya ko'rsatmasida bayon etiladi. Steril matoli g'ilofga o'ralgan endoskoplarning saqlash muddati 72 soatdan oshmaydi, shundan keyin YuDD qaytariladi. Endoskop o'ralmagan holda ham shkafda saqlanishi mumkin [1].",
+    "Mazkur 72 soatlik muddat smenalar orasidagi saqlashga tegishli. Shu sababli endoskop smena ichida yig'ilgan holda 3 soat, smenalar orasida ajratilgan holda esa steril g'ilofda 72 soatgacha saqlanadi. Bu ikki holat bir-biridan endoskopning yig'ilganligi va saqlash sharoiti bilan farq qiladi. Ajratilgan holat shu saqlash shartining tarkibiy qismi hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Sterilizatsiyadan keyingi saqlash muddati",
+   "content": [
+    "Egiluvchan endoskoplarni sterilizatsiya qilgandan keyin qurigan, steril qutiga steril mato bilan joylangan buyumlar eng ko'pi bilan 72 soat saqlanadi. Kimyoviy eritmada sterillangan buyumlar steril qutiga solinib, 3 sutkadan oshmagan muddatda saqlanadi. Muddat tugagach, buyum yangidan qayta ishlanadi. Bunday buyumlar steril ish uchun tayyor holda aseptik sharoitda saqlanadi [1, 2].",
+    "Sterilizatsiyadan keyingi muddat tanlangan usulga, qadoqlash materiali turiga va uning yaroqlilik muddatiga bog'liq. Shu sababli qadoqda sterillangan endoskoplar uchun saqlash muddati ishlab chiqaruvchi aniqlagan chegaradan oshmaydi. Saqlash muddati qadoq yorlig'ida ko'rsatiladi va muddati o'tgan buyum ishlatilmaydi. Sterilizatsiya har bir sikl bo'yicha jurnalda hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yig'ilgan holat tushunchasi",
+   "content": [
+    "Endoskopga klapan, tiqin va qopqoqlarning biriktirilishi uning yig'ilgan turi hisoblanadimi, degan masala aniqlanmagan. Tartibda yig'ilgan endoskop uchun 3 soat, ajratilgan endoskop uchun smenalar orasida 72 soat nazarda tutiladi, ammo klapanlar biriktirilgan holat qaysi toifaga kirishi alohida ko'rsatilmaydi. Shu sababli bu masala bo'yicha aniq muddatni amaldagi tartibdan ajratib bo'lmaydi [1].",
+    "Klapan, tiqin va qopqoqlar endoskop bilan birga oldindan tozalash, yakuniy tozalash va YuDD bosqichlaridan o'tadi. Muddat qaysi holatda qo'llanishi ishlab chiqaruvchining ko'rsatmasi va muassasaning ichki tartibida aniqlashtirilishi lozim. Vosita va usullar ham ishlab chiqaruvchining materiallarga ta'siri bo'yicha talablariga mos tanlanadi, bu kutilmagan shikastlanishning oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Saqlash shkafi va ultrabinafsha nuri",
+   "content": [
+    "Endoskoplarni to'g'ridan-to'g'ri ultrabinafsha nuri ta'siridagi shkaflarda saqlash mumkin emas. Smenalar orasida endoskop aseptik muhitli quritish va saqlash shkafida saqlanadi, bu shkafning ekspluatatsiya ko'rsatmasida saqlash muddati ko'rsatiladi. Bakteritsid kameralar faqat saqlash uchun, dezinfeksiya yoki sterilizatsiya o'rniga emas. Shkaf ichidagi sharoit saqlash davomida o'zgarmasligi kerak [1, 2].",
+    "Yuqori darajali dezinfeksiya qilingan va yuvilgan endoskoplar steril choyshabga qo'yiladi, namligi steril salfetkalar bilan olinadi, steril g'ilofga solinadi va ishchi joy yaqinidagi maxsus shkafda osilgan holda aseptik sharoitda saqlanadi. Endoskopni boshqa kabinetga olib o'tish uchun maxsus yopiq idish ishlatiladi, u endoskopni tashish vaqtida ikkilamchi ifloslanishdan himoyalaydi [2]."
+   ]
+  },
+  {
+   "heading": "Quritish va qayta ifloslanish xavfi",
+   "content": [
+    "Chayish suvida bo'lishi mumkin bo'lgan mikroorganizmlar bilan qayta ifloslanishni kamaytirish uchun endoskopni quritish muhim. YuDDdan keyin kanallar havo bilan, to'liq quritish uchun esa 70-95 foizli etil spirti bilan yuviladi va havo bilan puflanadi. Sterilizatsiya qilingan endoskopda kanallar spirt bilan qo'shimcha quritilmaydi. Bu qoida ikkilamchi ifloslanishning oldini oladi [1].",
+    "Xalqaro tadqiqotda vertikal osilgan, ventilyatsiyalanadigan shkafda saqlangan qayta ishlangan endoskoplarning kanallari 24 soatdan keyin 100 foiz, 7 kundan keyin 90 foiz hollarda bakteriyasiz bo'lgan. Bu natija quritish va to'g'ri saqlashning ahamiyatini ko'rsatadi, ammo milliy muddatlarni o'zgartirmaydi va ularni almashtirishga asos bo'lmaydi, endoskop esa qayta ishlash tartibida nazarda tutilgan muddatda saqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Qayd etish tartibi",
+   "content": [
+    "Har bir endoskopga model va seriya raqamini o'z ichiga olgan identifikatsion kod beriladi. Foydalanilgan endoskop kodi aralashuv yozuvida, tekshiruvlar jurnalida yoki stasionardagi operatsiyalar jurnalida ko'rsatiladi. Har bir qayta ishlash sikli jurnalga yoziladi. Bu yozuvlar qayta ishlash tarixini kuzatish va muammoli holatda sababni topishga imkon beradi [1].",
+    "Jurnalda ishlov sanasi, endoskop kodi, germetiklik sinovi natijalari, vositaning nomi, harorat va konsentratsiya, dezinfeksiya ekspozitsiyasining boshlanish va tugash vaqti hamda ishlov bergan xodim familiyasi va imzosi ko'rsatiladi. Bu yozuvlar saqlash muddati hisobini nazorat qilishga va muammoli holatni tekshirishga imkon beradi. Yozuvlar muassasada saqlanadi va tekshiruvda taqdim etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Bakteriologik nazorat",
+   "content": [
+    "Endoskoplarni dezinfeksiya sifati ularning yuvindilarida ichak tayoqchasi guruhi bakteriyalari, oltin tusli stafilokokk, ko'k yiring tayoqchasi va boshqa shartli patogen hamda patogen mikroorganizmlar yo'qligi bo'yicha baholanadi. Rejali nazorat har chorakda, rejadan tashqari nazorat endoskop ta'mirdan qaytganda va qayta ishlovchi xodim almashganda o'tkaziladi. Ishlov sifati shu tariqa obyektiv tekshiriladi [2].",
+    "Surtmalar endoskopning tozalash qiyin bo'lgan qismlaridan, masalan distal uchidan, steril doka salfetkalar bilan olinadi, asbob kanali 20 millilitr steril suv bilan yuviladi. Yuvindi suyuqlik membrana filtri orqali o'tkaziladi yoki to'g'ridan-to'g'ri oziq muhitlarga ekiladi. O'sish bo'lmasa, dezinfeksiya samarali hisoblanadi. O'sish aniqlansa, mikroorganizmlar identifikatsiya qilinadi va endoskop qayta dezinfeksiya qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro tajriba",
+   "content": [
+    "Tibbiy buyumlarni qayta ishlashning xalqaro yondashuvi zarur infratuzilma va bir xil tartiblarni nazarda tutadi, endoskop uchun aniq muddatlar esa milliy sanitariya qoidalaridan olinadi. Bu muddatlar gastroskopning qo'llanish maqsadiga, qayta ishlash turiga va saqlash sharoitiga qarab farqlanadi. Shuning uchun xalqaro tamoyil umumiy asos bo'lib xizmat qiladi [1, 4].",
+    "Qayta ishlangan endoskopning kulturasini oddiy tarzda tekshirishning qiymati isbotlanmagan va endoskopni tekshirishning umumiy qabul qilingan usuli yo'q. Shu sababli bakteriologik nazorat boshqa choralar bilan birga olib boriladi. Milliy talab esa rejali nazoratni har chorakda surtmalar olish orqali va endoskop ta'mirdan qaytganda o'tkazishni nazarda tutadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Steril aralashuvlar uchun gastroskop yuqori darajali dezinfeksiya bilan emas, sterilizatsiya bilan tayyorlanadi. 72 soatlik muddat smenalar orasida ajratilgan holda steril g'ilofda saqlanadigan endoskoplarga va sterillangan buyumlarga tegishli, smena ichida yig'ilgan endoskop uchun esa 3 soat nazarda tutiladi. Klapanlar biriktirilgan holatning toifasi aniqlanmagan [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanPiN RUz № 0278-09. Санитарные правила и нормативы по организации и контролю дезинфекционных и стерилизационных мероприятий в лечебно-профилактических учреждениях. Ташкент, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008. Atlanta: Centers for Disease Control and Prevention, 2008. https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf",
+  "WHO. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: World Health Organization, 2016. https://www.who.int/publications/i/item/9789241549851"
+ ]
+}

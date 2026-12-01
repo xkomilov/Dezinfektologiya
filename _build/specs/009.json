@@ -87,6 +87,20 @@
    ]
   },
   {
+   "heading": "Yuzalar toifasi va ishlov chastotasi",
+   "content": [
+    "Yuzalar bemor terisi bilan bevosita tegmagani uchun past xavfli buyumlar toifasiga kiradi va infeksiya yuqtirish xavfi kam bo'ladi. Uy-ro'zg'or yuzalari va tibbiy jihoz yuzalari uchun vositalar guruhi o'xshash bo'lishi mumkin, ammo ishlov chastotasi farqlanadi. Qon bosimi manjetasi va stetoskop kabi jihoz yuzalari past yoki o'rta darajali dezinfektant bilan ishlanadi [3].",
+    "Ko'pchilik uy-ro'zg'or yuzalari uchun sovun va suv yoki yuvuvchi-dezinfeksiyalovchi vosita yetarli, tanlov yuza turi va ifloslanish darajasiga bog'liq. Qo'l ko'p tegadigan yuzalar, ya'ni eshik tutqichlari va karavot panjaralari, boshqalarga qaraganda tez-tez tozalanadi. To'kilgan suyuqlik darhol artiladi, shunda ifloslik tarqalmaydi. Bu yondashuv tozalash chastotasini ifloslanish xavfiga moslashtiradi, shuning uchun jadval joylar bo'yicha farqlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ishchi eritmani almashtirish sharti",
+   "content": [
+    "Ishchi eritma muddatidan oldin ham almashtiriladi, agar u ifloslangan bo'lsa. Ifloslanish suyultirish uchun olingan suvdan, ifloslangan idishdan va tayyorlash joyidagi umumiy ifloslikdan kelib chiqadi, ayniqsa Pseudomonas turlari suyultirilgan eritmada yashab ko'payishi mumkin. Shu sababli idish tozalanadi va eritma toza suvda tayyorlanadi. Bu tartib eritmaning sifatsiz ishlatilishini oldini oladi, shuning uchun almashtirish muddati yorliqda yoziladi [3].",
+    "Paqirdagi artish eritmasi muntazam yangilanmasa, ifloslikni bir xonadan boshqasiga o'tkazadi, masalan, aralashma har uch-to'rt xonadan keyin almashtiriladi. Mop va lattalar tez-tez yuviladi, masalan, har kuni. Bir martalik dezinfektantli salfetkalar alohida ifloslangan joylarni tez tozalash uchun qo'llanadi, shunda umumiy eritma ortiqcha ifloslanmaydi. Bu eritmaning ikkilamchi ifloslanishini kamaytiradi [3]."
+   ]
+  },
+  {
    "heading": "Xulosa",
    "content": [
     "Muntazam va umumiy tozalash uchun bitta guruhdagi 0,5 foizli xlor saqlovchi eritma ishlatiladi, umumiy tozalashda unga yuvuvchi vosita qo'shiladi. Vositalarni almashtirish bir kun ichida emas, haftalik asosda, ya'ni xlorli, peroksidli va boshqa dezinfektantlar navbati bilan tavsiya etiladi. Har bir vosita III-IV xavf sinfidan, ro'yxatdan o'tgan va belgilangan idishda bo'lishi shart [1, 2]."
@@ -95,6 +109,8 @@
  ],
  "references": [
   "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
-  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729."
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+  "Centers for Disease Control and Prevention, HICPAC. Guidelines for Environmental Infection Control in Health-Care Facilities (2003, so'nggi yangilanish: iyul 2019). Atlanta: Centers for Disease Control and Prevention, 2019. URL: https://stacks.cdc.gov/view/cdc/134940"
  ]
 }

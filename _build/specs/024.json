@@ -1,0 +1,112 @@
+{
+ "number": 24,
+ "title": "24. Tibbiy tashkilotda dezinfeksiyalash vositalariga bo'lgan ehtiyojni mustaqil ravishda hisoblash huquqiga egami va bu holda gigiena va epidemiologiya markazlarining hisob-kitoblarining to'g'riligini tasdiqlash kerakmi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Dezinfeksiya vositalariga ehtiyojni to'g'ri hisoblash muassasani zarur vositalar bilan uzluksiz ta'minlash va ortiqcha xarajatning oldini olish imkonini beradi. Sog'liqni saqlash xizmati bilan bog'liq infeksiyalar yordam ko'rsatishdagi eng ko'p uchraydigan nojo'ya hodisalardan biri bo'lib, ularning katta qismini profilaktika choralari bilan oldini olish mumkin, shuning uchun vositalar yetishmasligi jiddiy xavf tug'diradi [6].",
+    "Ushbu mavzuda tibbiy tashkilotning ehtiyojni mustaqil hisoblash huquqi, hisob-kitobni bajaradigan ishchi guruh, yakuniy hajmni tasdiqlash tartibi, yillik ehtiyojni aniqlash formulalari, zahira talablari hamda ta'minot nazorati ko'rib chiqiladi. Hududiy sanitariya-epidemiologik markaz tomonidan hisob-kitoblarni tasdiqlash zarurligi masalasi esa alohida yoritiladi va izohlanadi hamda amaliy xulosalar beriladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Ehtiyojni hisoblash huquqi",
+   "content": [
+    "Dezinfeksiya vositalariga ehtiyoj davolash-profilaktika muassasasida ishlatiladigan yoki ishlatilishi rejalashtirilgan har bir vosita bo'yicha alohida hisoblanadi. Hisob faqat O'zbekiston Respublikasida ro'yxatdan o'tgan, muvofiqlik sertifikatiga va qo'llash ko'rsatmasiga ega vositalar uchun yuritiladi. Hisoblash muassasaning o'z vakolatiga kiradi va tarkibiy bo'linmalarda alohida bajariladi, sertifikati bo'lmagan vosita hisobga kiritilmaydi [1].",
+    "Ehtiyoj har bir tarkibiy bo'linmada alohida hisoblanadi, shu bilan birga obyektni zararsizlantirish usuli, ya'ni artish yoki purkash hamda botirish yoki ivitish usuli hisobga olinadi. Bu usullarning sarfi turlicha bo'lgani uchun ular bir-biridan ajratib hisoblanadi, natijada bo'linmalarning haqiqiy ehtiyoji aniq ko'rinadi va umumiy hajm asosli bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Ishchi guruh",
+   "content": [
+    "Muassasaning dezinfeksiya vositalariga ehtiyojini hisoblash uchun bosh shifokor buyrug'i bilan ishchi guruh tuziladi. Guruh tarkibiga davolash ishlari bo'yicha bosh shifokor o'rinbosari, bosh hamshira, bo'limlarning katta hamshiralari, dorixona mudiri va buxgalteriya xodimlari kiradi. Tarkib muassasaning tuzilmasi va ish hajmiga qarab boshqa mutaxassislar hisobiga kengaytirilishi mumkin [1].",
+    "Zarur bo'lgan hollarda guruh ishiga hududiy davlat sanitariya-epidemiologik nazorat markazlarining mutaxassislari jalb qilinadi. Demak, markaz mutaxassislarini jalb qilish majburiy emas, balki zarurat bo'lganda qo'llanadigan imkoniyatdir. Hisob-kitobni tuzish va uning to'g'riligi uchun mas'uliyat muassasaning o'zida qoladi, hisobda obyektlar va ishlov usuli alohida qayd etiladi, shu bilan hisob shaffof va tekshirishga qulay bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Yakuniy hajmni tasdiqlash",
+   "content": [
+    "Dezinfeksiya vositalariga ehtiyojning yakuniy hajmini infeksion nazorat komissiyasi hal qiladi, bosh shifokor esa uni tasdiqlaydi. Komissiya har bir statsionarda bosh shifokor buyrug'i bilan har yili tuziladi va uni davolash ishlari bo'yicha bosh shifokor o'rinbosari boshqaradi. Uning tarkibiga bosh hamshira, epidemiolog, dorixona va sterilizatsiya bo'limi mudirlari kiradi [1].",
+    "Komissiya yig'ilishlari kamida chorakda bir marta o'tkaziladi, qarorlari esa barcha xodimlar uchun majburiy hisoblanadi. Shu tartibdan ko'rinadiki, hisob-kitobning to'g'riligini hududiy markaz tasdiqlashi shart emas: yakuniy qaror muassasa ichida qabul qilinadi. Bunday tasdiqlash majburiyati amaldagi sanitariya qoidalarida topilmadi, tekshiruvlarda esa ehtiyoj va ta'minot darajasi baholanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Hisoblanadigan vositalarni tanlash",
+   "content": [
+    "Vosita tanlashda ta'sir doirasining kengligi, past zaharlilik, yuvuvchi va dezinfeksiyalovchi ta'sirning uyg'unligi hamda ishchi eritmani ko'p marta ishlatish imkoniyati hisobga olinadi. Shuningdek, vositaning kasalxona shtammlariga samaradorligi, chidamli variantlarning sekin shakllanishi va buyum materialiga past agressivligi muhim ahamiyatga ega. Bu xususiyatlar sarf hajmini ham belgilaydi [1].",
+    "Vosita saqlash va tashishda barqaror bo'lishi kerak, ishlab chiqaruvchining qo'llash ko'rsatmasi esa har bir vosita uchun alohida ishchi eritmani ko'p martalik ishlatish shartlarini belgilaydi. Dezinfeksiya vositalarining xavf sinfi ham hisobga olinadi: III-IV sinfdagi vositalar ishlatiladi, ta'lim tashkilotlarida esa faqat IV sinfdagi vositalar qo'llanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Joriy dezinfeksiya uchun yillik ehtiyoj",
+   "content": [
+    "Xonalar va jihozlarni profilaktik, ya'ni joriy dezinfeksiya qilish uchun yillik ehtiyoj X1 = Q · N · K / 100 · (S1 + S2 + S3) formulasi bo'yicha kilogramm yoki litrda aniqlanadi. Bunda Q dezinfeksiyalar soni, N bir kvadrat metrga eritma sarfi, K eritma konsentratsiyasi, S1-S3 esa xonalar, jihozlar va boshqa obyektlar maydoni [1].",
+    "Dezinfeksiyalar soni ish kunlari va ishlov berish tez-tezligidan kelib chiqib aniqlanadi. Yuzalar maydoni binolarning qavatlar rejasi yoki eksplikatsiyasi asosida kvadrat metrda olinadi. Xona ichki yuzasi pol va devor maydonlari yig'indisiga teng, shuning uchun hisob xona o'lchamlariga va ishlov berish tez-tezligiga to'g'ridan-to'g'ri bog'liq bo'ladi, bu qiymatlar esa bo'linmalar bo'yicha jamlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Umumiy tozalash uchun ehtiyoj",
+   "content": [
+    "Umumiy tozalash uchun yillik ehtiyoj X2 = 52 · N · K / 100 · S4 formulasi bilan aniqlanadi, bunda 52 soni haftada bir marta o'tkaziladigan umumiy tozalashlar sonini bildiradi. S4 ishlov beriladigan maydon bo'lib, shift (zarur bo'lsa), pol va devorlar maydoni yig'indisidan iborat [1].",
+    "Devor maydoni 2h(a + b) formulasi bilan hisoblanadi, bunda a xona uzunligi, b kengligi, h balandligi. Umumiy tozalashda eritma sarfi har kvadrat metr uchun 100 millilitr qabul qilinadi. Operatsiya bloki, bog'lov va protsedura xonalarida umumiy tozalash haftada bir marta o'tkaziladi, shu sababli hisobda 52 soni qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-texnik jihozlar va mebel maydoni",
+   "content": [
+    "Sanitariya-texnik jihozlarning ishlov beriladigan maydoni shartli qabul qilinadi: bitta vanna 3 kvadrat metr, bitta unitaz yoki bide 0,5 kvadrat metr, bitta rakovina 0,5 kvadrat metr, bitta dush tagligi 1,0 kvadrat metr hisoblanadi. Masalan, ikki vanna, besh unitaz va besh rakovinaning umumiy maydoni 11 kvadrat metrni tashkil qiladi [1].",
+    "Kushetka, aravacha, maxsus qoplamali matras, stul, tumba, muzlatgich va boshqa mebel yoki jihoz yuzasi eni va uzunligining ko'paytmasi bilan topiladi. Zarur bo'lsa, bu qiymat ishlov beriladigan tomonlar soniga qarab ikkiga yoki to'rtga ko'paytiriladi. Shu usul xonadagi jihozlar ehtiyojini aniqroq hisoblashga va hisobni bir xil tartibda yuritishga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Tibbiy buyumlar uchun ehtiyoj",
+   "content": [
+    "Tibbiy buyumlarni dezinfeksiya qilish uchun yillik ehtiyoj X3 = M · P · K / 100 · 365 formulasi bilan topiladi. Bunda M yil davomida dezinfeksiya qilinadigan buyum yoki to'plamlar soni, P bitta buyumga sarflanadigan eritma, K eritma konsentratsiyasi. Botirish usulida eritma qatlami buyum ustida kamida 1 santimetr bo'lishi kerak [1].",
+    "Eritma sarfi bitta shprits uchun 0,1 litr, bitta qon quyish tizimi uchun 0,5 litr, bachadon bo'yni ko'rigi to'plami uchun 2,5 litr, tug'ruq qabul qilish to'plami uchun 3,0 litr, qorin bo'shlig'i ginekologik operatsiyasi to'plami uchun 10 litr qabul qilinadi. Idishlarda buyumlar sonidan kelib chiqib darajalar belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqli dezinfeksiya uchun sarf",
+   "content": [
+    "Yuqumli kasallik o'chog'ida yakuniy dezinfeksiya uchun vositalar miqdori alohida jadvallar bo'yicha hisoblanadi. Turar joy yuzasiga bir kvadrat metr uchun 0,5 litr, ichki kiyimga bir kilogramm uchun 4 litr, idishlarga bir to'plam uchun 2 litr, tuproq yuzasiga bir kvadrat metr uchun 2 litr ishchi eritma sarflanadi. Suvli ajralmalar uchun 0,2 kilogramm xlorli preparat ketadi [5].",
+    "Bitta o'choq uchun kalsiy gipoxlorit sarfi qorin tifi, paratif, dizenteriya va silda 600 gramm, kuydirgida 800 gramm, zamburug'li kasalliklar va enterovirus infeksiyalarida 1000 gramm. Kuydirgi o'chog'iga ikkinchi marta ishlov berilganda yuzaga 2 litr, kuydirgi va silda ichki kiyimga 5 litr sarflanadi, shuning uchun bu kasalliklar uchun zahira alohida rejalashtiriladi [5]."
+   ]
+  },
+  {
+   "heading": "Zahira talablari",
+   "content": [
+    "Davolash-profilaktika muassasasida yuvish va dezinfeksiya vositalarining doimiy zarur uch oylik zahirasi bo'lishi kerak. Sterilizatsiya markazida ham yuvuvchi va dezinfeksiyalovchi vositalarning uch oylik zahirasi saqlanadi. Shu sababli ehtiyojni hisoblashda yillik sarfga uch oylik zahirani qo'shish zarur bo'ladi, aks holda ta'minot uzilib qolishi va xizmat ko'rsatish to'xtashi mumkin [2, 3].",
+    "Yuqumli kasalliklar kasalxonasida (bo'limida) dezinfeksiya vositalarining kundalik sarfidan kamida bir oylik zahira bo'lishi lozim. Yaroqlilik muddati tugagan, rangi o'zgargan yoki begona moddalar aralashgan vosita ro'yxatdan chiqarilib, utilizatsiya qilinadi, shu sababli zahira haddan tashqari katta bo'lmasligi kerak. Zahira bo'linma kesimida hisoblangan kundalik sarfga tayanadi [1, 2, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Ta'minot va ehtiyojni nazorat qilish",
+   "content": [
+    "Davolash-profilaktika muassasalarida sanitariya-epidemiologik tekshiruv varaqasida dezinfeksiya vositalari bo'yicha bo'limlar kesimida ehtiyoj va ta'minlanganlik darajasi foizda qayd etiladi. Markazlashtirilgan sterilizatsiya bo'limi uchun yuvuvchi vositalar, dezinfeksiya vositalari, sinamalar va test-indikatorlar bo'yicha ham ehtiyoj va ta'minot foizi yoziladi. Ta'minot darajasi past bo'lsa, bu tekshiruv natijalarida aks etadi va bartaraf etish talab qilinadi [4].",
+    "Vositalarning kelishi va tarqatilishi hamda foydalanilgan vositalar maxsus jurnallarda qayd etiladi. Jurnalda nomi, miqdori, yaroqlilik muddati, tarqatilgan sana, sarf normasi va ishlov o'tkazilgan joy bo'ladi. Bu yozuvlar haqiqiy sarfni hisoblangan ehtiyoj bilan solishtirishga va keyingi yil hisobini aniqlashtirishga imkon beradi, bunda mas'ul shaxslar imzo qo'yadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Konsentratsiyaning ahamiyati",
+   "content": [
+    "Hisob formulalarida eritma konsentratsiyasi to'g'ridan-to'g'ri ishtirok etadi, shu sababli noto'g'ri tanlangan konsentratsiya ehtiyojni ham, ishlov samarasini ham buzadi. Suyuq kimyoviy sterilantlar sterillikni faqat tozalash oldin o'tkazilgan va konsentratsiya, ta'sir muddati, harorat hamda pH talablariga rioya qilingan holda ta'minlaydi. Mikroblarga qarshi samara shu parametrlarning bajarilishiga bog'liq [7].",
+    "AQShda ishlatiladigan dezinfektant ro'yxatdan o'tgan bo'lishi va yorlig'idagi ko'rsatmalarga rioya qilinishi qonun bilan talab etiladi. Ko'rsatmadan farqli ta'sir muddati tanlansa, ishlatuvchi javobgarlikni o'z zimmasiga oladi. Bu tamoyil hisob-kitobda faqat ro'yxatdan o'tgan va ko'rsatmasi mavjud vositalarni olish to'g'riligini tasdiqlaydi. Amaldagi sanitariya qoidalari ham ishlatiladigan vositaning ro'yxatdan o'tganligini talab qiladi [1, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tibbiy tashkilot dezinfeksiya vositalariga ehtiyojni mustaqil hisoblash huquqiga ega: hisobni bosh shifokor buyrug'i bilan tuzilgan ishchi guruh bajaradi, yakuniy hajmni infeksion nazorat komissiyasi hal qiladi va bosh shifokor tasdiqlaydi. Hududiy markaz mutaxassislari zarur bo'lganda jalb etiladi, ammo ularning hisob-kitobni tasdiqlashi majburiy deb topilmadi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). XVII bob. Davolash-profilaktika muassasalarida dezinfeksiya vositalariga ehtiyojni hisoblash. Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanQvaN № 0020-22. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari (Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 21-yanvardagi qarori). Toshkent, 2022. xayrullokomilov.uz/kutubxona, material ID 678.",
+  "SanQvaM № 0365-19. Tibbiy asbob-anjomlar va buyumlarni sterilizatsiya qilish markazlarini loyihalashtirish, qurish va ekspluatatsiya qilish sanitariya qoidalari va me'yorlari. Toshkent, 2019 (14.05.2019). xayrullokomilov.uz/kutubxona, material ID 760.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2024-yil 15-yanvardagi 9-son buyrug'i bilan tasdiqlangan Davolash-profilaktika muassasalarida sanitariya-epidemiologik tekshiruvlar o'tkazish tartibi to'g'risidagi nizom va uning ilovalari. Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 292.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "World Health Organization. Guidelines on core components of infection prevention and control programmes at the national and acute health care facility level. Geneva: WHO, 2016. https://www.who.int/publications/i/item/9789241549929",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities. CDC, 2008 (yangilanishlar bilan). https://stacks.cdc.gov/view/cdc/11560"
+ ]
+}

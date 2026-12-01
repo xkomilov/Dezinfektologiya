@@ -87,6 +87,20 @@
    ]
   },
   {
+   "heading": "Xavf toifalari bo'yicha ishlov darajasi",
+   "content": [
+    "Dezinfeksiya darajasi buyumning bemor to'qimalari bilan aloqasiga qarab tanlanadi. Steril to'qimaga kiradigan jarrohlik asboblari sterilizatsiya qilinadi, shilliq qavatga tegadigan buyumlar yuqori darajali dezinfeksiyadan o'tadi, butun teriga tegadigan stetoskop va qon bosimi manjetalari uchun esa past darajali dezinfeksiya yetarli bo'ladi. Shu toifa ishlov turini aniq belgilaydi [3, 4].",
+    "Dezinfeksiyadan oldin buyum tozalanadi, chunki qolgan organik va noorganik ifloslik zararsizlantirish samarasini pasaytiradi. Qurib qolgan qon va to'qima qoldig'ini olib tashlash qiyinlashadi, shu sababli jarrohlik asboblari ishlatilgach darhol ivitiladi yoki chayiladi. Suv yolg'iz o'zi tozalay olmaydi, shuning uchun yuvuvchi vosita qo'shiladi. Shu tariqa buyum keyingi ishlov uchun xavfsiz holatga keladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Eritma bilan ishlash qoidalari",
+   "content": [
+    "Eritmaga buyumning barcha yuzalari botiriladi, ta'sir muddati saqlanadi va bajarilgani yozib boriladi. Yuqori darajali dezinfeksiyada eritma konsentratsiyasi har kuni tekshiriladi va natija qayd etiladi. Kimyoviy moddalar bilan ishlashdan oldin xavf baholanadi, himoya vositalari esa shu baholashga mos tanlanadi, shunda xodim zararlanmaydi. Bu bosqichlar ishlov sifatini nazorat qilish va xodim xavfsizligini birga ta'minlaydi [4].",
+    "Ishchi eritma yorliqdagi suyultirish, yaroqlilik muddati, saqlash, materialga mosligi va utilizatsiya shartlariga rioya qilingan holda ishlatiladi. Ba'zi vositalar suyultirilmaydi, suyultiriladiganlari esa ishlab chiqaruvchi belgilagan konsentratsiyada to'g'ri tayyorlanadi. Respublikada ro'yxatdan o'tgan vosita ana shu shartlarni bajarish imkonini beradi, shuning uchun u asbob dezinfeksiyasi uchun tanlanadi [2, 3]."
+   ]
+  },
+  {
    "heading": "Xulosa",
    "content": [
     "Asboblarni kundalik dezinfeksiya qilish uchun asosiy rejim 0,5 foizli xlor saqlovchi eritma va 10 daqiqalik ekspozitsiyadir, boshqa vositada esa uning qo'llash ko'rsatmasidagi qiymat olinadi. Anaerob infeksiyada 7 foizli vodorod peroksid, yuqumli kasallik o'choqlarida esa 3-5 foizli eritmalar qo'llanadi. Rejim muassasa profiliga va eng chidamli mikroorganizmga mos tanlanadi [1, 2]."
@@ -95,6 +109,8 @@
  ],
  "references": [
   "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
-  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729."
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "Rutala W.A., Weber D.J., Healthcare Infection Control Practices Advisory Committee (HICPAC). Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (so'nggi yangilanish: 2019). Atlanta: Centers for Disease Control and Prevention, 2008. URL: https://stacks.cdc.gov/view/cdc/134910",
+  "World Health Organization. Decontamination and reprocessing of medical devices for health-care facilities: aide-memoire (WHO/UHL/IHS/IPC/2022.4). Geneva: World Health Organization, 2022. URL: https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2022.4"
  ]
 }

@@ -1,0 +1,103 @@
+{
+ "number": 29,
+ "title": "29. Ishlaydigan dezinfeksiyali eritmalarning konsentratsiyasini nazorat qilish uchun indikator chiziqlaridan foydalanish majburiymi va uni qanday me'yoriy hujjat tartibga soladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlaydigan dezinfeksiyali eritmaning konsentratsiyasi dezinfeksiya natijasini belgilaydi: konsentratsiyasi pasaygan eritma mikroorganizmlarni yo'q qila olmaydi. Shu sababli eritma tayyorlanganda va ko'p marta ishlatilganda uning faol modda miqdori nazorat qilinadi, indikator chiziqlari esa shu nazoratning tezkor usullaridan biri hisoblanadi, ammo yagona usul emas, shu sababli har bir usulning o'rni va chegarasi aniq belgilanadi [1, 2, 4].",
+    "Ushbu mavzuda eritma konsentratsiyasini nazorat qilish tartibi, indikator chiziqlaridan foydalanishning majburiy yoki ixtiyoriy ekanligi, nazorat davriyligi, endoskop sterilizatsiyasi eritmalari uchun maxsus talablar, natijalarni qayd etish va xalqaro amaliyot ko'rib chiqiladi. Shuningdek, bu masalani tartibga soluvchi sanitariya qoidalarining aniq bandlari bayon etiladi va amaliy xulosalar beriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Eritmani tayyorlash va konsentratsiyani tekshirish",
+   "content": [
+    "Ishchi dezinfeksiya eritmalarini sifatli tayyorlash uchun 5 foizli ona eritmani markazlashtirilgan tarzda tayyorlash va preparatdagi faol xlor miqdorini hisobga olish lozim. Joriy tozalash va dezinfeksiya uchun ona eritmaning bir qismiga to'qqiz qism suv qo'shiladi, natijada 0,5 foizli ishchi eritma hosil bo'ladi. Bu usul eritma konsentratsiyasini barcha bo'linmalarda bir xil saqlashga imkon beradi [1].",
+    "Quruq kukundan xlorli eritma tayyorlashdan oldin xlor saqlovchi vositaning konsentratsiyasi tekshiriladi. Masalan, faol xlori 35 foiz bo'lgan kukundan 0,5 foizli eritma tayyorlash uchun bir litr suvga 14 gramm kukun solinadi. Faqat tindirilgan, ya'ni ikkinchi idishga ehtiyotlik bilan quyilgan eritmalar ishlatiladi, qolgan cho'kma esa sanitariya jihozlarini tozalashga yaraydi [1]."
+   ]
+  },
+  {
+   "heading": "Xlor-test indikator chiziqlari",
+   "content": [
+    "Xlor saqlovchi dezinfektantlarda faol xlor konsentratsiyasini aniqlash uchun «Xlor-test» diagnostik tizimi yoki uning analoglari qo'llanishi mumkin. Tizim suvli eritmalarda, ya'ni anolit, natriy gipoxlorit, xloramin, xlorli ohak va boshqa eritmalarda faol xlor miqdorini tez va miqdoriy aniqlash uchun mo'ljallangan, shu sababli u ekspress usul hisoblanadi [1].",
+    "Usul eritmaga botirilgan oq indikator chizig'ining faol xlor ta'sirida och pushti rangdan to'q qizil-zarg'aldoq ranggacha bo'yalishiga asoslangan, rang va uning intensivligi konsentratsiyaga bog'liq. Faol xlor miqdori litrida 100 dan 5000 va undan ortiq milligramm oralig'ida aniqlanadi. Testni qo'llash tartibi uning alohida ko'rsatmasida batafsil yozilgan [1]."
+   ]
+  },
+  {
+   "heading": "Faol xlor nazorati davriyligi",
+   "content": [
+    "Xlor saqlovchi preparatlarda faol xlor miqdorini laboratoriya nazorati kamida chorakda bir marta o'tkaziladi. Natriy gipoxlorit anolit eritmalari, ya'ni «STEL», «ELMA», «POKIZA» apparatlarida ishlab chiqariladigan eritmalar uchun nazorat oyiga kamida bir marta bajariladi. Bu davriylik xlor saqlovchi preparatlar va anolitga tegishli. Quruq kukunlarning konsentratsiyasi eritma tayyorlashdan oldin ham tekshiriladi [1].",
+    "Yangi avlod dezinfeksiya vositalari qo'llash ko'rsatmasiga muvofiq ishlatiladi, shu sababli ularning konsentratsiyasini tekshirish usuli va davriyligi ham ishlab chiqaruvchi ko'rsatmasidan olinadi. Bunday vositalar uchun sanitariya qoidalarida umumiy davriylik yozilmagan, indikator chiziqlari esa ko'rsatmada nomlangan bo'lsa qo'llanadi. Shu sababli xodim ko'rsatmadan tekshirish usulini aniqlaydi va natijani jurnalga yozadi [1]."
+   ]
+  },
+  {
+   "heading": "Ekspress nazorat indikatorlari",
+   "content": [
+    "Ishchi eritmalar konsentratsiyasini ekspress nazorat qilish «DEZIKONT» seriyasidagi indikatorlar bilan o'tkaziladi, ular faol xlorni xloramin, xlorli ohak, kalsiy va natriy gipoxlorit, neytral anolit hamda vodorod peroksid, lizoformin 3000, veltolen, septabik, bromosept 50 foizli eritma, bianol, samarovka, alaminol va septodor kabi vositalarda ekspress usulda aniqlaydi, ya'ni ularning konsentratsiyasi tez tekshiriladi [2].",
+    "Bu ro'yxat sterilizatsiya va dezinfeksiya bo'limi uchun nazorat vositalari qatorida beriladi, sterilizatsiya indikatorlari, azopiram, fenolftalein va Sudan III reaktivlari bilan birga. Indikatorlar eritma turini va ko'rsatma talab qilgan konsentratsiyani tekshirishga imkon beradi, shu sababli indikator turi har bir vositaga mos tanlanadi va ularning yaroqlilik muddati hisobga olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Ishchi eritmani ko'p marta ishlatish",
+   "content": [
+    "Ishchi eritmani ko'p marta ishlatishga ruxsat etilgan vositalarda uning tashqi ko'rinishi, ya'ni rangi va loyqaligi kuzatiladi yoki sifati ekspress testlar bilan tekshiriladi. Tashqi ko'rinish o'zgarishining dastlabki belgilarida va ekspress test manfiy natija berganda eritma darhol almashtiriladi, hatto uning yaroqlilik muddati tugamagan bo'lsa ham. Bu usul ko'p marta ishlatiladigan eritmalarda ayniqsa muhim [2].",
+    "Endoskoplar va ularning asboblarini tozalashda konsentratsiya, harorat, ishlov vaqti hamda eritmalarni ishlatish muddati va soni qo'llash ko'rsatmasidagi qiymatlarga qat'iy rioya qilinadi. Eritma tayyorlangandan keyin faqat shu qiymatlar doirasida ishlatiladi, belgilar paydo bo'lsa esa yaroqlilik muddatini kutmasdan almashtiriladi. Ko'rsatmada eritmaning ishlatilish muddati va soni cheklanishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Endoskop sterilizatsiyasi eritmalari",
+   "content": [
+    "Sterilizatsiya va yuqori darajali dezinfeksiya vositalarining ishchi eritmalari yaroqlilik muddati doirasida ko'p marta ishlatilganda faol modda miqdori oyiga kamida bir marta nazorat qilinadi. Faol modda normadan pasaysa yoki iflos bo'lish belgilari paydo bo'lsa, eritma almashtiriladi. Bu nazorat talab qilinadi, uni bajarish usuli sifatida indikator ham tanlanishi mumkin [1].",
+    "Endoskopni qayta ishlash yozuvlarida sterilizatsiya vositasi nomi, harorat, konsentratsiya, faol modda miqdori nazorati natijalari, ekspozitsiya va ishlov oxiri vaqti qayd etiladi. Eritma idishlari qopqoqli bo'lib, ustida vosita nomi, konsentratsiyasi, maqsadi, tayyorlangan sana va yaroqlilik muddati yoziladi. Tayyor vositalar uchun nomi va qo'llash boshlangan sana yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "O'choqli dezinfeksiya sifati",
+   "content": [
+    "O'choqli, ya'ni yakuniy dezinfeksiya sifati baholanganda dezinfeksiya vositasining qoldiq miqdori manfiy ekspress test natijasida 5 foizdan oshmasligi kerak. Shuningdek, patogen bo'lmagan mikroflora ijobiy surtmalarning 5 foizidan, dezinfeksiyali eritmalarning qoniqarsiz tahlillari esa olingan namunalarning 5 foizidan oshmasligi lozim. Bu mezonlar yakuniy dezinfeksiya qamrovi kamida 95 foizni tashkil etishi bilan birga qo'llanadi [3].",
+    "Qoniqarsiz natija olinsa, o'choqli dezinfeksiya qaytadan o'tkaziladi. Shu sababli eritma konsentratsiyasini ish boshlanishidan oldin tekshirish qayta ishlov ehtimolini kamaytiradi. Ekspress testlar eritma konsentratsiyasi va qoldiq miqdorni tezkor baholashga imkon beradi, bunda nazorat ishlov sifatini tasdiqlovchi muhim ko'rsatkich hisoblanadi. Qaytadan ishlov berish natijasi ham xuddi shu mezonlar bo'yicha baholanadi [3]."
+   ]
+  },
+  {
+   "heading": "Indikator chiziqlari majburiymi",
+   "content": [
+    "Sanitariya qoidalari xlor saqlovchi vositalar uchun indikator chiziqlaridan foydalanishni «mumkin» deb belgilaydi, shu sababli u umumiy majburiy talab sifatida yozilmagan. Talab qilinadigan narsa konsentratsiyani nazorat qilishning o'zi: preparatda chorakda bir marta, anolitda oyiga bir marta, endoskop eritmalarida oyiga kamida bir marta, bu qiymatlar esa preparat va vosita turiga qarab farqlanadi [1, 2].",
+    "Konsentratsiyani nazorat qilish usuli, ya'ni indikator chizig'i yoki laboratoriya usuli muassasa tomonidan tanlanadi, indikatorsiz laboratoriya usuli ham qabul qilinadi. Ekspress indikator tanlangan bo'lsa, u shu vositaga mos bo'lishi va ko'rsatmada nomlangan diapazonni qamrab olishi kerak. Natijalar jurnalda qayd etiladi, ya'ni nazorat yozma tasdiqlanadi va tekshiruv vaqtida ko'rsatiladi. Eritma tayyorlangan sana ham yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat natijalarini qayd etish",
+   "content": [
+    "Sterilizatsiya va dezinfeksiya bo'limida eritma konsentratsiyasi nazorati natijalari jurnallarda qayd etiladi. Endoskop uchun sterilizatsiya yozuvlari faol modda miqdori nazorati natijalarini ham o'z ichiga oladi. Bunday yozuvlar eritmaning haqiqiy konsentratsiyasi qaysi sanada va qanday ekanligini keyinchalik tasdiqlashga imkon beradi. Eritma almashtirilgan sana ham yozuvlarda saqlanadi [1, 2].",
+    "Tekshiruvlarda davolash-profilaktika muassasasining dezinfeksiya vositalari, qon va ishqor qoldig'ini aniqlovchi sinamalar hamda sterilizatsiya test-indikatorlari bilan ta'minlanganligi baholanadi. Shu sababli indikator chiziqlari va test-indikatorlarga ehtiyoj ham boshqa sarflanuvchi materiallar kabi hisobga olinadi va qayd etiladi, bunda ehtiyoj va ta'minlanganlik darajasi foizda, bo'limlar kesimida alohida yoziladi [4]."
+   ]
+  },
+  {
+   "heading": "Xalqaro amaliyot",
+   "content": [
+    "Qayta ishlatiladigan suyuq sterilant yoki yuqori darajali dezinfektantning faol moddasi minimal samarali konsentratsiyaga javob berishi muntazam tekshiriladi: eritma har ishlatish kuni yoki undan tez-tez mos kimyoviy indikator bilan sinab ko'riladi va natija hujjatlashtiriladi. Konsentratsiya minimal samarali darajadan past bo'lsa, eritma tashlanadi. Bu talab xavfi yuqori buyumlar, masalan endoskoplar uchun ayniqsa muhim [5].",
+    "Ishlab chiqaruvchi tavsiya etgan qayta ishlatish muddatidan, masalan ortoftalaldegid uchun 14 kundan, ortiq foydalanish mumkin emas. Suyuq kimyoviy sterilantlar sterillikni faqat tozalash oldin o'tkazilgan va konsentratsiya, ta'sir muddati, harorat hamda pH bo'yicha qoidalarga rioya qilingan taqdirda ta'minlaydi, shuning uchun indikator natijalari hal qiluvchi ahamiyatga ega [5]."
+   ]
+  },
+  {
+   "heading": "Eritmalarni belgilash va saqlash",
+   "content": [
+    "Ishchi eritma saqlanadigan idish zich yopiladigan qopqoqli bo'lib, ustida vosita nomi, konsentratsiyasi, maqsadi, tayyorlangan sana va yaroqlilik muddati yoziladi. Botirish uchun mo'ljallangan idishlarda ishlov beriladigan buyumlar soniga mos sath belgilari bo'ladi. Shunday belgilash eritmani darhol aniqlash va muddati o'tganini ko'rishga imkon beradi va xato ishlatish ehtimolini kamaytiradi [1].",
+    "Tara yorlig'i va ishchi eritma tayyorlash ko'rsatmasi vosita saqlanadigan butun davr mobaynida saqlanadi. Vositalarni tarqatishda tayyorlovchi rekvizitlari, tayyorlangan sana, nomi va maqsadi yozilgan yorliq ochilmaydi. Bu yozuvlar konsentratsiyani tekshirishda ham zarur, chunki tekshiruv natijasi ko'rsatmadagi qiymat bilan solishtiriladi. Vagondan tushirishda yorliq ochishdan oldin tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ishchi dezinfeksiyali eritmalar konsentratsiyasini indikator chiziqlari bilan nazorat qilish sanitariya qoidalarida «mumkin» usul sifatida berilgan, majburiy bo'lgani esa konsentratsiyani nazorat qilishning o'zi: xlor preparatlarida chorakda, anolitda oyiga, endoskop sterilizatsiyasi eritmalarida oyiga kamida bir marta. Indikator tanlanganda u vositaga mos bo'lishi va natija jurnalda qayd etilishi kerak [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN RUz № 0342-17. Kasalxona ichi infeksiyalari profilaktikasi (SanPiN RUz № 0304-12 o'rniga). Xlor saqlovchi dezinfeksiya vositalarining ishchi eritmalarini tayyorlash qoidalari, endoskoplarni qayta ishlash tartibi. Toshkent, 2017 (10.01.2017). xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "SanPiN № 0278-09. Davolash-profilaktika muassasalarida dezinfeksiya va sterilizatsiya tadbirlarini tashkil etish va nazorat qilish sanitariya qoidalari va normativlari (4-ilova, endoskoplarni dezinfeksiya va sterilizatsiya qilish bo'limi). Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 852.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 5-maydagi 8-son qarori bilan tasdiqlangan 0090-25-son SanQvaN. Dezinfeksiya tadbirlarini o'tkazish, dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni joylashtirish hamda ularning xonalari va jihozlariga, dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishga oid sanitariya qoidalari, normalari va gigiyena normativlari. Toshkent, 2025 (kuchga kirgan sana 04.09.2025). xayrullokomilov.uz/kutubxona, material ID 660.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2024-yil 15-yanvardagi 9-son buyrug'i bilan tasdiqlangan Davolash-profilaktika muassasalarida sanitariya-epidemiologik tekshiruvlar o'tkazish tartibi to'g'risidagi nizom va uning ilovalari. Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 292.",
+  "Rutala W.A., Weber D.J., HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities. CDC, 2008 (yangilanishlar bilan). https://stacks.cdc.gov/view/cdc/11560"
+ ]
+}
