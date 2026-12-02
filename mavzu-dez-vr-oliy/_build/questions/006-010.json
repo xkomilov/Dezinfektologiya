@@ -1,0 +1,312 @@
+{
+  "006": [
+    {
+      "q": "Ambulator qabul xonasida umumiy tozalashdan keyin kvartslash qancha muddat o'tkaziladi?",
+      "c": "30 daqiqa",
+      "w": ["20 daqiqa", "15 daqiqa", "45 daqiqa"],
+      "x": "«xona 30 daqiqa davomida kvartsga qilinadi»"
+    },
+    {
+      "q": "Umumiy tozalashda eritma tayyorlashda bir chelakka necha gramm xo'jalik sovuni qo'shiladi?",
+      "c": "50 gramm",
+      "w": ["25 gramm", "100 gramm", "75 gramm"],
+      "x": "«bir chelakka 50 gramm xo'jalik sovuni yoki 25 gramm yuvish kukuni qo'shib tayyorlanadi»"
+    },
+    {
+      "q": "Umumiy tozalash o'tkazishdan oldin xona necha daqiqa shamollatilishi shart?",
+      "c": "Kamida 20 daqiqa",
+      "w": ["Kamida 10 daqiqa", "Kamida 30 daqiqa", "Kamida 15 daqiqa"],
+      "x": "«Dastlab xona kamida 20 daqiqa shamollatiladi»"
+    },
+    {
+      "q": "Somatik profildagi davolash muassasalarida joriy tozalash kuniga necha marta o'tkaziladi?",
+      "c": "Uch marta",
+      "w": ["Ikki marta", "Besh marta", "Bir marta"],
+      "x": "«koridor va palatalarda joriy tozalash kuniga uch marta, shundan bir marta yuvish vositalari bilan o'tkaziladi»"
+    },
+    {
+      "q": "Aseptik rejimdagi xonalarda umumiy tozalash qanday davriylikda bajariladi?",
+      "c": "Haftada bir marta",
+      "w": ["Oyda bir marta", "Kuniga bir marta", "Ikki haftada bir marta"],
+      "x": "«Umumiy tozalash aseptik rejimdagi xonalarda haftada bir marta»"
+    },
+    {
+      "q": "Umumiy tozalashda dezinfeksiya eritmasining sarfi har kvadrat metr uchun qancha?",
+      "c": "100 millilitr",
+      "w": ["50 millilitr", "250 millilitr", "75 millilitr"],
+      "x": "«har kvadrat metr uchun 100 millilitr sarflanadi»"
+    },
+    {
+      "q": "Poliklinikaning jarrohlik kabinetida umumiy tozalash qanday davriylikda bajariladi?",
+      "c": "Haftada bir marta",
+      "w": ["Oyda bir marta", "Kuniga bir marta", "Har ikki haftada bir marta"],
+      "x": "«Umumiy tozalash haftada bir marta bajariladi»"
+    },
+    {
+      "q": "Ultrabinafsha nurlanishning eng kuchli bakteritsid ta'siri qaysi to'lqin uzunligi oralig'ida kuzatiladi?",
+      "c": "240-280 nanometr",
+      "w": ["290-310 nanometr", "200-230 nanometr", "320-360 nanometr"],
+      "x": "«eng kuchli bakteritsid ta'siri 240-280 nanometr oralig'ida kuzatiladi»"
+    },
+    {
+      "q": "Bakteritsid kameralarni dezinfeksiya yoki sterilizatsiya maqsadida ishlatish mumkinmi?",
+      "c": "Taqiqlanadi",
+      "w": ["Ruxsat etiladi", "Shifokor ruxsati bilan qo'llanadi", "Faqat dezinfeksiyada ruxsat etiladi"],
+      "x": "«Bu qurilmalarni dezinfeksiya yoki sterilizatsiya maqsadida ishlatish taqiqlanadi»"
+    },
+    {
+      "q": "Tug'ruq zalida kvartslash qancha muddat davom etadi?",
+      "c": "30 daqiqa",
+      "w": ["20 daqiqa", "60 daqiqa", "15 daqiqa"],
+      "x": "«sifatli joriy tozalash o'tkaziladi va 30 daqiqa davomida kvartslanadi»"
+    }
+  ],
+  "007": [
+    {
+      "q": "O'choqli dezinfeksiyada o'lat o'chog'idagi xona ishchi eritma bilan har kvadrat metrga necha millilitr hisobida ishlanadi?",
+      "c": "200 millilitr",
+      "w": ["100 millilitr", "400 millilitr", "50 millilitr"],
+      "x": "«xona 3-5 foizli faol xlor saqlovchi ishchi eritma bilan har kvadrat metrga 200 millilitr hisobida ishlanadi»"
+    },
+    {
+      "q": "O'lat o'chog'ida ishchi eritma bilan ishlangandan keyin ikkilamchi ishlov necha soatdan keyin o'tkaziladi?",
+      "c": "4 soat o'tgach",
+      "w": ["1 soat o'tgach", "2 soat o'tgach", "6 soat o'tgach"],
+      "x": "«1 soat ushlab turiladi va 4 soatdan keyin ikkilamchi ishlov o'tkaziladi»"
+    },
+    {
+      "q": "Ta'lim tashkilotlarida dezinfeksiya uchun qaysi xavf sinfidagi vositalar ishlatiladi?",
+      "c": "Faqat IV xavf sinfi",
+      "w": ["Faqat III xavf sinfi", "II-III xavf sinflari", "I-IV xavf sinflari"],
+      "x": "«ta'lim tashkilotlarida faqat IV xavf sinfidagi vositalar ishlatiladi»"
+    },
+    {
+      "q": "Sil bo'limida dezinfeksiya rejimi qaysi eng chidamli mikroorganizmni hisobga olib tanlanadi?",
+      "c": "Mikobakteriyalar",
+      "w": ["Viruslar", "Candida zamburug'lari", "Bakteriya sporalari"],
+      "x": "«sil muassasalarida esa mikobakteriyalar»"
+    },
+    {
+      "q": "Vabo o'chog'ida pol, devor va mebelga ishlatiladigan eritma sarf normasi qancha?",
+      "c": "0,3 litr kvadrat metrga",
+      "w": ["0,5 litr kvadrat metrga", "0,2 litr kvadrat metrga", "1,0 litr kvadrat metrga"],
+      "x": "«eritma sarf normasi 0,3 litr kvadrat metrga teng bo'lgan holda sepiladi»"
+    },
+    {
+      "q": "Sintetik matodan tayyorlangan mahsulotlar 1 foizli sovun-soda eritmasida necha daqiqa qaynatiladi?",
+      "c": "15 daqiqa",
+      "w": ["30 daqiqa", "10 daqiqa", "20 daqiqa"],
+      "x": "«Sintetik matodan tayyorlangan mahsulotlar 1 foizli sovun-soda eritmasida 15 daqiqa qaynatiladi»"
+    },
+    {
+      "q": "O'choqli dezinfeksiya sifatini baholashda musbat natijali surtmalarda patogen bo'lmagan mikroflora necha foizdan oshmasligi kerak?",
+      "c": "5 foiz",
+      "w": ["10 foiz", "3 foiz", "15 foiz"],
+      "x": "«musbat natijali surtmalarda patogen bo'lmagan mikroflora 5 foizdan, vosita qoldig'i manfiy ekspress testda 5 foizdan oshmasligi kerak»"
+    },
+    {
+      "q": "Bemor ajralmalari va ovqat qoldiqlari uchun quruq xlor saqlovchi preparat qanday nisbatda sepiladi?",
+      "c": "1:5 nisbat",
+      "w": ["1:2 nisbat", "1:10 nisbat", "1:3 nisbat"],
+      "x": "«quruq xlor saqlovchi preparat 1:5 nisbatda, ya'ni bir kilogramm yoki litr chiqindiga 200 gramm preparat sepiladi»"
+    },
+    {
+      "q": "O'choqli dezinfeksiya bemor shifoxonaga yotqizilgan paytdan boshlab necha soat ichida o'tkazilishi kerak?",
+      "c": "24 soat",
+      "w": ["12 soat", "48 soat", "6 soat"],
+      "x": "«bemor shifoxonaga yotqizilgan paytdan 24 soat ichida o'tkazilishi»"
+    },
+    {
+      "q": "Silda bitta o'choqda yakuniy dezinfeksiya uchun natriy gipoxloridning necha foizli eritmasidan bir litr sarflanadi?",
+      "c": "3 foizli eritma",
+      "w": ["0,5 foizli eritma", "5 foizli eritma", "2 foizli eritma"],
+      "x": "«silda 3 foizlisidan bir litr»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanishni qaysi sanitariya qoidalari tartibga soladi?",
+      "c": "0090-25-son SanQvaN",
+      "w": ["0342-17-son SanPiN", "0081-98-son sanitariya qoidalari", "0280-09-son sanitariya qoidalari"],
+      "x": "«Dezinfeksiya vositalarini saqlash, tashish va ulardan foydalanish 0090-25-son SanQvaN bilan tartibga solinadi»"
+    },
+    {
+      "q": "Omborxona devori qanday talab qilinadi?",
+      "c": "Silliq va suvalgan",
+      "w": ["Bo'yalgan va zichtirilgan", "Nam o'tkazmaydigan", "Tekis va qattiq"],
+      "x": "«devorlari silliq va suvalgan, poli sementlangan yoki asfaltlangan bo'lishi lozim»"
+    },
+    {
+      "q": "Dezinfeksiya vositalarini saqlash uchun omborxona poli qanday bo'lishi kerak?",
+      "c": "Sementlangan yoki asfaltlangan",
+      "w": ["Taxtalangan yoki laminatlangan", "Qoplamasiz va ixcham", "Nam o'tkazmaydigan qoplama"],
+      "x": "«poli sementlangan yoki asfaltlangan bo'lishi lozim»"
+    },
+    {
+      "q": "Kalsiylangan sodaning taralarni tozalash uchun ishlatiladigan eritmasi qanday foizda tayyorlanadi?",
+      "c": "3-5 foizli eritma",
+      "w": ["1-2 foizli eritma", "7-10 foizli eritma", "10-15 foizli eritma"],
+      "x": "«kalsiylangan sodaning 3-5 foizli eritmasi bilan yuviladi, bunda har 10 litr suvga 300-500 gramm soda olinadi»"
+    },
+    {
+      "q": "Soda eritmasi tarada kamida qancha muddat turishi kerak?",
+      "c": "6 soat",
+      "w": ["1 soat", "3 soat", "12 soat"],
+      "x": "«Eritma tarada kamida 6 soat turishi kerak»"
+    },
+    {
+      "q": "Qabul va tarqatish jurnalida qaysi ma'lumotlar ko'rsatiladi?",
+      "c": "Vosita nomi, kelib tushgan vaqt, miqdori, yaroqlilik muddati, tarqatilgan miqdor va qoldiq",
+      "w": ["Vosita nomi, miqdori va sarflangan sana", "Xodim ismi, sarflangan miqdor va qoldiq", "Vosita nomi, konsentratsiya va saqlash joyi"],
+      "x": "«Qabul va tarqatish jurnalida vosita nomi, kelib tushgan vaqt, qayerdan kelgani, miqdori, yaroqlilik muddati, tarqatilgan miqdor, kimga va qachon berilgani hamda qoldiq ko'rsatiladi»"
+    },
+    {
+      "q": "Vosita teriga tushganda necha daqiqa ko'p suv bilan yuviladi?",
+      "c": "15-20 daqiqa",
+      "w": ["5-10 daqiqa", "30-40 daqiqa", "2-3 daqiqa"],
+      "x": "«Vosita teriga tushsa, 15-20 daqiqa ko'p suv bilan yuviladi»"
+    },
+    {
+      "q": "Ko'zga vosita tushganda qanday eritma qo'llaniladi?",
+      "c": "Suv yoki 2 foizli soda eritmasi",
+      "w": ["3 foizli bor kislota eritmasi", "0,9 foizli natriy xlorid eritmasi", "Vodorod peroksid eritmasi"],
+      "x": "«Ko'zga tushganda ko'zlar 15-20 daqiqa suv yoki 2 foizli soda eritmasi bilan yuviladi»"
+    },
+    {
+      "q": "Davolash muassasasi bo'limlarida dezinfeksiya vositalari kimlar kira olmaydigan joyda saqlanadi?",
+      "c": "Bolalar va dezinfeksiya bilan shug'ullanmaydigan shaxslar",
+      "w": ["Begona shaxslar va barcha xodimlar", "Hamshiralar va yordamchi xodimlar", "Faqat bolalar"],
+      "x": "«bolalar va dezinfeksiya bilan shug'ullanmaydigan shaxslar kira olmaydigan joyda»"
+    },
+    {
+      "q": "Ortib qolgan dezinfeksiya vositalari ish kuni oxirida qayerga olib ketiladi?",
+      "c": "Omborxona",
+      "w": ["Dezinfeksiya xonasi", "Sterilizatsiya bo'limi", "Xizmat xonasi"],
+      "x": "«qayta ishlangandan keyin ortib qolgan vositalar ish kuni oxirida omborxonaga qaytariladi»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Joriy tozalashda dezinfeksiya eritmasining sarfi har kvadrat metr uchun qancha?",
+      "c": "100 millilitr",
+      "w": ["50 millilitr", "250 millilitr", "75 millilitr"],
+      "x": "«Dezinfeksiya eritmasining sarfi har kvadrat metr yuza uchun 100 millilitr»"
+    },
+    {
+      "q": "Umumiy tozalashda ikki chelak usulida birinchi chelakda nima bo'ladi?",
+      "c": "0,5 foizli xlor saqlovchi dezinfektantdan yuvuvchi kompleks",
+      "w": ["Toza suv", "Xo'jalik sovuni eritmasi", "Vodorod peroksid eritmasi"],
+      "x": "«Birinchi chelakda 0,5 foizli xlor saqlovchi dezinfektantdan yuvuvchi kompleks tayyorlanadi»"
+    },
+    {
+      "q": "Dezinfeksiya vositalarini almashtirishning tavsiya etilgan davriyligi qanday?",
+      "c": "Haftalik tartib",
+      "w": ["Kunlik tartib", "Ikki haftalik tartib", "Choraklik tartib"],
+      "x": "«tavsiya etilgan almashtirish bir kun ichida emas, haftalik asosda o'tkaziladi»"
+    },
+    {
+      "q": "Anaerob infeksiya bo'limlarida vodorod peroksid qanday konsentratsiyada qo'llanadi?",
+      "c": "7 foizli eritma",
+      "w": ["3 foizli eritma", "1 foizli eritma", "10 foizli eritma"],
+      "x": "«Vodorod peroksid anaerob infeksiya bo'limlarida 7 foizli eritma ko'rinishida, 0,5 foiz yuvuvchi vosita bilan qo'llanadi»"
+    },
+    {
+      "q": "Almashtiriladigan dezinfeksiya vositalari guruhlariga nimalar kiradi?",
+      "c": "Xlor saqlovchi, vodorod peroksid asosidagi vositalar va boshqa ruxsat etilgan dezinfektantlar",
+      "w": ["Xlor saqlovchi va spirt asosidagi vositalar", "Vodorod peroksid va fenol asosidagi vositalar", "Spirt va xlor saqlovchi vositalar"],
+      "x": "«Almashtirishda uch xil guruh nazarda tutiladi: xlor saqlovchi vositalar, vodorod peroksid asosidagi vositalar va boshqa ruxsat etilgan dezinfektantlar»"
+    },
+    {
+      "q": "Alohida idishlar tibbiy buyumlardan tashqari yana qaysi ob'ektlar zararsizlantirish uchun talab etiladi?",
+      "c": "Sirtlar, jihozlar, tozalash materiali hamda B va V sinf chiqindilari",
+      "w": ["Sirtlar, jihozlar va asboblar", "B va V sinf chiqindilari va jarohat materiallari", "Tozalash materiallari va steril asboblar"],
+      "x": "«tibbiy buyumlarni dezinfeksiya qilish, xonalardagi sirtlar va jihozlarni ishlash, tozalash materialini zararsizlantirish hamda B va V sinf chiqindilarini zararsizlantirish uchun»"
+    },
+    {
+      "q": "Dezinfeksiya vositasiga ehtiyojni hisoblaydigan ishchi guruhni kim tuzadi?",
+      "c": "Bosh shifokor",
+      "w": ["Bosh hamshira", "Epidemiolog", "Dorixona mudiri"],
+      "x": "«bosh shifokor buyrug'i bilan ishchi guruh tuziladi»"
+    },
+    {
+      "q": "Hisob-kitobda bitta vanna necha kvadrat metr deb olinadi?",
+      "c": "3 kvadrat metr",
+      "w": ["1 kvadrat metr", "2 kvadrat metr", "5 kvadrat metr"],
+      "x": "«bitta vanna 3 kvadrat metr, unitaz va lavabo 0,5 kvadrat metr, dush tagligi 1 kvadrat metr hisoblanadi»"
+    },
+    {
+      "q": "Umumiy tozalash kvartslanishdan oldin xona necha daqiqa shamollatiladi?",
+      "c": "Kamida 20 daqiqa",
+      "w": ["Kamida 10 daqiqa", "Kamida 30 daqiqa", "Kamida 5 daqiqa"],
+      "x": "«avval xona kamida 20 daqiqa shamollatiladi»"
+    },
+    {
+      "q": "Umumiy tozalashning so'nggi bosqichi nima?",
+      "c": "30 daqiqa kvartslash",
+      "w": ["Toza suv bilan artish", "Yuvuvchi eritma bilan tozalash", "Ikkinchi marta dezinfeksiya"],
+      "x": "«so'ng toza suv bilan ho'llangan latta bilan o'tiladi va 30 daqiqa kvartslanadi»"
+    }
+  ],
+  "010": [
+    {
+      "q": "Stetoskop va o'lchov lentasi qaysi xavf toifasidagi buyumlar hisoblanadi?",
+      "c": "Past xavfli buyumlar toifasi",
+      "w": ["Yuqori xavfli buyumlar toifasi", "O'rta xavfli buyumlar toifasi", "Steril toifadagi buyumlar"],
+      "x": "«Butun teriga tegadigan stetoskop, qon bosimi manjetasi va elektrokardiograf simlari past xavfli buyumlar toifasiga kiradi»"
+    },
+    {
+      "q": "Teri va shilliq qavatni shikastlashi mumkin bo'lgan ko'p martalik buyumlarga qanday ishlov beriladi?",
+      "c": "Dezinfeksiya, sterilizatsiyaoldi tozalash va sterilizatsiya",
+      "w": ["Nam tozalash va qo'l gigiyenasi", "Dezinfeksiya va quruq saqlash", "Yuvib quritib saqlash"],
+      "x": "«joyida dezinfeksiya qilinadi, so'ngra sterilizatsiyaoldi tozalash va sterilizatsiyadan o'tadi»"
+    },
+    {
+      "q": "Kimyoviy usulda sterilizatsiyadan keyin buyum filtrli steril qutida qancha muddatdan oshirmay saqlanishi mumkin?",
+      "c": "3 sutka",
+      "w": ["7 sutka", "1 sutka", "5 sutka"],
+      "x": "«filtrli steril qutida 3 sutkadan oshmagan muddatda saqlanishi mumkin»"
+    },
+    {
+      "q": "Anaerob infeksiya bo'limida tungi stol qanday eritma bilan artiladi?",
+      "c": "0,5 foiz yuvuvchi vosita qo'shilgan 7 foizli vodorod peroksid eritmasi",
+      "w": ["0,5 foizli xlor saqlovchi eritma", "3 foizli xlor eritmasi", "1 foizli vodorod peroksid eritmasi"],
+      "x": "«karavot va tungi stol 0,5 foiz yuvuvchi vosita qo'shilgan 7 foizli vodorod peroksid eritmasi bilan ho'llangan latta bilan artiladi»"
+    },
+    {
+      "q": "Ko'p martalik turniketga qon tushganda nima qilish shart?",
+      "c": "Uni zararsizlantirish",
+      "w": ["Uni alohida qopga o'rash", "Uni utilizatsiya qilish", "Uni sterilizatsiyadan o'tkazish"],
+      "x": "«Ko'p martalik turniketga qon yoki boshqa biologik suyuqlik tushsa, uni zararsizlantirish shart»"
+    },
+    {
+      "q": "Termometrlar ishlatilgandan so'ng qanday saqlanadi?",
+      "c": "Sovunli suv bilan yuviladi, quruq holda saqlanadi",
+      "w": ["Xlor eritmasiga solib, nam holda saqlanadi", "Steril qopga o'rab saqlanadi", "Ultrabinafsha kamerada saqlanadi"],
+      "x": "«Termometrlar ishlatilgandan so'ng sovunli suv bilan yuviladi va quruq holda saqlanadi»"
+    },
+    {
+      "q": "Bir martalik shpatel bo'lmaganda ko'p martalik shpatel qanday eritma bilan zararsizlantiriladi?",
+      "c": "0,5 foizli xlorli eritmada 10 daqiqa",
+      "w": ["3 foizli vodorod peroksidda 15 daqiqa botirish", "Spirt bilan artib quritish", "Issiq suvda 30 daqiqa qaynatish"],
+      "x": "«ko'p martalik shpatel va boshqa tibbiy asboblar 0,5 foizli xlorli eritmaga 10 daqiqa botirib zararsizlantiriladi»"
+    },
+    {
+      "q": "Qon bilan ifloslangan yuzada qaysi faollikka ega vosita qo'llanadi?",
+      "c": "Tuberkulotsid faollikka ega vosita yoki gipoxlorit eritmasi",
+      "w": ["Sovun va suv bilan tozalash", "Spirt asosidagi vosita", "Vodorod peroksid eritmasi"],
+      "x": "«Qon bilan ifloslangan yuzalarda tuberkulotsid faollikka ega vosita yoki gipoxlorit eritmasi qo'llanadi»"
+    },
+    {
+      "q": "Ultrabinafsha lampali bakteritsid kameralarni qanday maqsadda ishlatish taqiqlanadi?",
+      "c": "Dezinfeksiya yoki sterilizatsiya maqsadi",
+      "w": ["Asboblarni saqlash maqsadi", "Ikkilamchi ifloslanishni kamaytirish maqsadi", "Steril asboblarni saqlash maqsadi"],
+      "x": "«Bunday kamerani dezinfeksiya yoki sterilizatsiya uchun qo'llash taqiqlanadi»"
+    },
+    {
+      "q": "Mebel qon bilan ifloslanganda qanday amal bajariladi?",
+      "c": "Dezinfeksiya eritmasiga ho'llangan latta bilan darhol artiladi",
+      "w": ["Kamerali dezinfeksiyaga yuboriladi", "Alohida qopga o'rab olib chiqiladi", "Quruq latta bilan artiladi, keyin shamollatiladi"],
+      "x": "«Mebel, inventar yoki priborlar qon va sekretlar bilan ifloslansa, ularni darhol latta, paxta yoki doka tamponlari bilan, dezinfeksiya eritmasiga yaxshilab ho'llab artish kerak»"
+    }
+  ]
+}
