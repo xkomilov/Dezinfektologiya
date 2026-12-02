@@ -1,0 +1,312 @@
+{
+  "001": [
+    {
+      "q": "Tibbiy asboblarni kundalik dezinfeksiya qilish uchun qanday konsentratsiyali xlor saqlovchi eritma qo'llanadi?",
+      "c": "0,5 foizli xlor saqlovchi eritma",
+      "w": ["3 foizli xlor saqlovchi eritma", "7 foizli xlor saqlovchi eritma", "1 foizli xlor saqlovchi eritma"],
+      "x": "«Amaldagi sanitariya qoidalari asboblarni ishlatilgandan keyin darhol 0,5 foizli xlor saqlovchi eritmada dezinfeksiya qilishni talab qiladi»"
+    },
+    {
+      "q": "Asbobni 0,5 foizli xlor saqlovchi eritmada necha daqiqa ushlab turish kerak?",
+      "c": "10 daqiqa",
+      "w": ["20 daqiqa", "5 daqiqa", "15 daqiqa"],
+      "x": "«Eritmada ushlab turish muddati 10 daqiqa»"
+    },
+    {
+      "q": "Anaerob infeksiyali bo'limda tibbiy asboblar qanday eritmaga va necha daqiqaga botiriladi?",
+      "c": "7 foizli vodorod peroksid eritmasiga 70 daqiqaga",
+      "w": ["0,5 foizli xlor saqlovchi eritmaga 10 daqiqaga", "3 foizli xlorli eritmaga 30 daqiqaga", "5 foizli lizol eritmasiga 15 daqiqaga"],
+      "x": "«Operatsiya yoki bog'lashdan keyin barcha tibbiy asboblar 0,5 foiz yuvuvchi vosita qo'shilgan 7 foizli vodorod peroksid eritmasiga 70 daqiqaga botiriladi»"
+    },
+    {
+      "q": "Sil kasalxonalarida dezinfeksiya rejimi qaysi mikroorganizmga qarab tanlanadi?",
+      "c": "Mikobakteriyalarga",
+      "w": ["Viruslarga", "Candida zamburug'lariga", "Sporali shakllarga"],
+      "x": "«Sil kasalxonalarida rejim mikobakteriyalarga nisbatan tanlanadi, chunki ular boshqa mikroblarga qaraganda kimyoviy ta'sirga bardoshliroq»"
+    },
+    {
+      "q": "Sterilizatsiyaoldi tozalash qaysi joyda bajarilishi taqiqlanadi?",
+      "c": "Davolash bo'limlari va operatsiya bloklarida",
+      "w": ["Markazlashtirilgan sterilizatsiya bo'limida", "Qabul bo'limida", "Laboratoriyada"],
+      "x": "«Bu bosqich faqat markazlashtirilgan sterilizatsiya bo'limida bajariladi, davolash bo'limlarida, operatsiya bloklarida va bog'lov xonalarida uni o'tkazish taqiqlanadi»"
+    },
+    {
+      "q": "Kimyoviy eritmada ishlov berishda buyum ustidagi eritma qatlami kamida qancha bo'lishi kerak?",
+      "c": "Kamida bir santimetr",
+      "w": ["Kamida to'rt santimetr", "Kamida ikki santimetr", "Kamida yarim santimetr"],
+      "x": "«Eritma qatlami buyum ustida kamida bir santimetr bo'lishi lozim»"
+    },
+    {
+      "q": "Qulfli qismli asboblar eritmaga qanday holatda solinadi?",
+      "c": "Ochiq holda solinadi va eritmada bir necha marta harakatlantiriladi",
+      "w": ["Yopiq holatda solinadi va ta'sir muddati kutiladi", "Qismlarga ajratilmay bir butun solinadi", "Avval qaynatilgach eritmaga solinadi"],
+      "x": "«Qulfli qismlari bor asboblar ochiq holda namlanadi va eritmada bir necha marta harakatlantiriladi»"
+    },
+    {
+      "q": "Siydik tekshirilgan laboratoriya idishi qaysi eritmaga necha daqiqaga botiriladi?",
+      "c": "0,5 foizli xlorli eritmaga 10 daqiqaga",
+      "w": ["3 foizli xlorli eritmaga 20 daqiqaga", "7 foizli peroksid eritmasiga 70 daqiqaga", "5 foizli lizol eritmasiga 15 daqiqaga"],
+      "x": "«Siydik tekshirilgan laboratoriya idishi 0,5 foizli xlorli eritmaga 10 daqiqaga botiriladi, so'ng yuviladi va quritiladi»"
+    },
+    {
+      "q": "Anaerob infeksiyada muqobil usul sifatida asboblar necha daqiqa qaynatiladi?",
+      "c": "Qaynash boshlanganidan keyin 20 daqiqa",
+      "w": ["Qaynash boshlanganidan keyin 10 daqiqa", "Qaynash boshlanganidan keyin 60 daqiqa", "Qaynash boshlanganidan keyin 30 daqiqa"],
+      "x": "«Muqobil usul sifatida asboblar qaynash boshlanganidan keyin 20 daqiqa qaynatiladi»"
+    },
+    {
+      "q": "Dezinfeksiya vositasining xavf sinfi ta'lim tashkilotlarida qanday bo'lishi shart?",
+      "c": "Faqat IV sinf",
+      "w": ["Faqat I sinf", "III va IV sinfning istalgan biri", "Faqat II sinf"],
+      "x": "«Ta'lim tashkilotlarida faqat IV sinfdagi vositalardan foydalaniladi»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Profilaktik dezinfeksiya tadbirlari obyektlarda qanchalik tez-tez o'tkaziladi?",
+      "c": "Oyda bir marta",
+      "w": ["Har ikki haftada bir marta", "Epidemik mavsumda bir marta", "Har ikki oyda bir marta"],
+      "x": "«Profilaktik dezinfeksiya tadbirlari obyektlarda oyda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Jamoat binolari va joylashtirish vositalarida dezinseksiya qanchalik tez-tez o'tkaziladi?",
+      "c": "Oyda bir marta",
+      "w": ["Har ikki haftada bir marta", "Har ikki oyda bir marta", "Bahor, yoz va kuz fasllarida bir marta"],
+      "x": "«Jamoat binolari va joylashtirish vositalarida dezinseksiya oyda bir marta o'tkazilishi zarur»"
+    },
+    {
+      "q": "Sanoat obyektlarida dezinseksiya qanchalik tez-tez amalga oshiriladi?",
+      "c": "Har uch oyda bir marta",
+      "w": ["Oyda bir marta", "Har ikki oyda bir marta", "Epidemik ko'rsatkichlarga qarab"],
+      "x": "«Boshqa turdagi sanoat obyektlarida dezinseksiya tadbirlari har uch oyda bir marta amalga oshiriladi»"
+    },
+    {
+      "q": "Chiqindi idishlarida kemiruvchilarning paydo bo'lishini oldini olish uchun deratizatsiya qanchalik tez-tez o'tkaziladi?",
+      "c": "Oyda bir marta",
+      "w": ["Har ikki haftada bir marta", "Har ikki oyda bir marta", "Epidemik ko'rsatkichlarga qarab"],
+      "x": "«Qattiq maishiy chiqindi solinadigan idishlarda kemiruvchilar paydo bo'lishining oldini olish uchun deratizatsiya oyda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Chivinlarga qarshi dezinseksiya qaysi oylarida o'tkazilishi lozim?",
+      "c": "Aprel, may va avgust oylarida",
+      "w": ["Mart, aprel va may oylarida", "Iyun, iyul va sentyabr oylarida", "May, iyun va iyul oylarida"],
+      "x": "«Chivinlarga qarshi dezinseksiya tadbirlari epidemik mavsumda atrof-muhit haroratiga qarab aprel, may va avgust oylarida o'tkazilishi lozim»"
+    },
+    {
+      "q": "Bir oy davomida birorta xonada ham hasharot uchramasa, joy qanday toifaga kiritiladi?",
+      "c": "Hasharotlardan tozalangan toifaga",
+      "w": ["Dezinseksiya o'tkazilgan toifaga", "Profilaktik nazorat toifasiga", "Qoniqarli sanitariya holatidagi toifaga"],
+      "x": "«Bir oy davomida obyektning birorta xonasida ham hasharot uchramasa, joy hasharotlardan tozalangan toifaga kiritiladi»"
+    },
+    {
+      "q": "Obyektlarning necha foizida hasharotlar aniqlansa, to'liq dezinseksiya qaytadan o'tkaziladi?",
+      "c": "20 foizidan ortig'ida",
+      "w": ["10 foizidan ortig'ida", "50 foizidan ortig'ida", "5 foizidan ortig'ida"],
+      "x": "«Obyektlarning 20 foizidan ortig'ida hasharotlar yoki ularning to'dalari aniqlansa, obyektda to'liq dezinseksiya qaytadan o'tkaziladi»"
+    },
+    {
+      "q": "Burgalarga qarshi ishlov samaradorligi qoniqarsiz deb baholanishi uchun bir kunda bir kartonga nechta burga tushishi kerak?",
+      "c": "10 va undan ortiq",
+      "w": ["3 dan 10 tagacha", "2 tadan oshsa", "5 tadan oshsa"],
+      "x": "«Bir kunda bitta kartonga ikkitadan ko'p burga tushmasa ishlov samarali, 3 dan 10 tagacha bo'lsa qoniqarli, 10 va undan ortiq bo'lsa qoniqarsiz deb baholanadi»"
+    },
+    {
+      "q": "Aholi yashamaydigan hududlarda deratizatsiya samaradorligini baholashda kemiruvchilar sonining qancha kamayishi inobatga olinadi?",
+      "c": "80 foiz va undan ko'p kamayishi",
+      "w": ["50 foiz va undan ko'p kamayishi", "60 foiz va undan ko'p kamayishi", "95 foiz va undan ko'p kamayishi"],
+      "x": "«Aholi yashamaydigan hududlarda kemiruvchilar sonining 80 foiz va undan ko'p kamayishi inobatga olinadi»"
+    },
+    {
+      "q": "Agar kemiruvchilarga yoyilgan xo'rakka necha haftadan ortiq tegilmasa, kemiruvchi yo'q hisoblanadi?",
+      "c": "Ikki haftadan ortiq",
+      "w": ["Bir haftadan ortiq", "Uch haftadan ortiq", "Bir oydan ortiq"],
+      "x": "«Agar vositaga ikki haftadan ortiq tegilmasa, kemiruvchi yo'q hisoblanadi»"
+    }
+  ],
+  "003": [
+    {
+      "q": "Sanitariya-epidemiologik xizmat dezinfeksiya bo'limlari qaysi boshqarmalarda faoliyat yuritadi?",
+      "c": "Viloyatlar va Toshkent shahar boshqarmalarida",
+      "w": ["Faqat tuman va shahar boshqarmalarida", "Respublika va mintaqa boshqarmalarida", "Faqat shahar boshqarmalarida"],
+      "x": "«Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalarida dezinfeksiya bo'limlari faoliyat yuritadi»"
+    },
+    {
+      "q": "Dezinfeksiya xizmatini amalga oshiruvchi tashkilotda mutaxassislar xonasida bitta ish joyiga qancha kvadrat metr ajratiladi?",
+      "c": "6 kvadrat metr",
+      "w": ["4 kvadrat metr", "8 kvadrat metr", "10 kvadrat metr"],
+      "x": "«Mutaxassislar xonasida bitta ish joyiga 6 kvadrat metr ajratiladi, xonaning umumiy maydoni 12 kvadrat metrdan kam bo'lmasligi kerak»"
+    },
+    {
+      "q": "Dezinfeksiya xizmatini amalga oshiruvchi tashkilotlarni qaysi binolarda joylashtirishga yo'l qo'yilmaydi?",
+      "c": "Jamoat binolarida",
+      "w": ["Tibbiy muassasalarda", "Transport infratuzilmasi binolarida", "Chegara o'tkazish punktlarida"],
+      "x": "«Bunday tashkilotlarni jamoat binolarida joylashtirishga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Dezinfeksiya bo'limiga kim rahbarlik qiladi?",
+      "c": "Boshqarma boshlig'i tayinlagan vrach-epidemiolog",
+      "w": ["Bosh sanitariya shifokori", "Bo'lim mutaxassislari tomonidan saylangan xodim", "Muassasa bosh shifokori"],
+      "x": "«Bo'limga boshqarma boshlig'i tayinlagan vrach-epidemiolog rahbarlik qiladi»"
+    },
+    {
+      "q": "Yuqumli kasallik o'chog'ida o'choqli dezinfeksiya bemor evakuatsiyasidan so'ng necha soat ichida o'tkazilishi kerak?",
+      "c": "24 soat ichida",
+      "w": ["6 soat ichida", "48 soat ichida", "72 soat ichida"],
+      "x": "«Tadbir bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan ajratilgan paytdan 24 soat ichida o'tkazilishi va o'choqning kamida 95 foizini qamrab olishi kerak»"
+    },
+    {
+      "q": "O'choqli dezinfeksiya o'choqning kamida necha foizini qamrab olishi kerak?",
+      "c": "Kamida 95 foizini",
+      "w": ["Kamida 70 foizini", "Kamida 80 foizini", "Kamida 50 foizini"],
+      "x": "«Tadbir bemor shifoxonaga yotqizilgan yoki uyushgan jamoadan ajratilgan paytdan 24 soat ichida o'tkazilishi va o'choqning kamida 95 foizini qamrab olishi kerak»"
+    },
+    {
+      "q": "Profilaktik dezinfeksiya sifatini baholashda tuman yoki shahar markazidan olingan surtmalarda E. coli qancha foizgacha aniqlansa, tadbir sifatli hisoblanadi?",
+      "c": "5 foizgacha",
+      "w": ["10 foizgacha", "1 foizgacha", "3 foizgacha"],
+      "x": "«Tuman yoki shahar markazidan olingan surtmalarda E. coli 5 foizgacha, olis va chekka hududlardan olinganlarda 3 foizgacha aniqlansa, tadbir sifatli o'tkazilgan hisoblanadi»"
+    },
+    {
+      "q": "Dezinfeksiya xizmatini amalga oshiruvchi tashkilotda deratizatsiya uchun xo'rak va eritma tayyorlash xonasi kamida qancha bo'lishi lozim?",
+      "c": "Kamida 12 kvadrat metr",
+      "w": ["Kamida 6 kvadrat metr", "Kamida 20 kvadrat metr", "Kamida 8 kvadrat metr"],
+      "x": "«Deratizatsiya uchun xo'rak va eritma tayyorlash xonasi ham kamida 12 kvadrat metr bo'lishi lozim»"
+    },
+    {
+      "q": "O'choqli dezinfeksiyadan so'ng shaxsiy himoya vositalari qayerda qoldiriladi?",
+      "c": "Iflos va toza zonalar oralig'idagi bufer zonasida",
+      "w": ["Dezinfeksiya bo'limining ombor xonasida", "Kasalxona kir yuvish xonasida", "Asosiy kirish dhlizida"],
+      "x": "«O'choqli dezinfeksiyadan so'ng shaxsiy himoya vositalari iflos va toza zonalar oralig'idagi ajratilgan xonada, ya'ni bufer zonasida qoldiriladi»"
+    },
+    {
+      "q": "Dezinfeksiya vositalari bilan ishlashga necha yoshdan kichik shaxslarga yo'l qo'yilmaydi?",
+      "c": "18 yoshga to'lmagan shaxslarga",
+      "w": ["16 yoshga to'lmagan shaxslarga", "21 yoshga to'lmagan shaxslarga", "14 yoshga to'lmagan shaxslarga"],
+      "x": "«Muassasa sharoitida dezinfeksiya vositalari bilan ishlashga 18 yoshga to'lmagan shaxslar yo'l qo'yilmaydi»"
+    }
+  ],
+  "004": [
+    {
+      "q": "Tibbiy asboblarni dezinfeksiyalashda ishlatiladigan eritma qanday nomlanadi?",
+      "c": "Dezinfeksiyalovchi ishchi eritma",
+      "w": ["Ona eritma", "Yuvuvchi eritma", "Sterilizatsiya eritmasi"],
+      "x": "«Tibbiy asboblarni dezinfeksiyalash uchun suvda kerakli konsentratsiyagacha tayyorlangan dezinfeksiya vositasi ishlatiladi va u dezinfeksiyalovchi ishchi eritma deb ataladi»"
+    },
+    {
+      "q": "Tibbiy asbobni dezinfeksiya qilishda eng ko'p ishlatiladigan eritma qanday konsentratsiyaga ega?",
+      "c": "0,5 foizli xlor saqlovchi ishchi eritma",
+      "w": ["3 foizli xlor saqlovchi ishchi eritma", "7 foizli vodorod peroksid eritmasi", "5 foizli lizol eritmasi"],
+      "x": "«Tibbiy asbobni dezinfeksiya qilishda eng ko'p ishlatiladigan eritma xlor saqlovchi preparatning 0,5 foizli ishchi eritmasidir»"
+    },
+    {
+      "q": "Anaerob infeksiya bo'limida asboblar qanday eritmaga va necha daqiqaga botiriladi?",
+      "c": "7 foizli peroksid eritmasiga 70 daqiqaga",
+      "w": ["0,5 foizli xlorli eritmaga 10 daqiqaga", "5 foizli lizol eritmasiga 15 daqiqaga", "3 foizli xlorli eritmaga 20 daqiqaga"],
+      "x": "«Anaerob infeksiya bo'limida asboblar 0,5 foiz yuvuvchi vosita qo'shilgan 7 foizli vodorod peroksid eritmasiga 70 daqiqaga botiriladi»"
+    },
+    {
+      "q": "Idish yorlig'ida qanday ma'lumotlar ko'rsatilishi shart?",
+      "c": "Vositaning nomi, konsentratsiyasi, vazifasi, tayyorlangan sana va yaroqlilik muddati",
+      "w": ["Eritma nomi va tayyorlangan sana", "Vosita nomi va xavf sinfi", "Konsentratsiya va xodim ismi"],
+      "x": "«Idish yorlig'ida vositaning nomi, konsentratsiyasi, vazifasi, tayyorlangan sana va eritmaning yaroqlilik muddati ko'rsatiladi»"
+    },
+    {
+      "q": "Xlorli ishchi eritma uchun ish zonasi havoaida ruxsat etilgan miqdor qancha?",
+      "c": "5,2 mg/m3",
+      "w": ["0,6 mg/m3", "0,2 mg/l", "6,0 mg/m3"],
+      "x": "«Xlorli ishchi eritma uchun suv havzalari suvida 0,2 mg/l, atmosfera havosida 0,6 mg/m3, ish zonasi havosida 5,2 mg/m3»"
+    },
+    {
+      "q": "Dezinfeksiya vositasi zaxirasi qanday sharoitda saqlanadi?",
+      "c": "Qulf ostida, bolalar kirmaydigan quruq, salqin joyda, dorilar bilan birgalikda saqlanmay",
+      "w": ["Ochiq javonda, xodimlar xonasida", "Umumiy foydalanish joyida, original qutisida", "Namlik ko'p joyda, yopiq xonada"],
+      "x": "«Vosita zaxirasi umumiy foydalanish uchun ruxsat etilmaydigan, quruq, salqin joyda, qulf ostida, dorivor preparatlardan alohida saqlanadi»"
+    },
+    {
+      "q": "Ifloslangan dezinfektantlardan ko'pincha qaysi mikroorganizm ajratiladi?",
+      "c": "Pseudomonas turlari",
+      "w": ["Viruslar va sporali shakllar", "Candida turkumi zamburug'lari", "Mikobakteriyalar"],
+      "x": "«Ifloslangan dezinfektantlardan eng ko'p Pseudomonas turlari ajratiladi, ular suyultirilgan eritmada yashab ko'payishi mumkin»"
+    },
+    {
+      "q": "Sterilizatsiyaoldi tozalash faqat qayerda o'tkaziladi?",
+      "c": "Markazlashtirilgan sterilizatsiya bo'limida",
+      "w": ["Bog'lov xonalarida", "Qabul bo'limida", "Laboratoriyada"],
+      "x": "«Sterilizatsiyaoldi tozalash faqat markazlashtirilgan sterilizatsiya bo'limida o'tkaziladi»"
+    },
+    {
+      "q": "Tibbiy buyumlar uchun dezinfeksiya vositasi qaysi xavf sinfidan tanlanadi?",
+      "c": "III va IV xavf sinfidan",
+      "w": ["I va II xavf sinfidan", "Faqat I xavf sinfidan", "II va V xavf sinfidan"],
+      "x": "«Ishchi eritma tayyorlanadigan vosita inson va atrof-muhitga zarar yetkazmasligi uchun III va IV xavf sinfidan tanlanadi»"
+    },
+    {
+      "q": "Vabo o'chog'ida siydikka lizolning necha foizli eritmasi qo'shiladi?",
+      "c": "2 foizli lizol eritmasi",
+      "w": ["5 foizli lizol eritmasi", "1 foizli lizol eritmasi", "3 foizli lizol eritmasi"],
+      "x": "«Vabo o'chog'ida siydikka lizolning 2 foizli, ohakli xlorning 1 foizli yoki kalsiy gipoxloridning 5 foiz faollikka ega ona eritmalaridan teng miqdorda qo'shiladi»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Ko'p marta ishlatiladigan tibbiy asboblar ishlatilgandan keyin qanday eritmada necha daqiqa ushlab turiladi?",
+      "c": "0,5 foizli xlor saqlovchi eritmada 10 daqiqa",
+      "w": ["3 foizli xlor saqlovchi eritmada 20 daqiqa", "7 foizli peroksid eritmasida 70 daqiqa", "1 foizli xlor saqlovchi eritmada 15 daqiqa"],
+      "x": "«Ko'p marta ishlatiladigan tibbiy asboblar ishlatilgandan keyin darhol 0,5 foizli xlor saqlovchi eritmada 10 daqiqa ushlab turiladi»"
+    },
+    {
+      "q": "Ekspozitsiya muddati qachondan hisoblanadi?",
+      "c": "Buyum eritmaga to'liq botib, bo'shliqlari eritma bilan to'lgandan keyin",
+      "w": ["Buyum eritmaga solingan zahoti", "Eritma tayyorlangan paytdan boshlab", "Suv qizitila boshlanganidan boshlab"],
+      "x": "«Ekspozitsiya buyum eritmaga butunlay botib, kanallari va bo'shliqlari eritma bilan to'lgandan keyin hisoblanadi»"
+    },
+    {
+      "q": "Anaerob infeksiyali bo'limda asboblarni qaynatish usulida necha daqiqa qaynatiladi?",
+      "c": "Qaynash boshlangan paytdan 20 daqiqa",
+      "w": ["Qaynash boshlangan paytdan 10 daqiqa", "Qaynash boshlangan paytdan 60 daqiqa", "Suv qizitila boshlanganidan 20 daqiqa"],
+      "x": "«Shu rejimga muqobil sifatida asboblar qaynash boshlangan paytdan 20 daqiqa qaynatiladi»"
+    },
+    {
+      "q": "Enterovirus infeksiyalarida tozalash asbob-anjomlari qaysi eritmada necha daqiqa ivitiladi?",
+      "c": "3 foizli xlorli eritmada 15-20 daqiqa",
+      "w": ["0,5 foizli xlorli eritmada 10 daqiqa", "5 foizli lizol eritmasida 15 daqiqa", "7 foizli peroksid eritmasida 70 daqiqa"],
+      "x": "«Enterovirus infeksiyalarida tozalash asbob-anjomlari 3 foizli xlorli eritmada 15-20 daqiqa ivitiladi, so'ng oqar suvda yuviladi»"
+    },
+    {
+      "q": "O'lat o'chog'ida tozalash asbob-anjomlari va matolar qaysi eritmaga necha daqiqaga botiriladi?",
+      "c": "10 foizli xlor saqlovchi yoki 5 foizli lizol eritmasiga 15 daqiqaga",
+      "w": ["3 foizli xlorli eritmaga 20 daqiqaga", "0,5 foizli xlorli eritmaga 10 daqiqaga", "8 foizli lizol eritmasiga 30 daqiqaga"],
+      "x": "«O'latda tozalash asbob-anjomlari va matolar tarkibida xlor saqlovchi preparatlarning 10 foizli eritmasiga yoki lizolning 5 foizli eritmasiga 15 daqiqaga botiriladi»"
+    },
+    {
+      "q": "Virusli gemorragik isitma o'chog'ida chiqindi idishlari necha daqiqaga botiriladi?",
+      "c": "30 daqiqaga",
+      "w": ["15 daqiqaga", "20 daqiqaga", "60 daqiqaga"],
+      "x": "«Virusli gemorragik isitma o'chog'ida chiqindi idishlari tarkibida xlor saqlovchi 5 foizli ishchi eritmaga yoki 8 foizli lizol eritmasiga 30 daqiqaga botiriladi»"
+    },
+    {
+      "q": "Mikroskopiyadan keyin predmet oynalari kamida necha daqiqa qaynatiladi?",
+      "c": "Kamida 15 daqiqa",
+      "w": ["Kamida 5 daqiqa", "Kamida 30 daqiqa", "Kamida 10 daqiqa"],
+      "x": "«Mikroskopiyadan keyin predmet oynalari sovunli eritmada bo'yoq to'liq ketguncha, kamida 15 daqiqa qaynatiladi»"
+    },
+    {
+      "q": "Kuydirgida oshxona idishlari qaysi eritmada necha daqiqa qaynatiladi?",
+      "c": "2 foizli soda eritmasida 60 daqiqa",
+      "w": ["3 foizli xlorli eritmada 30 daqiqa", "0,5 foizli xlorli eritmada 10 daqiqa", "1 foizli sovun-soda eritmasida 20 daqiqa"],
+      "x": "«Kuydirgi o'chog'ida oshxona idishlari 2 foizli soda eritmasida 60 daqiqa qaynatiladi»"
+    },
+    {
+      "q": "Endoskopik jihozlarni qo'lda qayta ishlash jurnalida qanday ma'lumotlar qayd etiladi?",
+      "c": "Ishlov sanasi, buyum nomi, vosita nomi, eritma konsentratsiyasi, ekspozitsiya va hamshiraning imzosi",
+      "w": ["Faqat sana va buyum nomi", "Faqat vosita nomi va konsentratsiya", "Buyum nomi, sana va laboratoriya natijasi"],
+      "x": "«Endoskopik jihozlarni qo'lda qayta ishlash jurnalida ishlov sanasi, buyum nomi, vosita nomi, eritma konsentratsiyasi va ekspozitsiya qayd etiladi, shuningdek ishni bajargan hamshiraning ismi va imzosi ko'rsatiladi»"
+    },
+    {
+      "q": "Zamburug'li kasalliklarda issiqqa bardosh bera olmaydigan buyumlar dezinfeksiyalovchi vositaga necha daqiqaga botiriladi?",
+      "c": "30 daqiqaga",
+      "w": ["10 daqiqaga", "15 daqiqaga", "60 daqiqaga"],
+      "x": "«Bardosh bera olmaydiganlari esa dezinfeksiyalovchi vositalardan biriga 30 daqiqaga botiriladi»"
+    }
+  ]
+}
